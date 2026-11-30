@@ -1,5 +1,5 @@
 {
-  "generated_ist": "2026-11-27T09:30:30+05:30",
+  "generated_ist": "2026-11-30T09:39:46+05:30",
   "mode": "daily",
   "universe": "nifty100",
   "scanned": 100,
@@ -7,87 +7,87 @@
   "items": [
     {
       "symbol": "BAJAJHLDNG",
-      "ltp": 11768.0,
-      "chg_pct": 2.99,
+      "ltp": 12020.0,
+      "chg_pct": 2.71,
       "setup": "20D_BREAKOUT,BULL_FLAG,52W_HIGH_PROX",
       "score": 88,
-      "note": "close above prior 20-day pivot 11851.00; 13.6% impulse, 2.9% pullback; 1.3% below 52-week high",
-      "turnover_cr": 41.83,
-      "rsi14": 63.1,
-      "volume_ratio": 0.08,
+      "note": "close above prior 20-day pivot 12012.00; 10.7% impulse, 2.6% pullback; 1.0% below 52-week high",
+      "turnover_cr": 42.08,
+      "rsi14": 64.3,
+      "volume_ratio": 0.39,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 11851.0,
-        "stop_hint": 11430.45
+        "pivot": 12012.0,
+        "stop_hint": 11667.6
       }
     },
     {
-      "symbol": "BSE",
-      "ltp": 4036.9,
-      "chg_pct": 1.17,
+      "symbol": "ENRIN",
+      "ltp": 3286.8,
+      "chg_pct": 5.96,
+      "setup": "20D_BREAKOUT,BULL_FLAG",
+      "score": 84,
+      "note": "close above prior 20-day pivot 3241.00; 13.4% impulse, 4.3% pullback",
+      "turnover_cr": 238.99,
+      "rsi14": 65.2,
+      "volume_ratio": 1.51,
+      "levels": {
+        "or_high": null,
+        "or_low": null,
+        "pivot": 3241.0,
+        "stop_hint": 3153.4
+      }
+    },
+    {
+      "symbol": "ABB",
+      "ltp": 7095.0,
+      "chg_pct": 0.5,
       "setup": "20D_BREAKOUT,BULL_FLAG",
       "score": 76,
-      "note": "close above prior 20-day pivot 4003.30; 11.2% impulse, 0.3% pullback",
-      "turnover_cr": 1597.98,
-      "rsi14": 71.4,
-      "volume_ratio": 0.22,
+      "note": "close above prior 20-day pivot 7120.00; 7.2% impulse, 0.7% pullback",
+      "turnover_cr": 230.21,
+      "rsi14": 58.2,
+      "volume_ratio": 0.17,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 4003.3,
-        "stop_hint": 3920.4
+        "pivot": 7120.0,
+        "stop_hint": 6901.75
       }
     },
     {
-      "symbol": "MAXHEALTH",
-      "ltp": 1093.55,
-      "chg_pct": 1.14,
+      "symbol": "SBILIFE",
+      "ltp": 1868.8,
+      "chg_pct": 0.69,
       "setup": "20D_BREAKOUT,BULL_FLAG",
       "score": 76,
-      "note": "close above prior 20-day pivot 1102.10; 18.9% impulse, 1.9% pullback",
-      "turnover_cr": 493.18,
-      "rsi14": 77.2,
-      "volume_ratio": 0.06,
+      "note": "close above prior 20-day pivot 1862.00; 7.3% impulse, 0.3% pullback",
+      "turnover_cr": 204.89,
+      "rsi14": 67.0,
+      "volume_ratio": 0.13,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 1102.1,
-        "stop_hint": 1063.5
+        "pivot": 1862.0,
+        "stop_hint": 1828.2
       }
     },
     {
-      "symbol": "DLF",
-      "ltp": 813.8,
-      "chg_pct": 0.74,
+      "symbol": "HAL",
+      "ltp": 5138.0,
+      "chg_pct": 1.26,
       "setup": "20D_BREAKOUT,52W_HIGH_PROX",
       "score": 64,
-      "note": "close above prior 20-day pivot 812.35; 0.2% below 52-week high",
-      "turnover_cr": 266.91,
-      "rsi14": 79.0,
-      "volume_ratio": 0.08,
+      "note": "close above prior 20-day pivot 5148.00; 0.6% below 52-week high",
+      "turnover_cr": 463.99,
+      "rsi14": 64.5,
+      "volume_ratio": 0.23,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 812.35,
-        "stop_hint": 796.1
-      }
-    },
-    {
-      "symbol": "ETERNAL",
-      "ltp": 369.8,
-      "chg_pct": 0.57,
-      "setup": "BULL_FLAG,52W_HIGH_PROX",
-      "score": 58,
-      "note": "9.7% impulse, 2.7% pullback; 2.2% below 52-week high",
-      "turnover_cr": 870.78,
-      "rsi14": 62.8,
-      "volume_ratio": 0.03,
-      "levels": {
-        "or_high": null,
-        "or_low": null,
-        "pivot": 378.0,
-        "stop_hint": 360.1
+        "pivot": 5148.0,
+        "stop_hint": 5012.45
       }
     }
   ],

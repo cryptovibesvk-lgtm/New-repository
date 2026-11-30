@@ -2842,6 +2842,180 @@
       },
       "updated_at": "2026-11-27T16:29:04+05:30",
       "final": true
+    },
+    "2026-11-30": {
+      "watchlist": [
+        "BAJAJHLDNG",
+        "ENRIN",
+        "ABB",
+        "SBILIFE",
+        "HAL"
+      ],
+      "scanned_at": "2026-11-30T09:39:46+05:30",
+      "ranges": {
+        "BAJAJHLDNG": {
+          "or_high": 12123.0,
+          "or_low": 11822.0,
+          "or_mid": 11972.5
+        },
+        "ENRIN": {
+          "or_high": 3354.2,
+          "or_low": 3208.7,
+          "or_mid": 3281.45
+        },
+        "ABB": {
+          "or_high": 7155.0,
+          "or_low": 7111.5,
+          "or_mid": 7133.25
+        },
+        "SBILIFE": {
+          "or_high": 1875.0,
+          "or_low": 1859.9,
+          "or_mid": 1867.45
+        },
+        "HAL": {
+          "or_high": 5167.3,
+          "or_low": 5093.7,
+          "or_mid": 5130.5
+        }
+      },
+      "trades": [],
+      "notes": {},
+      "options": {
+        "levels": {
+          "NIFTY": {
+            "high": 25781.05,
+            "low": 25730.3
+          },
+          "SENSEX": {
+            "high": 84004.72,
+            "low": 83770.57
+          }
+        },
+        "trades": [
+          {
+            "strategy": "ORB1",
+            "underlying": "NIFTY",
+            "side": "CE",
+            "strike": 25800,
+            "action": "BUY",
+            "expiry": "2026-12-01",
+            "symbol": "NIFTY 25800 CE",
+            "trade_no": 1,
+            "status": "OPEN",
+            "why": "1-min close 25812.75 above first-minute high 25781.05",
+            "entry_time": "2026-11-30T09:17:00+05:30",
+            "entry_index": 25812.75,
+            "entry_premium": 157.61,
+            "vix": 15.71,
+            "lot": 65,
+            "lots": 3.0,
+            "qty": 195,
+            "qty_open": 195,
+            "book_qty": 0,
+            "stop_index": 25822.75,
+            "initial_stop": 25792.75,
+            "sl_premium": 146.81,
+            "partial_index": 25842.75,
+            "partial_done": false,
+            "protected": true,
+            "best_points": 49.8,
+            "stop_moves": [
+              {
+                "time": "2026-11-30T09:31:00+05:30",
+                "stop": 25802.75,
+                "why": "+20 pts -> stop -10"
+              },
+              {
+                "time": "2026-11-30T09:34:00+05:30",
+                "stop": 25812.75,
+                "why": "+30 pts -> stop break-even"
+              },
+              {
+                "time": "2026-11-30T09:35:00+05:30",
+                "stop": 25822.75,
+                "why": "+40 pts -> stop +10"
+              }
+            ],
+            "risk_at_stop": 2106.62,
+            "legs": [],
+            "gross_pnl": 0.0,
+            "charges": 0.0,
+            "net_pnl": 0.0,
+            "last_index": 25861.6,
+            "last_premium": 184.12,
+            "unrealised": 5169.55
+          }
+        ],
+        "notes": {},
+        "status": {
+          "ORB1:NIFTY": {
+            "trades": 1,
+            "done": false,
+            "note": "",
+            "active": true,
+            "net": 0.0
+          },
+          "EMA9_21:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "NIFTY EMA9_21 is not in the schedule",
+            "active": true,
+            "net": 0
+          },
+          "SELL_TIME:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1",
+            "active": true,
+            "net": 0
+          },
+          "ORB1:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "SENSEX ORB1 is not in the schedule",
+            "active": false,
+            "net": 0
+          },
+          "EMA9_21:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1",
+            "active": false,
+            "net": 0
+          },
+          "SELL_TIME:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "SENSEX SELL_TIME is not in the schedule",
+            "active": false,
+            "net": 0
+          }
+        },
+        "ema": {
+          "NIFTY": {
+            "ema9": 25738.01,
+            "ema21": 25695.29,
+            "setup": null
+          },
+          "SENSEX": {
+            "ema9": 83676.98,
+            "ema21": 83555.93,
+            "setup": null
+          }
+        },
+        "index_today": "NIFTY",
+        "strategy_today": "ORB1",
+        "schedule": {
+          "Mon": "NIFTY ORB1",
+          "Tue": "NIFTY SELL_TIME",
+          "Wed": "SENSEX EMA9_21",
+          "Thu": "SENSEX EMA9_21",
+          "Fri": "NIFTY ORB1"
+        }
+      },
+      "updated_at": "2026-11-30T09:39:46+05:30",
+      "final": false
     }
   }
 }
