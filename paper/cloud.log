@@ -1,109 +1,3 @@
-  index today: NIFTY
-  NIFTY        first 1-min candle 25730.30-25781.05
-  SENSEX       first 1-min candle 83770.57-84004.72
-  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
-  ORB1:NIFTY: done for the day: trade made money
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-11-30 11:47 IST
-PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
-  BAJAJHLDNG   OR 11822.00-12123.00
-  ENRIN        OR 3208.70-3354.20
-  ABB          OR 7111.50-7155.00
-  SBILIFE      OR 1859.90-1875.00
-  HAL          OR 5093.70-5167.30
-  OPEN   HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  last 5247.90  unrealised Rs 1,279.20
-  OPEN   SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  last 1878.00  unrealised Rs -128.70
-  index today: NIFTY
-  NIFTY        first 1-min candle 25730.30-25781.05
-  SENSEX       first 1-min candle 83770.57-84004.72
-  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
-  ORB1:NIFTY: done for the day: trade made money
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-11-30 11:48 IST
-PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
-  BAJAJHLDNG   OR 11822.00-12123.00
-  ENRIN        OR 3208.70-3354.20
-  ABB          OR 7111.50-7155.00
-  SBILIFE      OR 1859.90-1875.00
-  HAL          OR 5093.70-5167.30
-  OPEN   HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  last 5247.90  unrealised Rs 1,279.20
-  OPEN   SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  last 1878.00  unrealised Rs -128.70
-  index today: NIFTY
-  NIFTY        first 1-min candle 25730.30-25781.05
-  SENSEX       first 1-min candle 83770.57-84004.72
-  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
-  ORB1:NIFTY: done for the day: trade made money
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-11-30 11:49 IST
-PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
-  BAJAJHLDNG   OR 11822.00-12123.00
-  ENRIN        OR 3208.70-3354.20
-  ABB          OR 7111.50-7155.00
-  SBILIFE      OR 1859.90-1875.00
-  HAL          OR 5093.70-5167.30
-  OPEN   HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  last 5247.90  unrealised Rs 1,279.20
-  OPEN   SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  last 1878.00  unrealised Rs -128.70
-  index today: NIFTY
-  NIFTY        first 1-min candle 25730.30-25781.05
-  SENSEX       first 1-min candle 83770.57-84004.72
-  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
-  ORB1:NIFTY: done for the day: trade made money
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-11-30 11:50 IST
-PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
-  BAJAJHLDNG   OR 11822.00-12123.00
-  ENRIN        OR 3208.70-3354.20
-  ABB          OR 7111.50-7155.00
-  SBILIFE      OR 1859.90-1875.00
-  HAL          OR 5093.70-5167.30
-  OPEN   HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  last 5248.80  unrealised Rs 1,300.80
-  OPEN   SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  last 1876.00  unrealised Rs -260.70
-  index today: NIFTY
-  NIFTY        first 1-min candle 25730.30-25781.05
-  SENSEX       first 1-min candle 83770.57-84004.72
-  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
-  ORB1:NIFTY: done for the day: trade made money
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-history NIFTY 5m: +1 bars
-history SENSEX 5m: +2 bars
-history INDIAVIX 5m: +1 bars
-history NIFTY 1m: +5 bars
-history SENSEX 1m: +6 bars
-history INDIAVIX 1m: +5 bars
---- tick 2026-11-30 11:51 IST
-PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
-  BAJAJHLDNG   OR 11822.00-12123.00
-  ENRIN        OR 3208.70-3354.20
-  ABB          OR 7111.50-7155.00
-  SBILIFE      OR 1859.90-1875.00
-  HAL          OR 5093.70-5167.30
-  OPEN   HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  last 5248.80  unrealised Rs 1,300.80
-  OPEN   SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  last 1876.00  unrealised Rs -260.70
-  index today: NIFTY
-  NIFTY        first 1-min candle 25730.30-25781.05
-  SENSEX       first 1-min candle 83770.57-84004.72
-  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
-  ORB1:NIFTY: done for the day: trade made money
   EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
   SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
   ORB1:SENSEX: SENSEX ORB1 is not in the schedule
@@ -282,6 +176,112 @@ PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILI
   OPEN   HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  last 5277.90  unrealised Rs 1,999.20
   OPEN   SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  last 1875.10  unrealised Rs -320.10
   OPEN   ABB          BUY 17 @ 7170.60 (11:50)  stop 7133.25  target 7226.65  last 7160.50  unrealised Rs -171.70
+  index today: NIFTY
+  NIFTY        first 1-min candle 25730.30-25781.05
+  SENSEX       first 1-min candle 83770.57-84004.72
+  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
+  ORB1:NIFTY: done for the day: trade made money
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+history NIFTY 5m: +1 bars
+history SENSEX 5m: +2 bars
+history INDIAVIX 5m: +1 bars
+history NIFTY 1m: +5 bars
+history SENSEX 1m: +6 bars
+history INDIAVIX 1m: +5 bars
+--- tick 2026-11-30 12:01 IST
+PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
+  BAJAJHLDNG   OR 11822.00-12123.00
+  ENRIN        OR 3208.70-3354.20
+  ABB          OR 7111.50-7155.00
+  SBILIFE      OR 1859.90-1875.00
+  HAL          OR 5093.70-5167.30
+  OPEN   HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  last 5277.90  unrealised Rs 1,999.20
+  OPEN   SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  last 1875.10  unrealised Rs -320.10
+  OPEN   ABB          BUY 17 @ 7170.60 (11:50)  stop 7133.25  target 7226.65  last 7160.50  unrealised Rs -171.70
+  index today: NIFTY
+  NIFTY        first 1-min candle 25730.30-25781.05
+  SENSEX       first 1-min candle 83770.57-84004.72
+  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
+  ORB1:NIFTY: done for the day: trade made money
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-11-30 12:02 IST
+PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
+  BAJAJHLDNG   OR 11822.00-12123.00
+  ENRIN        OR 3208.70-3354.20
+  ABB          OR 7111.50-7155.00
+  SBILIFE      OR 1859.90-1875.00
+  HAL          OR 5093.70-5167.30
+  OPEN   HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  last 5277.90  unrealised Rs 1,999.20
+  OPEN   SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  last 1875.10  unrealised Rs -320.10
+  OPEN   ABB          BUY 17 @ 7170.60 (11:50)  stop 7133.25  target 7226.65  last 7160.50  unrealised Rs -171.70
+  index today: NIFTY
+  NIFTY        first 1-min candle 25730.30-25781.05
+  SENSEX       first 1-min candle 83770.57-84004.72
+  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
+  ORB1:NIFTY: done for the day: trade made money
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-11-30 12:03 IST
+PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
+  BAJAJHLDNG   OR 11822.00-12123.00
+  ENRIN        OR 3208.70-3354.20
+  ABB          OR 7111.50-7155.00
+  SBILIFE      OR 1859.90-1875.00
+  HAL          OR 5093.70-5167.30
+  OPEN   HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  last 5277.90  unrealised Rs 1,999.20
+  OPEN   SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  last 1875.10  unrealised Rs -320.10
+  OPEN   ABB          BUY 17 @ 7170.60 (11:50)  stop 7133.25  target 7226.65  last 7160.50  unrealised Rs -171.70
+  index today: NIFTY
+  NIFTY        first 1-min candle 25730.30-25781.05
+  SENSEX       first 1-min candle 83770.57-84004.72
+  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
+  ORB1:NIFTY: done for the day: trade made money
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-11-30 12:04 IST
+PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
+  BAJAJHLDNG   OR 11822.00-12123.00
+  ENRIN        OR 3208.70-3354.20
+  ABB          OR 7111.50-7155.00
+  SBILIFE      OR 1859.90-1875.00
+  HAL          OR 5093.70-5167.30
+  OPEN   HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  last 5277.90  unrealised Rs 1,999.20
+  OPEN   SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  last 1875.10  unrealised Rs -320.10
+  OPEN   ABB          BUY 17 @ 7170.60 (11:50)  stop 7133.25  target 7226.65  last 7160.50  unrealised Rs -171.70
+  index today: NIFTY
+  NIFTY        first 1-min candle 25730.30-25781.05
+  SENSEX       first 1-min candle 83770.57-84004.72
+  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
+  ORB1:NIFTY: done for the day: trade made money
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-11-30 12:05 IST
+PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
+  BAJAJHLDNG   OR 11822.00-12123.00
+  ENRIN        OR 3208.70-3354.20
+  ABB          OR 7111.50-7155.00
+  SBILIFE      OR 1859.90-1875.00
+  HAL          OR 5093.70-5167.30
+  OPEN   HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  last 5287.00  unrealised Rs 2,217.60
+  OPEN   SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  last 1874.90  unrealised Rs -333.30
+  OPEN   ABB          BUY 17 @ 7170.60 (11:50)  stop 7133.25  target 7226.65  last 7169.50  unrealised Rs -18.70
   index today: NIFTY
   NIFTY        first 1-min candle 25730.30-25781.05
   SENSEX       first 1-min candle 83770.57-84004.72
