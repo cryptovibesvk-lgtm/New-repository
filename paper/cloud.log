@@ -1,9 +1,3 @@
-  ENRIN        OR 3208.70-3354.20
-  ABB          OR 7111.50-7155.00
-  SBILIFE      OR 1859.90-1875.00
-  HAL          OR 5093.70-5167.30
-  CLOSED HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  -> TARGET 5290.75 (12:10)  net Rs 2,215.51
-  CLOSED SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  -> SQUARE_OFF_15:15 1879.35 (15:15)  net Rs -130.81
   CLOSED ABB          BUY 17 @ 7170.60 (11:50)  stop 7133.25  target 7226.65  -> TARGET 7230.00 (12:35)  net Rs 919.05
   index today: NIFTY
   NIFTY        first 1-min candle 25730.30-25781.05
@@ -297,4 +291,10 @@ history SENSEX 5m: +1 bars
 history INDIAVIX 5m: +0 bars
 history NIFTY 1m: +0 bars
 history SENSEX 1m: +5 bars
+history INDIAVIX 1m: +0 bars
+history NIFTY 5m: +0 bars
+history SENSEX 5m: +0 bars
+history INDIAVIX 5m: +0 bars
+history NIFTY 1m: +0 bars
+history SENSEX 1m: +0 bars
 history INDIAVIX 1m: +0 bars
