@@ -2926,7 +2926,7 @@
         },
         {
           "symbol": "ABB",
-          "status": "OPEN",
+          "status": "CLOSED",
           "entry_time": "2026-11-30T11:50:00+05:30",
           "entry": 7170.6,
           "stop": 7133.25,
@@ -2939,11 +2939,13 @@
           "or_high": 7155.0,
           "or_low": 7111.5,
           "or_mid": 7133.25,
-          "gross_pnl": 0.0,
-          "charges": 0.0,
-          "net_pnl": 0.0,
-          "last": 7225.0,
-          "unrealised": 924.8
+          "gross_pnl": 1009.8,
+          "charges": 90.75,
+          "net_pnl": 919.05,
+          "exit": 7230.0,
+          "exit_time": "2026-11-30T12:35:00+05:30",
+          "exit_reason": "TARGET",
+          "r_multiple": 1.27
         }
       ],
       "notes": {},
@@ -3077,13 +3079,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25879.43,
-            "ema21": 25859.41,
+            "ema9": 25881.36,
+            "ema21": 25862.1,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84357.4,
-            "ema21": 84306.44,
+            "ema9": 84387.09,
+            "ema21": 84329.9,
             "setup": null
           }
         },
@@ -3097,7 +3099,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-11-30T12:35:05+05:30",
+      "updated_at": "2026-11-30T12:40:05+05:30",
       "final": false
     }
   }
