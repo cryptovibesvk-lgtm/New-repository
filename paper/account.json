@@ -2921,8 +2921,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 1880.0999755859375,
-          "unrealised": 9.9
+          "last": 1880.0,
+          "unrealised": 3.3
         },
         {
           "symbol": "ABB",
@@ -3079,13 +3079,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25946.23,
-            "ema21": 25931.54,
+            "ema9": 25944.27,
+            "ema21": 25931.98,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84597.84,
-            "ema21": 84585.19,
+            "ema9": 84575.3,
+            "ema21": 84576.18,
             "setup": null
           }
         },
@@ -3099,7 +3099,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-11-30T14:20:05+05:30",
+      "updated_at": "2026-11-30T14:25:05+05:30",
       "final": false
     }
   }
