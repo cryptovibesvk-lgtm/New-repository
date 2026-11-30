@@ -2949,18 +2949,18 @@
                 "qty": 195,
                 "lots": 3.0,
                 "index": 25832.75,
-                "premium": 165.79,
+                "premium": 165.74,
                 "reason": "TRAIL_STOP"
               }
             ],
-            "gross_pnl": 1595.1,
-            "charges": 123.13,
-            "net_pnl": 1471.97,
+            "gross_pnl": 1585.35,
+            "charges": 123.11,
+            "net_pnl": 1462.24,
             "exit_time": "2026-11-30T09:47:00+05:30",
             "exit_reason": "TRAIL_STOP",
             "exit_index": 25832.75,
-            "exit": 165.79,
-            "r_multiple": 0.7,
+            "exit": 165.74,
+            "r_multiple": 0.69,
             "entry": 157.61
           }
         ],
@@ -2971,7 +2971,7 @@
             "done": true,
             "note": "done for the day: trade made money",
             "active": true,
-            "net": 1471.97
+            "net": 1462.24
           },
           "EMA9_21:NIFTY": {
             "trades": 0,
@@ -3011,13 +3011,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25778.05,
-            "ema21": 25722.09,
+            "ema9": 25788.51,
+            "ema21": 25731.93,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83929.6,
-            "ema21": 83729.49,
+            "ema9": 84033.45,
+            "ema21": 83815.66,
             "setup": null
           }
         },
@@ -3031,7 +3031,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-11-30T09:47:05+05:30",
+      "updated_at": "2026-11-30T09:52:05+05:30",
       "final": false
     }
   }
