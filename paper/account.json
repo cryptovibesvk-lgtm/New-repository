@@ -2902,7 +2902,7 @@
             "expiry": "2026-12-01",
             "symbol": "NIFTY 25800 CE",
             "trade_no": 1,
-            "status": "OPEN",
+            "status": "CLOSED",
             "why": "1-min close 25812.75 above first-minute high 25781.05",
             "entry_time": "2026-11-30T09:17:00+05:30",
             "entry_index": 25812.75,
@@ -2911,7 +2911,7 @@
             "lot": 65,
             "lots": 3.0,
             "qty": 195,
-            "qty_open": 195,
+            "qty_open": 0,
             "book_qty": 0,
             "stop_index": 25832.75,
             "initial_stop": 25792.75,
@@ -2943,23 +2943,35 @@
               }
             ],
             "risk_at_stop": 2106.62,
-            "legs": [],
-            "gross_pnl": 0.0,
-            "charges": 0.0,
-            "net_pnl": 0.0,
-            "last_index": 25842.5,
-            "last_premium": 172.13,
-            "unrealised": 2831.06
+            "legs": [
+              {
+                "time": "2026-11-30T09:47:00+05:30",
+                "qty": 195,
+                "lots": 3.0,
+                "index": 25832.75,
+                "premium": 165.79,
+                "reason": "TRAIL_STOP"
+              }
+            ],
+            "gross_pnl": 1595.1,
+            "charges": 123.13,
+            "net_pnl": 1471.97,
+            "exit_time": "2026-11-30T09:47:00+05:30",
+            "exit_reason": "TRAIL_STOP",
+            "exit_index": 25832.75,
+            "exit": 165.79,
+            "r_multiple": 0.7,
+            "entry": 157.61
           }
         ],
         "notes": {},
         "status": {
           "ORB1:NIFTY": {
             "trades": 1,
-            "done": false,
-            "note": "",
+            "done": true,
+            "note": "done for the day: trade made money",
             "active": true,
-            "net": 0.0
+            "net": 1471.97
           },
           "EMA9_21:NIFTY": {
             "trades": 0,
@@ -3004,8 +3016,8 @@
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83819.8,
-            "ema21": 83645.95,
+            "ema9": 83929.6,
+            "ema21": 83729.49,
             "setup": null
           }
         },
@@ -3019,7 +3031,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-11-30T09:45:05+05:30",
+      "updated_at": "2026-11-30T09:47:05+05:30",
       "final": false
     }
   }
