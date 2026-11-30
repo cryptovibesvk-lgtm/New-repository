@@ -2898,8 +2898,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 5214.2998046875,
-          "unrealised": 472.8
+          "last": 5219.0,
+          "unrealised": 585.6
         },
         {
           "symbol": "SBILIFE",
@@ -2919,8 +2919,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 1873.699951171875,
-          "unrealised": -412.5
+          "last": 1876.5,
+          "unrealised": -227.7
         }
       ],
       "notes": {},
@@ -3054,13 +3054,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25826.06,
-            "ema21": 25798.17,
+            "ema9": 25830.24,
+            "ema21": 25802.6,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84115.48,
-            "ema21": 84074.55,
+            "ema9": 84111.59,
+            "ema21": 84079.74,
             "setup": null
           }
         },
@@ -3074,7 +3074,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-11-30T11:00:05+05:30",
+      "updated_at": "2026-11-30T11:05:06+05:30",
       "final": false
     }
   }
