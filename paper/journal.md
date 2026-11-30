@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 500,068.70** (+0.01%), 24 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 492,897.36** (-1.42%), 20 trades  
-All closed trades: 44  |  wins 16 (36%)  |  avg R +0.06  |  charges Rs 5,545.04  
-Exits: target 8, stop 15, 15:15 square-off 7
+Stocks book: Rs 500,000 -> **Rs 503,072.45** (+0.61%), 27 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 494,359.60** (-1.13%), 21 trades  
+All closed trades: 48  |  wins 19 (40%)  |  avg R +0.12  |  charges Rs 5,942.20  
+Exits: target 10, stop 15, 15:15 square-off 8
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -51,5 +51,9 @@ Exits: target 8, stop 15, 15:15 square-off 7
 | 2026-11-27 | ETERNAL | 338 | 371.10 @ 09:35 | 368.75 @ 10:15 | STOP | -885.77 | -1.08 |
 | 2026-11-27 | ORB1 NIFTY 25900 CE | 195 | 193.59 @ 09:17 | 195 STOP 182.17 | STOP | -2,359.32 | -1.12 |
 | 2026-11-27 | ORB1 NIFTY 25900 CE | 325 | 184.46 @ 09:22 | 325 STOP 173.52 | STOP | -3,738.00 | -1.10 |
+| 2026-11-30 | HAL | 24 | 5194.60 @ 10:20 | 5290.75 @ 12:10 | TARGET | 2,215.51 | +1.36 |
+| 2026-11-30 | SBILIFE | 66 | 1879.95 @ 10:25 | 1879.35 @ 15:15 | SQUARE_OFF_15:15 | -130.81 | -0.14 |
+| 2026-11-30 | ABB | 17 | 7170.60 @ 11:50 | 7230.00 @ 12:35 | TARGET | 919.05 | +1.27 |
+| 2026-11-30 | ORB1 NIFTY 25800 CE | 195 | 157.61 @ 09:17 | 195 TRAIL_STOP 165.74 | TRAIL_STOP | 1,462.24 | +0.69 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
