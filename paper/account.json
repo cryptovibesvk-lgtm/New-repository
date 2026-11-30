@@ -2898,8 +2898,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 5287.0,
-          "unrealised": 2217.6
+          "last": 5284.0,
+          "unrealised": 2145.6
         },
         {
           "symbol": "SBILIFE",
@@ -2919,8 +2919,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 1874.9000244140625,
-          "unrealised": -333.3
+          "last": 1876.9000244140625,
+          "unrealised": -201.3
         },
         {
           "symbol": "ABB",
@@ -2940,8 +2940,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 7169.5,
-          "unrealised": -18.7
+          "last": 7165.5,
+          "unrealised": -86.7
         }
       ],
       "notes": {},
@@ -3075,13 +3075,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25851.91,
-            "ema21": 25836.96,
+            "ema9": 25857.92,
+            "ema21": 25841.05,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84243.05,
-            "ema21": 84218.26,
+            "ema9": 84246.81,
+            "ema21": 84224.25,
             "setup": null
           }
         },
@@ -3095,7 +3095,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-11-30T12:05:05+05:30",
+      "updated_at": "2026-11-30T12:10:05+05:30",
       "final": false
     }
   }
