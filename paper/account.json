@@ -2898,8 +2898,29 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 5192.0,
-          "unrealised": -62.4
+          "last": 5174.7998046875,
+          "unrealised": -475.2
+        },
+        {
+          "symbol": "SBILIFE",
+          "status": "OPEN",
+          "entry_time": "2026-11-30T10:25:00+05:30",
+          "entry": 1879.95,
+          "stop": 1867.45,
+          "target": 1898.7,
+          "qty": 66,
+          "segment": "CASH",
+          "margin": 124076.7,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 915.98,
+          "or_high": 1875.0,
+          "or_low": 1859.9,
+          "or_mid": 1867.45,
+          "gross_pnl": 0.0,
+          "charges": 0.0,
+          "net_pnl": 0.0,
+          "last": 1879.0,
+          "unrealised": -62.7
         }
       ],
       "notes": {},
@@ -3033,13 +3054,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25800.04,
-            "ema21": 25765.67,
+            "ema9": 25807.74,
+            "ema21": 25772.29,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84003.1,
-            "ema21": 83968.52,
+            "ema9": 83985.79,
+            "ema21": 83965.8,
             "setup": null
           }
         },
@@ -3053,7 +3074,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-11-30T10:25:06+05:30",
+      "updated_at": "2026-11-30T10:30:05+05:30",
       "final": false
     }
   }
