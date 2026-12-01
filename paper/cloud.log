@@ -26,142 +26,6 @@ history INDIAVIX 5m: +1 bars
 history NIFTY 1m: +5 bars
 history SENSEX 1m: +6 bars
 history INDIAVIX 1m: +5 bars
---- tick 2026-12-01 11:37 IST
-PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
-  BSE          OR 4016.10-4084.00
-  TRENT        OR 3308.50-3351.10
-  SBILIFE      OR 1892.00-1908.60
-  BAJAJHLDNG   OR 12511.00-12889.00
-  HAL          OR 5247.00-5282.00
-  CLOSED HAL          BUY 23 @ 5320.20 (09:35)  stop 5264.50  target 5403.75  -> TARGET 5403.75 (10:20)  net Rs 1,830.48
-  CLOSED SBILIFE      BUY 65 @ 1912.80 (09:35)  stop 1900.30  target 1931.55  -> STOP 1899.30 (09:50)  net Rs -968.56
-  note BSE: 09:30 skipped: opening range too wide (2.2%)
-  index today: NIFTY
-  NIFTY        first 1-min candle 25934.05-26031.70
-  SENSEX       first 1-min candle 84529.19-84892.41
-Traceback (most recent call last):
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
-    main()
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
-    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
-    cmd_update(args)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
-    print_day(day.isoformat(), rec)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
-    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
-                                        ^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: unsupported format string passed to NoneType.__format__
---- tick 2026-12-01 11:38 IST
-PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
-  BSE          OR 4016.10-4084.00
-  TRENT        OR 3308.50-3351.10
-  SBILIFE      OR 1892.00-1908.60
-  BAJAJHLDNG   OR 12511.00-12889.00
-  HAL          OR 5247.00-5282.00
-  CLOSED HAL          BUY 23 @ 5320.20 (09:35)  stop 5264.50  target 5403.75  -> TARGET 5403.75 (10:20)  net Rs 1,830.48
-  CLOSED SBILIFE      BUY 65 @ 1912.80 (09:35)  stop 1900.30  target 1931.55  -> STOP 1899.30 (09:50)  net Rs -968.56
-  note BSE: 09:30 skipped: opening range too wide (2.2%)
-  index today: NIFTY
-  NIFTY        first 1-min candle 25934.05-26031.70
-  SENSEX       first 1-min candle 84529.19-84892.41
-Traceback (most recent call last):
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
-    main()
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
-    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
-    cmd_update(args)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
-    print_day(day.isoformat(), rec)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
-    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
-                                        ^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: unsupported format string passed to NoneType.__format__
---- tick 2026-12-01 11:39 IST
-PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
-  BSE          OR 4016.10-4084.00
-  TRENT        OR 3308.50-3351.10
-  SBILIFE      OR 1892.00-1908.60
-  BAJAJHLDNG   OR 12511.00-12889.00
-  HAL          OR 5247.00-5282.00
-  CLOSED HAL          BUY 23 @ 5320.20 (09:35)  stop 5264.50  target 5403.75  -> TARGET 5403.75 (10:20)  net Rs 1,830.48
-  CLOSED SBILIFE      BUY 65 @ 1912.80 (09:35)  stop 1900.30  target 1931.55  -> STOP 1899.30 (09:50)  net Rs -968.56
-  note BSE: 09:30 skipped: opening range too wide (2.2%)
-  index today: NIFTY
-  NIFTY        first 1-min candle 25934.05-26031.70
-  SENSEX       first 1-min candle 84529.19-84892.41
-Traceback (most recent call last):
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
-    main()
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
-    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
-    cmd_update(args)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
-    print_day(day.isoformat(), rec)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
-    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
-                                        ^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: unsupported format string passed to NoneType.__format__
---- tick 2026-12-01 11:40 IST
-PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
-  BSE          OR 4016.10-4084.00
-  TRENT        OR 3308.50-3351.10
-  SBILIFE      OR 1892.00-1908.60
-  BAJAJHLDNG   OR 12511.00-12889.00
-  HAL          OR 5247.00-5282.00
-  CLOSED HAL          BUY 23 @ 5320.20 (09:35)  stop 5264.50  target 5403.75  -> TARGET 5403.75 (10:20)  net Rs 1,830.48
-  CLOSED SBILIFE      BUY 65 @ 1912.80 (09:35)  stop 1900.30  target 1931.55  -> STOP 1899.30 (09:50)  net Rs -968.56
-  note BSE: 09:30 skipped: opening range too wide (2.2%)
-  index today: NIFTY
-  NIFTY        first 1-min candle 25934.05-26031.70
-  SENSEX       first 1-min candle 84529.19-84892.41
-Traceback (most recent call last):
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
-    main()
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
-    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
-    cmd_update(args)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
-    print_day(day.isoformat(), rec)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
-    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
-                                        ^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: unsupported format string passed to NoneType.__format__
---- tick 2026-12-01 11:41 IST
-PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
-  BSE          OR 4016.10-4084.00
-  TRENT        OR 3308.50-3351.10
-  SBILIFE      OR 1892.00-1908.60
-  BAJAJHLDNG   OR 12511.00-12889.00
-  HAL          OR 5247.00-5282.00
-  CLOSED HAL          BUY 23 @ 5320.20 (09:35)  stop 5264.50  target 5403.75  -> TARGET 5403.75 (10:20)  net Rs 1,830.48
-  CLOSED SBILIFE      BUY 65 @ 1912.80 (09:35)  stop 1900.30  target 1931.55  -> STOP 1899.30 (09:50)  net Rs -968.56
-  note BSE: 09:30 skipped: opening range too wide (2.2%)
-  index today: NIFTY
-  NIFTY        first 1-min candle 25934.05-26031.70
-  SENSEX       first 1-min candle 84529.19-84892.41
-Traceback (most recent call last):
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
-    main()
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
-    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
-    cmd_update(args)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
-    print_day(day.isoformat(), rec)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
-    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
-                                        ^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: unsupported format string passed to NoneType.__format__
-history NIFTY 5m: +1 bars
-history SENSEX 5m: +2 bars
-history INDIAVIX 5m: +1 bars
-history NIFTY 1m: +5 bars
-history SENSEX 1m: +6 bars
-history INDIAVIX 1m: +5 bars
 --- tick 2026-12-01 11:42 IST
 PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
   BSE          OR 4016.10-4084.00
@@ -267,6 +131,142 @@ Traceback (most recent call last):
                                         ^^^^^^^^^^^^^^^^^^^^^^^
 TypeError: unsupported format string passed to NoneType.__format__
 --- tick 2026-12-01 11:46 IST
+PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
+  BSE          OR 4016.10-4084.00
+  TRENT        OR 3308.50-3351.10
+  SBILIFE      OR 1892.00-1908.60
+  BAJAJHLDNG   OR 12511.00-12889.00
+  HAL          OR 5247.00-5282.00
+  CLOSED HAL          BUY 23 @ 5320.20 (09:35)  stop 5264.50  target 5403.75  -> TARGET 5403.75 (10:20)  net Rs 1,830.48
+  CLOSED SBILIFE      BUY 65 @ 1912.80 (09:35)  stop 1900.30  target 1931.55  -> STOP 1899.30 (09:50)  net Rs -968.56
+  note BSE: 09:30 skipped: opening range too wide (2.2%)
+  index today: NIFTY
+  NIFTY        first 1-min candle 25934.05-26031.70
+  SENSEX       first 1-min candle 84529.19-84892.41
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+history NIFTY 5m: +1 bars
+history SENSEX 5m: +2 bars
+history INDIAVIX 5m: +1 bars
+history NIFTY 1m: +5 bars
+history SENSEX 1m: +6 bars
+history INDIAVIX 1m: +5 bars
+--- tick 2026-12-01 11:47 IST
+PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
+  BSE          OR 4016.10-4084.00
+  TRENT        OR 3308.50-3351.10
+  SBILIFE      OR 1892.00-1908.60
+  BAJAJHLDNG   OR 12511.00-12889.00
+  HAL          OR 5247.00-5282.00
+  CLOSED HAL          BUY 23 @ 5320.20 (09:35)  stop 5264.50  target 5403.75  -> TARGET 5403.75 (10:20)  net Rs 1,830.48
+  CLOSED SBILIFE      BUY 65 @ 1912.80 (09:35)  stop 1900.30  target 1931.55  -> STOP 1899.30 (09:50)  net Rs -968.56
+  note BSE: 09:30 skipped: opening range too wide (2.2%)
+  index today: NIFTY
+  NIFTY        first 1-min candle 25934.05-26031.70
+  SENSEX       first 1-min candle 84529.19-84892.41
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+--- tick 2026-12-01 11:48 IST
+PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
+  BSE          OR 4016.10-4084.00
+  TRENT        OR 3308.50-3351.10
+  SBILIFE      OR 1892.00-1908.60
+  BAJAJHLDNG   OR 12511.00-12889.00
+  HAL          OR 5247.00-5282.00
+  CLOSED HAL          BUY 23 @ 5320.20 (09:35)  stop 5264.50  target 5403.75  -> TARGET 5403.75 (10:20)  net Rs 1,830.48
+  CLOSED SBILIFE      BUY 65 @ 1912.80 (09:35)  stop 1900.30  target 1931.55  -> STOP 1899.30 (09:50)  net Rs -968.56
+  note BSE: 09:30 skipped: opening range too wide (2.2%)
+  index today: NIFTY
+  NIFTY        first 1-min candle 25934.05-26031.70
+  SENSEX       first 1-min candle 84529.19-84892.41
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+--- tick 2026-12-01 11:49 IST
+PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
+  BSE          OR 4016.10-4084.00
+  TRENT        OR 3308.50-3351.10
+  SBILIFE      OR 1892.00-1908.60
+  BAJAJHLDNG   OR 12511.00-12889.00
+  HAL          OR 5247.00-5282.00
+  CLOSED HAL          BUY 23 @ 5320.20 (09:35)  stop 5264.50  target 5403.75  -> TARGET 5403.75 (10:20)  net Rs 1,830.48
+  CLOSED SBILIFE      BUY 65 @ 1912.80 (09:35)  stop 1900.30  target 1931.55  -> STOP 1899.30 (09:50)  net Rs -968.56
+  note BSE: 09:30 skipped: opening range too wide (2.2%)
+  index today: NIFTY
+  NIFTY        first 1-min candle 25934.05-26031.70
+  SENSEX       first 1-min candle 84529.19-84892.41
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+--- tick 2026-12-01 11:50 IST
+PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
+  BSE          OR 4016.10-4084.00
+  TRENT        OR 3308.50-3351.10
+  SBILIFE      OR 1892.00-1908.60
+  BAJAJHLDNG   OR 12511.00-12889.00
+  HAL          OR 5247.00-5282.00
+  CLOSED HAL          BUY 23 @ 5320.20 (09:35)  stop 5264.50  target 5403.75  -> TARGET 5403.75 (10:20)  net Rs 1,830.48
+  CLOSED SBILIFE      BUY 65 @ 1912.80 (09:35)  stop 1900.30  target 1931.55  -> STOP 1899.30 (09:50)  net Rs -968.56
+  note BSE: 09:30 skipped: opening range too wide (2.2%)
+  index today: NIFTY
+  NIFTY        first 1-min candle 25934.05-26031.70
+  SENSEX       first 1-min candle 84529.19-84892.41
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+--- tick 2026-12-01 11:51 IST
 PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
   BSE          OR 4016.10-4084.00
   TRENT        OR 3308.50-3351.10
