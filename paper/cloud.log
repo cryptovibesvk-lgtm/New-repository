@@ -1,139 +1,3 @@
-  SENSEX       first 1-min candle 83770.57-84004.72
-  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
-  ORB1:NIFTY: done for the day: trade made money
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-11-30 15:34 IST
-PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
-  BAJAJHLDNG   OR 11822.00-12123.00
-  ENRIN        OR 3208.70-3354.20
-  ABB          OR 7111.50-7155.00
-  SBILIFE      OR 1859.90-1875.00
-  HAL          OR 5093.70-5167.30
-  CLOSED HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  -> TARGET 5290.75 (12:10)  net Rs 2,215.51
-  CLOSED SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  -> SQUARE_OFF_15:15 1879.35 (15:15)  net Rs -130.81
-  CLOSED ABB          BUY 17 @ 7170.60 (11:50)  stop 7133.25  target 7226.65  -> TARGET 7230.00 (12:35)  net Rs 919.05
-  index today: NIFTY
-  NIFTY        first 1-min candle 25730.30-25781.05
-  SENSEX       first 1-min candle 83770.57-84004.72
-  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
-  ORB1:NIFTY: done for the day: trade made money
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-11-30 15:35 IST
-PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
-  BAJAJHLDNG   OR 11822.00-12123.00
-  ENRIN        OR 3208.70-3354.20
-  ABB          OR 7111.50-7155.00
-  SBILIFE      OR 1859.90-1875.00
-  HAL          OR 5093.70-5167.30
-  CLOSED HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  -> TARGET 5290.75 (12:10)  net Rs 2,215.51
-  CLOSED SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  -> SQUARE_OFF_15:15 1879.35 (15:15)  net Rs -130.81
-  CLOSED ABB          BUY 17 @ 7170.60 (11:50)  stop 7133.25  target 7226.65  -> TARGET 7230.00 (12:35)  net Rs 919.05
-  index today: NIFTY
-  NIFTY        first 1-min candle 25730.30-25781.05
-  SENSEX       first 1-min candle 83770.57-84004.72
-  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
-  ORB1:NIFTY: done for the day: trade made money
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +1 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +5 bars
-history INDIAVIX 1m: +0 bars
---- tick 2026-11-30 15:36 IST
-PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
-  BAJAJHLDNG   OR 11822.00-12123.00
-  ENRIN        OR 3208.70-3354.20
-  ABB          OR 7111.50-7155.00
-  SBILIFE      OR 1859.90-1875.00
-  HAL          OR 5093.70-5167.30
-  CLOSED HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  -> TARGET 5290.75 (12:10)  net Rs 2,215.51
-  CLOSED SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  -> SQUARE_OFF_15:15 1879.35 (15:15)  net Rs -130.81
-  CLOSED ABB          BUY 17 @ 7170.60 (11:50)  stop 7133.25  target 7226.65  -> TARGET 7230.00 (12:35)  net Rs 919.05
-  index today: NIFTY
-  NIFTY        first 1-min candle 25730.30-25781.05
-  SENSEX       first 1-min candle 83770.57-84004.72
-  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
-  ORB1:NIFTY: done for the day: trade made money
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-Stocks book: Rs 500,000 -> **Rs 503,072.45** (+0.61%), 27 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 494,359.60** (-1.13%), 21 trades  
-All closed trades: 48  |  wins 19 (40%)  |  avg R +0.12  |  charges Rs 5,942.20  
-Exits: target 10, stop 15, 15:15 square-off 8
-journal: /home/runner/work/New-repository/New-repository/paper/journal.md
---- tick 2026-11-30 15:37 IST
-PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
-  BAJAJHLDNG   OR 11822.00-12123.00
-  ENRIN        OR 3208.70-3354.20
-  ABB          OR 7111.50-7155.00
-  SBILIFE      OR 1859.90-1875.00
-  HAL          OR 5093.70-5167.30
-  CLOSED HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  -> TARGET 5290.75 (12:10)  net Rs 2,215.51
-  CLOSED SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  -> SQUARE_OFF_15:15 1879.35 (15:15)  net Rs -130.81
-  CLOSED ABB          BUY 17 @ 7170.60 (11:50)  stop 7133.25  target 7226.65  -> TARGET 7230.00 (12:35)  net Rs 919.05
-  index today: NIFTY
-  NIFTY        first 1-min candle 25730.30-25781.05
-  SENSEX       first 1-min candle 83770.57-84004.72
-  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
-  ORB1:NIFTY: done for the day: trade made money
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-Stocks book: Rs 500,000 -> **Rs 503,072.45** (+0.61%), 27 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 494,359.60** (-1.13%), 21 trades  
-All closed trades: 48  |  wins 19 (40%)  |  avg R +0.12  |  charges Rs 5,942.20  
-Exits: target 10, stop 15, 15:15 square-off 8
-journal: /home/runner/work/New-repository/New-repository/paper/journal.md
---- tick 2026-11-30 15:38 IST
-PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
-  BAJAJHLDNG   OR 11822.00-12123.00
-  ENRIN        OR 3208.70-3354.20
-  ABB          OR 7111.50-7155.00
-  SBILIFE      OR 1859.90-1875.00
-  HAL          OR 5093.70-5167.30
-  CLOSED HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  -> TARGET 5290.75 (12:10)  net Rs 2,215.51
-  CLOSED SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  -> SQUARE_OFF_15:15 1879.35 (15:15)  net Rs -130.81
-  CLOSED ABB          BUY 17 @ 7170.60 (11:50)  stop 7133.25  target 7226.65  -> TARGET 7230.00 (12:35)  net Rs 919.05
-  index today: NIFTY
-  NIFTY        first 1-min candle 25730.30-25781.05
-  SENSEX       first 1-min candle 83770.57-84004.72
-  ORB1     #1 BUY 195 NIFTY 25800 CE @ prem 157.61 (index 25812.75, SL 25792.75, 09:17)  195 TRAIL_STOP @ 25832.75 (prem 165.74)  net Rs 1,462.24
-  ORB1:NIFTY: done for the day: trade made money
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-Stocks book: Rs 500,000 -> **Rs 503,072.45** (+0.61%), 27 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 494,359.60** (-1.13%), 21 trades  
-All closed trades: 48  |  wins 19 (40%)  |  avg R +0.12  |  charges Rs 5,942.20  
-Exits: target 10, stop 15, 15:15 square-off 8
-journal: /home/runner/work/New-repository/New-repository/paper/journal.md
---- tick 2026-11-30 15:39 IST
-PAPER 2026-11-30  indices NIFTY, SENSEX  watchlist BAJAJHLDNG, ENRIN, ABB, SBILIFE, HAL
-  BAJAJHLDNG   OR 11822.00-12123.00
-  ENRIN        OR 3208.70-3354.20
-  ABB          OR 7111.50-7155.00
-  SBILIFE      OR 1859.90-1875.00
-  HAL          OR 5093.70-5167.30
   CLOSED HAL          BUY 24 @ 5194.60 (10:20)  stop 5130.50  target 5290.75  -> TARGET 5290.75 (12:10)  net Rs 2,215.51
   CLOSED SBILIFE      BUY 66 @ 1879.95 (10:25)  stop 1867.45  target 1898.70  -> SQUARE_OFF_15:15 1879.35 (15:15)  net Rs -130.81
   CLOSED ABB          BUY 17 @ 7170.60 (11:50)  stop 7133.25  target 7226.65  -> TARGET 7230.00 (12:35)  net Rs 919.05
@@ -298,3 +162,139 @@ history INDIAVIX 5m: +15 bars
 history NIFTY 1m: +75 bars
 history SENSEX 1m: +61 bars
 history INDIAVIX 1m: +75 bars
+--- tick 2026-12-01 10:32 IST
+PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
+  BSE          OR 4016.10-4084.00
+  TRENT        OR 3308.50-3351.10
+  SBILIFE      OR 1892.00-1908.60
+  BAJAJHLDNG   OR 12511.00-12889.00
+  HAL          OR 5247.00-5282.00
+  CLOSED HAL          BUY 23 @ 5320.20 (09:35)  stop 5264.50  target 5403.75  -> TARGET 5403.75 (10:20)  net Rs 1,830.48
+  CLOSED SBILIFE      BUY 65 @ 1912.80 (09:35)  stop 1900.30  target 1931.55  -> STOP 1899.30 (09:50)  net Rs -968.56
+  note BSE: 09:30 skipped: opening range too wide (2.2%)
+  index today: NIFTY
+  NIFTY        first 1-min candle 25934.05-26031.70
+  SENSEX       first 1-min candle 84529.19-84892.41
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+--- tick 2026-12-01 10:33 IST
+PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
+  BSE          OR 4016.10-4084.00
+  TRENT        OR 3308.50-3351.10
+  SBILIFE      OR 1892.00-1908.60
+  BAJAJHLDNG   OR 12511.00-12889.00
+  HAL          OR 5247.00-5282.00
+  CLOSED HAL          BUY 23 @ 5320.20 (09:35)  stop 5264.50  target 5403.75  -> TARGET 5403.75 (10:20)  net Rs 1,830.48
+  CLOSED SBILIFE      BUY 65 @ 1912.80 (09:35)  stop 1900.30  target 1931.55  -> STOP 1899.30 (09:50)  net Rs -968.56
+  note BSE: 09:30 skipped: opening range too wide (2.2%)
+  index today: NIFTY
+  NIFTY        first 1-min candle 25934.05-26031.70
+  SENSEX       first 1-min candle 84529.19-84892.41
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+--- tick 2026-12-01 10:34 IST
+PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
+  BSE          OR 4016.10-4084.00
+  TRENT        OR 3308.50-3351.10
+  SBILIFE      OR 1892.00-1908.60
+  BAJAJHLDNG   OR 12511.00-12889.00
+  HAL          OR 5247.00-5282.00
+  CLOSED HAL          BUY 23 @ 5320.20 (09:35)  stop 5264.50  target 5403.75  -> TARGET 5403.75 (10:20)  net Rs 1,830.48
+  CLOSED SBILIFE      BUY 65 @ 1912.80 (09:35)  stop 1900.30  target 1931.55  -> STOP 1899.30 (09:50)  net Rs -968.56
+  note BSE: 09:30 skipped: opening range too wide (2.2%)
+  index today: NIFTY
+  NIFTY        first 1-min candle 25934.05-26031.70
+  SENSEX       first 1-min candle 84529.19-84892.41
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+--- tick 2026-12-01 10:35 IST
+PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
+  BSE          OR 4016.10-4084.00
+  TRENT        OR 3308.50-3351.10
+  SBILIFE      OR 1892.00-1908.60
+  BAJAJHLDNG   OR 12511.00-12889.00
+  HAL          OR 5247.00-5282.00
+  CLOSED HAL          BUY 23 @ 5320.20 (09:35)  stop 5264.50  target 5403.75  -> TARGET 5403.75 (10:20)  net Rs 1,830.48
+  CLOSED SBILIFE      BUY 65 @ 1912.80 (09:35)  stop 1900.30  target 1931.55  -> STOP 1899.30 (09:50)  net Rs -968.56
+  note BSE: 09:30 skipped: opening range too wide (2.2%)
+  index today: NIFTY
+  NIFTY        first 1-min candle 25934.05-26031.70
+  SENSEX       first 1-min candle 84529.19-84892.41
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+--- tick 2026-12-01 10:36 IST
+PAPER 2026-12-01  indices NIFTY, SENSEX  watchlist BSE, TRENT, SBILIFE, BAJAJHLDNG, HAL
+  BSE          OR 4016.10-4084.00
+  TRENT        OR 3308.50-3351.10
+  SBILIFE      OR 1892.00-1908.60
+  BAJAJHLDNG   OR 12511.00-12889.00
+  HAL          OR 5247.00-5282.00
+  CLOSED HAL          BUY 23 @ 5320.20 (09:35)  stop 5264.50  target 5403.75  -> TARGET 5403.75 (10:20)  net Rs 1,830.48
+  CLOSED SBILIFE      BUY 65 @ 1912.80 (09:35)  stop 1900.30  target 1931.55  -> STOP 1899.30 (09:50)  net Rs -968.56
+  note BSE: 09:30 skipped: opening range too wide (2.2%)
+  index today: NIFTY
+  NIFTY        first 1-min candle 25934.05-26031.70
+  SENSEX       first 1-min candle 84529.19-84892.41
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+history NIFTY 5m: +1 bars
+history SENSEX 5m: +3 bars
+history INDIAVIX 5m: +1 bars
+history NIFTY 1m: +6 bars
+history SENSEX 1m: +7 bars
+history INDIAVIX 1m: +6 bars
