@@ -3311,7 +3311,7 @@
             "symbol": "NIFTY 25900 CE",
             "trade_no": 2,
             "window": "ATM 14:30-15:15",
-            "status": "OPEN",
+            "status": "CLOSED",
             "why": "ATM 14:30-15:15: sell ATM CE at 14:30, index 25921.60",
             "entry_time": "2026-12-01T14:30:00+05:30",
             "entry_index": 25921.6,
@@ -3320,7 +3320,7 @@
             "lot": 65,
             "lots": 2,
             "qty": 130,
-            "qty_open": 130,
+            "qty_open": 0,
             "book_qty": 0,
             "stop_index": null,
             "initial_stop": null,
@@ -3330,13 +3330,25 @@
             "best_points": 0.0,
             "stop_moves": [],
             "risk_at_stop": 3478.83,
-            "legs": [],
-            "gross_pnl": 0.0,
-            "charges": 0.0,
-            "net_pnl": 0.0,
-            "last_index": 25971.0,
-            "last_premium": 74.72,
-            "unrealised": -2756.21
+            "legs": [
+              {
+                "time": "2026-12-01T15:15:00+05:30",
+                "qty": 130,
+                "lots": 2,
+                "index": 25989.7,
+                "premium": 91.03,
+                "reason": "TIME_EXIT_15:15"
+              }
+            ],
+            "gross_pnl": -4876.3,
+            "charges": 65.89,
+            "net_pnl": -4942.19,
+            "exit_time": "2026-12-01T15:15:00+05:30",
+            "exit_reason": "TIME_EXIT_15:15",
+            "exit_index": 25989.7,
+            "exit": 91.03,
+            "r_multiple": -1.42,
+            "entry": 53.52
           },
           {
             "strategy": "SELL_TIME",
@@ -3348,7 +3360,7 @@
             "symbol": "NIFTY 25900 PE",
             "trade_no": 2,
             "window": "ATM 14:30-15:15",
-            "status": "OPEN",
+            "status": "CLOSED",
             "why": "ATM 14:30-15:15: sell ATM PE at 14:30, index 25921.60",
             "entry_time": "2026-12-01T14:30:00+05:30",
             "entry_index": 25921.6,
@@ -3357,7 +3369,7 @@
             "lot": 65,
             "lots": 2,
             "qty": 130,
-            "qty_open": 130,
+            "qty_open": 0,
             "book_qty": 0,
             "stop_index": null,
             "initial_stop": null,
@@ -3367,13 +3379,25 @@
             "best_points": 0.0,
             "stop_moves": [],
             "risk_at_stop": 2009.06,
-            "legs": [],
-            "gross_pnl": 0.0,
-            "charges": 0.0,
-            "net_pnl": 0.0,
-            "last_index": 25971.0,
-            "last_premium": 3.37,
-            "unrealised": 3580.81
+            "legs": [
+              {
+                "time": "2026-12-01T15:15:00+05:30",
+                "qty": 130,
+                "lots": 2,
+                "index": 25989.7,
+                "premium": 0.84,
+                "reason": "TIME_EXIT_15:15"
+              }
+            ],
+            "gross_pnl": 3909.1,
+            "charges": 54.97,
+            "net_pnl": 3854.13,
+            "exit_time": "2026-12-01T15:15:00+05:30",
+            "exit_reason": "TIME_EXIT_15:15",
+            "exit_index": 25989.7,
+            "exit": 0.84,
+            "r_multiple": 1.92,
+            "entry": 30.91
           }
         ],
         "notes": {},
@@ -3397,7 +3421,7 @@
             "done": false,
             "note": "",
             "active": true,
-            "net": 14439.95
+            "net": 13351.89
           },
           "ORB1:SENSEX": {
             "trades": 0,
@@ -3423,13 +3447,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25949.35,
-            "ema21": 25933.33,
+            "ema9": 25957.42,
+            "ema21": 25938.46,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84581.13,
-            "ema21": 84525.94,
+            "ema9": 84578.47,
+            "ema21": 84533.59,
             "setup": null
           }
         },
@@ -3443,7 +3467,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-01T15:10:05+05:30",
+      "updated_at": "2026-12-01T15:15:05+05:30",
       "final": false
     }
   }
