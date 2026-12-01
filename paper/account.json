@@ -3236,9 +3236,9 @@
             "gross_pnl": 0.0,
             "charges": 0.0,
             "net_pnl": 0.0,
-            "last_index": 26016.25,
-            "last_premium": 81.45,
-            "unrealised": 1571.17
+            "last_index": 25987.35,
+            "last_premium": 65.85,
+            "unrealised": 3600.24
           },
           {
             "strategy": "SELL_TIME",
@@ -3273,9 +3273,9 @@
             "gross_pnl": 0.0,
             "charges": 0.0,
             "net_pnl": 0.0,
-            "last_index": 26016.25,
-            "last_premium": 26.77,
-            "unrealised": 5625.15
+            "last_index": 25987.35,
+            "last_premium": 34.14,
+            "unrealised": 4666.88
           }
         ],
         "notes": {},
@@ -3325,13 +3325,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25939.61,
-            "ema21": 25926.65,
+            "ema9": 25949.58,
+            "ema21": 25932.36,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84388.07,
-            "ema21": 84365.25,
+            "ema9": 84438.58,
+            "ema21": 84393.55,
             "setup": null
           }
         },
@@ -3345,7 +3345,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-01T12:26:05+05:30",
+      "updated_at": "2026-12-01T12:31:05+05:30",
       "final": false
     }
   }
