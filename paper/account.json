@@ -3649,32 +3649,32 @@
             "symbol": "SENSEX 83400 PE",
             "trade_no": 2,
             "status": "OPEN",
-            "why": "retest of 9 EMA 83440.4 after bearish cross, closed below",
-            "entry_time": "2026-12-02T11:51:05+05:30",
-            "entry_index": 83431.18,
-            "entry_premium": 392.69,
+            "why": "retest of 9 EMA 83427.7 after bearish cross, closed below",
+            "entry_time": "2026-12-02T11:52:05+05:30",
+            "entry_index": 83417.54,
+            "entry_premium": 398.87,
             "vix": 16.06,
             "lot": 20,
             "lots": 7.0,
             "qty": 140,
             "qty_open": 140,
             "book_qty": 100,
-            "stop_index": 83477.85,
-            "initial_stop": 83477.85,
-            "sl_premium": 370.05,
-            "partial_index": 83331.18,
+            "stop_index": 83458.97,
+            "initial_stop": 83458.97,
+            "sl_premium": 378.39,
+            "partial_index": 83317.54,
             "partial_done": false,
             "protected": false,
-            "best_points": 15.57,
+            "best_points": 83.22,
             "stop_moves": [],
-            "risk_at_stop": 3170.3,
+            "risk_at_stop": 2867.11,
             "legs": [],
             "gross_pnl": 0.0,
             "charges": 0.0,
             "net_pnl": 0.0,
-            "last_index": 83415.61,
-            "last_premium": 400.44,
-            "unrealised": 1085.07
+            "last_index": 83380.79,
+            "last_premium": 418.02,
+            "unrealised": 2680.58
           }
         ],
         "notes": {},
@@ -3724,13 +3724,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25587.29,
-            "ema21": 25611.54,
+            "ema9": 25578.03,
+            "ema21": 25605.13,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83435.41,
-            "ema21": 83439.65,
+            "ema9": 83411.59,
+            "ema21": 83426.06,
             "setup": "PE"
           }
         },
@@ -3744,7 +3744,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-02T12:02:05+05:30",
+      "updated_at": "2026-12-02T12:07:05+05:30",
       "final": false
     }
   }
