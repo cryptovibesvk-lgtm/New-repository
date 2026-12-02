@@ -3509,7 +3509,7 @@
       "trades": [
         {
           "symbol": "DIVISLAB",
-          "status": "OPEN",
+          "status": "CLOSED",
           "entry_time": "2026-12-02T09:30:00+05:30",
           "entry": 12205.1,
           "stop": 12118.0,
@@ -3522,11 +3522,13 @@
           "or_high": 12160.0,
           "or_low": 12076.0,
           "or_mid": 12118.0,
-          "gross_pnl": 0.0,
-          "charges": 0.0,
-          "net_pnl": 0.0,
-          "last": 12268.0,
-          "unrealised": 629.0
+          "gross_pnl": 1306.5,
+          "charges": 90.88,
+          "net_pnl": 1215.62,
+          "exit": 12335.75,
+          "exit_time": "2026-12-02T11:25:00+05:30",
+          "exit_reason": "TARGET",
+          "r_multiple": 1.26
         },
         {
           "symbol": "AXISBANK",
@@ -3635,13 +3637,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25598.55,
-            "ema21": 25632.91,
+            "ema9": 25602.42,
+            "ema21": 25631.55,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83386.72,
-            "ema21": 83437.85,
+            "ema9": 83389.92,
+            "ema21": 83434.67,
             "setup": null
           }
         },
@@ -3655,7 +3657,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-02T11:26:05+05:30",
+      "updated_at": "2026-12-02T11:30:05+05:30",
       "final": false
     }
   }
