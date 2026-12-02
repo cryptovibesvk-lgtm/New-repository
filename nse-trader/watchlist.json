@@ -1,93 +1,93 @@
 {
-  "generated_ist": "2026-12-01T10:30:52+05:30",
+  "generated_ist": "2026-12-02T10:35:15+05:30",
   "mode": "daily",
   "universe": "nifty100",
   "scanned": 100,
   "matched": 5,
   "items": [
     {
-      "symbol": "BSE",
-      "ltp": 4125.6,
-      "chg_pct": 1.8,
-      "setup": "20D_BREAKOUT,BULL_FLAG",
-      "score": 76,
-      "note": "close above prior 20-day pivot 4079.90; 7.4% impulse, 0.7% pullback",
-      "turnover_cr": 1673.22,
-      "rsi14": 72.6,
-      "volume_ratio": 0.45,
+      "symbol": "DIVISLAB",
+      "ltp": 12270.0,
+      "chg_pct": 0.92,
+      "setup": "20D_BREAKOUT,52W_HIGH_PROX",
+      "score": 64,
+      "note": "close above prior 20-day pivot 12158.50; 0.2% below 52-week high",
+      "turnover_cr": 1061.41,
+      "rsi14": 77.6,
+      "volume_ratio": 0.23,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 4079.9,
-        "stop_hint": 4004.6
+        "pivot": 12158.5,
+        "stop_hint": 11949.0
       }
     },
     {
-      "symbol": "TRENT",
-      "ltp": 3323.3,
-      "chg_pct": 0.43,
-      "setup": "20D_BREAKOUT,BULL_FLAG",
-      "score": 76,
-      "note": "close above prior 20-day pivot 3355.40; 8.8% impulse, 1.2% pullback",
-      "turnover_cr": 355.09,
-      "rsi14": 67.5,
+      "symbol": "ADANIGREEN",
+      "ltp": 1226.7,
+      "chg_pct": 0.96,
+      "setup": "OVERSOLD,OVERSOLD_BOUNCE",
+      "score": 48,
+      "note": "RSI14 34.5; RSI turned up 32.4->34.5",
+      "turnover_cr": 496.27,
+      "rsi14": 34.5,
+      "volume_ratio": 0.35,
+      "levels": {
+        "or_high": null,
+        "or_low": null,
+        "pivot": 1479.0,
+        "stop_hint": 1179.2
+      }
+    },
+    {
+      "symbol": "ABB",
+      "ltp": 7358.5,
+      "chg_pct": 0.62,
+      "setup": "20D_BREAKOUT",
+      "score": 48,
+      "note": "close above prior 20-day pivot 7313.00",
+      "turnover_cr": 253.22,
+      "rsi14": 65.0,
+      "volume_ratio": 0.54,
+      "levels": {
+        "or_high": null,
+        "or_low": null,
+        "pivot": 7313.0,
+        "stop_hint": 7153.9
+      }
+    },
+    {
+      "symbol": "AXISBANK",
+      "ltp": 1401.1,
+      "chg_pct": 0.73,
+      "setup": "BULL_FLAG",
+      "score": 42,
+      "note": "10.3% impulse, 4.7% pullback",
+      "turnover_cr": 1112.75,
+      "rsi14": 62.0,
       "volume_ratio": 0.16,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 3355.4,
-        "stop_hint": 3243.7
+        "pivot": 1458.9,
+        "stop_hint": 1366.55
       }
     },
     {
-      "symbol": "SBILIFE",
-      "ltp": 1891.8,
-      "chg_pct": 1.93,
-      "setup": "20D_BREAKOUT,BULL_FLAG",
-      "score": 76,
-      "note": "close above prior 20-day pivot 1862.00; 7.3% impulse, 0.3% pullback",
-      "turnover_cr": 207.41,
-      "rsi14": 69.4,
-      "volume_ratio": 0.39,
+      "symbol": "MAXHEALTH",
+      "ltp": 1037.2,
+      "chg_pct": 0.23,
+      "setup": "BULL_FLAG",
+      "score": 42,
+      "note": "21.1% impulse, 6.6% pullback",
+      "turnover_cr": 416.42,
+      "rsi14": 61.1,
+      "volume_ratio": 0.09,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 1862.0,
-        "stop_hint": 1848.35
-      }
-    },
-    {
-      "symbol": "BAJAJHLDNG",
-      "ltp": 12579.0,
-      "chg_pct": 0.17,
-      "setup": "20D_BREAKOUT,52W_HIGH_PROX",
-      "score": 67,
-      "note": "close above prior 20-day pivot 12798.00; 2.5% below 52-week high",
-      "turnover_cr": 53.73,
-      "rsi14": 70.2,
-      "volume_ratio": 1.38,
-      "levels": {
-        "or_high": null,
-        "or_low": null,
-        "pivot": 12798.0,
-        "stop_hint": 12177.2
-      }
-    },
-    {
-      "symbol": "HAL",
-      "ltp": 5398.0,
-      "chg_pct": 2.35,
-      "setup": "20D_BREAKOUT,52W_HIGH_PROX",
-      "score": 64,
-      "note": "close above prior 20-day pivot 5306.00; 0.4% below 52-week high",
-      "turnover_cr": 556.95,
-      "rsi14": 72.4,
-      "volume_ratio": 0.92,
-      "levels": {
-        "or_high": null,
-        "or_low": null,
-        "pivot": 5306.0,
-        "stop_hint": 5260.0
+        "pivot": 1107.7,
+        "stop_hint": 1007.75
       }
     }
   ],

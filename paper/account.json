@@ -3469,6 +3469,194 @@
       },
       "updated_at": "2026-12-01T17:49:38+05:30",
       "final": true
+    },
+    "2026-12-02": {
+      "watchlist": [
+        "DIVISLAB",
+        "ADANIGREEN",
+        "ABB",
+        "AXISBANK",
+        "MAXHEALTH"
+      ],
+      "scanned_at": "2026-12-02T10:35:15+05:30",
+      "ranges": {
+        "DIVISLAB": {
+          "or_high": 12160.0,
+          "or_low": 12076.0,
+          "or_mid": 12118.0
+        },
+        "ADANIGREEN": {
+          "or_high": 1233.7,
+          "or_low": 1221.0,
+          "or_mid": 1227.35
+        },
+        "ABB": {
+          "or_high": 7518.5,
+          "or_low": 7360.0,
+          "or_mid": 7439.25
+        },
+        "AXISBANK": {
+          "or_high": 1407.4,
+          "or_low": 1396.8,
+          "or_mid": 1402.1
+        },
+        "MAXHEALTH": {
+          "or_high": 1044.9,
+          "or_low": 1024.4,
+          "or_mid": 1034.65
+        }
+      },
+      "trades": [
+        {
+          "symbol": "DIVISLAB",
+          "status": "OPEN",
+          "entry_time": "2026-12-02T09:30:00+05:30",
+          "entry": 12205.1,
+          "stop": 12118.0,
+          "target": 12335.75,
+          "qty": 10,
+          "segment": "CASH",
+          "margin": 122051.0,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 961.26,
+          "or_high": 12160.0,
+          "or_low": 12076.0,
+          "or_mid": 12118.0,
+          "gross_pnl": 0.0,
+          "charges": 0.0,
+          "net_pnl": 0.0,
+          "last": 12270.0,
+          "unrealised": 649.0
+        },
+        {
+          "symbol": "AXISBANK",
+          "status": "CLOSED",
+          "entry_time": "2026-12-02T09:35:00+05:30",
+          "entry": 1408.25,
+          "stop": 1402.1,
+          "target": 1417.5,
+          "qty": 89,
+          "segment": "CASH",
+          "margin": 125334.25,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 638.86,
+          "or_high": 1407.4,
+          "or_low": 1396.8,
+          "or_mid": 1402.1,
+          "gross_pnl": -614.1,
+          "charges": 91.5,
+          "net_pnl": -705.6,
+          "exit": 1401.35,
+          "exit_time": "2026-12-02T10:15:00+05:30",
+          "exit_reason": "STOP",
+          "r_multiple": -1.1
+        },
+        {
+          "symbol": "ADANIGREEN",
+          "status": "CLOSED",
+          "entry_time": "2026-12-02T09:40:00+05:30",
+          "entry": 1237.15,
+          "stop": 1227.35,
+          "target": 1251.85,
+          "qty": 101,
+          "segment": "CASH",
+          "margin": 124952.15,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 1081.05,
+          "or_high": 1233.7,
+          "or_low": 1221.0,
+          "or_mid": 1227.35,
+          "gross_pnl": -1055.45,
+          "charges": 91.23,
+          "net_pnl": -1146.68,
+          "exit": 1226.7,
+          "exit_time": "2026-12-02T10:10:00+05:30",
+          "exit_reason": "STOP",
+          "r_multiple": -1.06
+        }
+      ],
+      "notes": {},
+      "options": {
+        "levels": {
+          "NIFTY": {
+            "high": 25808.95,
+            "low": 25706.4
+          },
+          "SENSEX": {
+            "high": 84104.94,
+            "low": 83775.79
+          }
+        },
+        "trades": [],
+        "notes": {},
+        "status": {
+          "ORB1:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21",
+            "active": false,
+            "net": 0
+          },
+          "EMA9_21:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "NIFTY EMA9_21 is not in the schedule",
+            "active": false,
+            "net": 0
+          },
+          "SELL_TIME:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21",
+            "active": false,
+            "net": 0
+          },
+          "ORB1:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "SENSEX ORB1 is not in the schedule",
+            "active": true,
+            "net": 0
+          },
+          "EMA9_21:SENSEX": {
+            "trades": 0,
+            "done": false,
+            "note": "",
+            "active": true,
+            "net": 0
+          },
+          "SELL_TIME:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "SENSEX SELL_TIME is not in the schedule",
+            "active": true,
+            "net": 0
+          }
+        },
+        "ema": {
+          "NIFTY": {
+            "ema9": 25628.11,
+            "ema21": 25697.92,
+            "setup": null
+          },
+          "SENSEX": {
+            "ema9": 83546.49,
+            "ema21": 83795.11,
+            "setup": null
+          }
+        },
+        "index_today": "SENSEX",
+        "strategy_today": "EMA9_21",
+        "schedule": {
+          "Mon": "NIFTY ORB1",
+          "Tue": "NIFTY SELL_TIME",
+          "Wed": "SENSEX EMA9_21",
+          "Thu": "SENSEX EMA9_21",
+          "Fri": "NIFTY ORB1"
+        }
+      },
+      "updated_at": "2026-12-02T10:35:15+05:30",
+      "final": false
     }
   }
 }
