@@ -3638,6 +3638,43 @@
             "exit": 375.53,
             "r_multiple": -0.98,
             "entry": 396.56
+          },
+          {
+            "strategy": "EMA9_21",
+            "underlying": "SENSEX",
+            "side": "PE",
+            "strike": 83400,
+            "action": "BUY",
+            "expiry": "2026-12-03",
+            "symbol": "SENSEX 83400 PE",
+            "trade_no": 2,
+            "status": "OPEN",
+            "why": "retest of 9 EMA 83440.4 after bearish cross, closed below",
+            "entry_time": "2026-12-02T11:51:05+05:30",
+            "entry_index": 83431.18,
+            "entry_premium": 392.69,
+            "vix": 16.06,
+            "lot": 20,
+            "lots": 7.0,
+            "qty": 140,
+            "qty_open": 140,
+            "book_qty": 100,
+            "stop_index": 83477.85,
+            "initial_stop": 83477.85,
+            "sl_premium": 370.05,
+            "partial_index": 83331.18,
+            "partial_done": false,
+            "protected": false,
+            "best_points": 15.57,
+            "stop_moves": [],
+            "risk_at_stop": 3170.3,
+            "legs": [],
+            "gross_pnl": 0.0,
+            "charges": 0.0,
+            "net_pnl": 0.0,
+            "last_index": 83415.61,
+            "last_premium": 400.44,
+            "unrealised": 1085.07
           }
         ],
         "notes": {},
@@ -3671,7 +3708,7 @@
             "net": 0
           },
           "EMA9_21:SENSEX": {
-            "trades": 1,
+            "trades": 2,
             "done": false,
             "note": "",
             "active": true,
@@ -3692,8 +3729,8 @@
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83443.09,
-            "ema21": 83443.45,
+            "ema9": 83435.41,
+            "ema21": 83439.65,
             "setup": "PE"
           }
         },
@@ -3707,7 +3744,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-02T12:01:05+05:30",
+      "updated_at": "2026-12-02T12:02:05+05:30",
       "final": false
     }
   }
