@@ -3665,7 +3665,7 @@
             "partial_index": 83317.54,
             "partial_done": true,
             "protected": true,
-            "best_points": 128.91,
+            "best_points": 175.43,
             "stop_moves": [
               {
                 "time": "2026-12-02T12:00:00+05:30",
@@ -3687,9 +3687,9 @@
             "gross_pnl": 0.0,
             "charges": 0.0,
             "net_pnl": 0.0,
-            "last_index": 83307.86,
-            "last_premium": 452.91,
-            "unrealised": 6855.64
+            "last_index": 83242.11,
+            "last_premium": 486.69,
+            "unrealised": 8206.63
           }
         ],
         "notes": {},
@@ -3739,13 +3739,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25573.12,
-            "ema21": 25600.43,
+            "ema9": 25571.95,
+            "ema21": 25597.42,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83370.54,
-            "ema21": 83403.09,
+            "ema9": 83326.93,
+            "ema21": 83376.63,
             "setup": "PE"
           }
         },
@@ -3759,7 +3759,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-02T12:12:05+05:30",
+      "updated_at": "2026-12-02T12:17:05+05:30",
       "final": false
     }
   }
