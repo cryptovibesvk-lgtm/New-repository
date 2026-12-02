@@ -3525,8 +3525,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 12246.0,
-          "unrealised": 409.0
+          "last": 12274.0,
+          "unrealised": 689.0
         },
         {
           "symbol": "AXISBANK",
@@ -3635,13 +3635,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25603.48,
-            "ema21": 25668.41,
+            "ema9": 25598.39,
+            "ema21": 25660.19,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83472.17,
-            "ema21": 83626.56,
+            "ema9": 83453.14,
+            "ema21": 83589.6,
             "setup": null
           }
         },
@@ -3655,7 +3655,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-02T10:51:05+05:30",
+      "updated_at": "2026-12-02T10:56:05+05:30",
       "final": false
     }
   }
