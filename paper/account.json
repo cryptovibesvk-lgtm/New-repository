@@ -3657,24 +3657,39 @@
             "lot": 20,
             "lots": 7.0,
             "qty": 140,
-            "qty_open": 140,
+            "qty_open": 40,
             "book_qty": 100,
-            "stop_index": 83458.97,
+            "stop_index": 83417.54,
             "initial_stop": 83458.97,
             "sl_premium": 378.39,
             "partial_index": 83317.54,
-            "partial_done": false,
-            "protected": false,
-            "best_points": 83.22,
-            "stop_moves": [],
+            "partial_done": true,
+            "protected": true,
+            "best_points": 128.91,
+            "stop_moves": [
+              {
+                "time": "2026-12-02T12:00:00+05:30",
+                "stop": 83417.54,
+                "why": "+100 pts booked -> stop break-even"
+              }
+            ],
             "risk_at_stop": 2867.11,
-            "legs": [],
+            "legs": [
+              {
+                "time": "2026-12-02T12:00:00+05:30",
+                "qty": 100,
+                "lots": 5.0,
+                "index": 83317.54,
+                "premium": 445.81,
+                "reason": "PARTIAL_+100"
+              }
+            ],
             "gross_pnl": 0.0,
             "charges": 0.0,
             "net_pnl": 0.0,
-            "last_index": 83380.79,
-            "last_premium": 418.02,
-            "unrealised": 2680.58
+            "last_index": 83307.86,
+            "last_premium": 452.91,
+            "unrealised": 6855.64
           }
         ],
         "notes": {},
@@ -3724,13 +3739,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25578.03,
-            "ema21": 25605.13,
+            "ema9": 25573.12,
+            "ema21": 25600.43,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83411.59,
-            "ema21": 83426.06,
+            "ema9": 83370.54,
+            "ema21": 83403.09,
             "setup": "PE"
           }
         },
@@ -3744,7 +3759,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-02T12:07:05+05:30",
+      "updated_at": "2026-12-02T12:12:05+05:30",
       "final": false
     }
   }
