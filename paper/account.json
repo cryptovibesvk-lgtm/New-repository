@@ -3750,14 +3750,14 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25617.42,
-            "ema21": 25613.83,
+            "ema9": 25616.4,
+            "ema21": 25613.69,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83515.32,
-            "ema21": 83502.97,
-            "setup": "CE"
+            "ema9": 83471.21,
+            "ema21": 83482.93,
+            "setup": "PE"
           }
         },
         "index_today": "SENSEX",
@@ -3770,7 +3770,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-02T13:52:05+05:30",
+      "updated_at": "2026-12-02T13:57:06+05:30",
       "final": false
     }
   }
