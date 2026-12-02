@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 503,072.45** (+0.61%), 27 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 494,359.60** (-1.13%), 21 trades  
-All closed trades: 48  |  wins 19 (40%)  |  avg R +0.12  |  charges Rs 5,942.20  
-Exits: target 10, stop 15, 15:15 square-off 8
+Stocks book: Rs 500,000 -> **Rs 503,297.71** (+0.66%), 32 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 511,582.97** (+2.32%), 27 trades  
+All closed trades: 59  |  wins 25 (42%)  |  avg R +0.16  |  charges Rs 7,009.67  
+Exits: target 12, stop 18, 15:15 square-off 8
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -55,5 +55,16 @@ Exits: target 10, stop 15, 15:15 square-off 8
 | 2026-11-30 | SBILIFE | 66 | 1879.95 @ 10:25 | 1879.35 @ 15:15 | SQUARE_OFF_15:15 | -130.81 | -0.14 |
 | 2026-11-30 | ABB | 17 | 7170.60 @ 11:50 | 7230.00 @ 12:35 | TARGET | 919.05 | +1.27 |
 | 2026-11-30 | ORB1 NIFTY 25800 CE | 195 | 157.61 @ 09:17 | 195 TRAIL_STOP 165.74 | TRAIL_STOP | 1,462.24 | +0.69 |
+| 2026-12-01 | HAL | 23 | 5320.20 @ 09:35 | 5403.75 @ 10:20 | TARGET | 1,830.48 | +1.33 |
+| 2026-12-01 | SBILIFE | 65 | 1912.80 @ 09:35 | 1899.30 @ 09:50 | STOP | -968.56 | -1.07 |
+| 2026-12-01 | SELL_TIME NIFTY 26000 CE | 130 | 93.54 @ 09:16 | 130 TIME_EXIT_14:25 11.63 | TIME_EXIT_14:25 | 10,577.07 | +1.74 |
+| 2026-12-01 | SELL_TIME NIFTY 25900 PE | 130 | 70.04 @ 09:16 | 130 TIME_EXIT_14:25 39.81 | TIME_EXIT_14:25 | 3,862.88 | +0.85 |
+| 2026-12-01 | SELL_TIME NIFTY 25900 CE | 130 | 53.52 @ 14:30 | 130 TIME_EXIT_15:15 91.04 | TIME_EXIT_15:15 | -4,943.49 | -1.42 |
+| 2026-12-01 | SELL_TIME NIFTY 25900 PE | 130 | 30.91 @ 14:30 | 130 TIME_EXIT_15:15 0.85 | TIME_EXIT_15:15 | 3,852.83 | +1.92 |
+| 2026-12-02 | DIVISLAB | 10 | 12205.10 @ 09:30 | 12335.75 @ 11:25 | TARGET | 1,215.62 | +1.26 |
+| 2026-12-02 | AXISBANK | 89 | 1408.25 @ 09:35 | 1401.35 @ 10:15 | STOP | -705.60 | -1.10 |
+| 2026-12-02 | ADANIGREEN | 101 | 1237.15 @ 09:40 | 1226.70 @ 10:10 | STOP | -1,146.68 | -1.06 |
+| 2026-12-02 | EMA9_21 SENSEX 83400 PE | 100 | 396.56 @ 11:40 | 100 EMA9_CLOSE 375.53 | EMA9_CLOSE | -2,240.18 | -0.98 |
+| 2026-12-02 | EMA9_21 SENSEX 83400 PE | 140 | 398.87 @ 11:52 | 100 PARTIAL_+100 445.81; 40 EMA9_CLOSE 439.76 | EMA9_CLOSE | 6,114.26 | +2.13 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.

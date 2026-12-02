@@ -3755,8 +3755,8 @@
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83456.73,
-            "ema21": 83472.24,
+            "ema9": 83202.13,
+            "ema21": 83355.1,
             "setup": "PE"
           }
         },
@@ -3770,8 +3770,8 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-02T15:32:05+05:30",
-      "final": false
+      "updated_at": "2026-12-02T15:37:05+05:30",
+      "final": true
     }
   }
 }
