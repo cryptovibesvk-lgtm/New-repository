@@ -3648,7 +3648,7 @@
             "expiry": "2026-12-03",
             "symbol": "SENSEX 83400 PE",
             "trade_no": 2,
-            "status": "OPEN",
+            "status": "CLOSED",
             "why": "retest of 9 EMA 83427.7 after bearish cross, closed below",
             "entry_time": "2026-12-02T11:52:05+05:30",
             "entry_index": 83417.54,
@@ -3657,7 +3657,7 @@
             "lot": 20,
             "lots": 7.0,
             "qty": 140,
-            "qty_open": 40,
+            "qty_open": 0,
             "book_qty": 100,
             "stop_index": 83417.54,
             "initial_stop": 83458.97,
@@ -3682,14 +3682,25 @@
                 "index": 83317.54,
                 "premium": 445.81,
                 "reason": "PARTIAL_+100"
+              },
+              {
+                "time": "2026-12-02T12:15:00+05:30",
+                "qty": 40,
+                "lots": 2.0,
+                "index": 83316.04,
+                "premium": 441.15,
+                "reason": "EMA9_CLOSE"
               }
             ],
-            "gross_pnl": 0.0,
-            "charges": 0.0,
-            "net_pnl": 0.0,
-            "last_index": 83252.06,
-            "last_premium": 477.96,
-            "unrealised": 7857.69
+            "gross_pnl": 6385.2,
+            "charges": 215.45,
+            "net_pnl": 6169.75,
+            "exit_time": "2026-12-02T12:15:00+05:30",
+            "exit_reason": "EMA9_CLOSE",
+            "exit_index": 83316.04,
+            "exit": 441.15,
+            "r_multiple": 2.15,
+            "entry": 398.87
           }
         ],
         "notes": {},
@@ -3724,10 +3735,10 @@
           },
           "EMA9_21:SENSEX": {
             "trades": 2,
-            "done": false,
-            "note": "",
+            "done": true,
+            "note": "done for the day: trade made money",
             "active": true,
-            "net": -2240.18
+            "net": 3929.57
           },
           "SELL_TIME:SENSEX": {
             "trades": 0,
@@ -3739,13 +3750,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25568.93,
-            "ema21": 25593.73,
+            "ema9": 25566.77,
+            "ema21": 25590.49,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83297.05,
-            "ema21": 83353.05,
+            "ema9": 83305.63,
+            "ema21": 83348.1,
             "setup": "PE"
           }
         },
@@ -3759,7 +3770,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-02T12:22:05+05:30",
+      "updated_at": "2026-12-02T12:27:05+05:30",
       "final": false
     }
   }
