@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 503,297.71** (+0.66%), 32 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 511,582.97** (+2.32%), 27 trades  
-All closed trades: 59  |  wins 25 (42%)  |  avg R +0.16  |  charges Rs 7,009.67  
-Exits: target 12, stop 18, 15:15 square-off 8
+Stocks book: Rs 500,000 -> **Rs 499,323.99** (-0.14%), 35 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 515,864.70** (+3.17%), 28 trades  
+All closed trades: 63  |  wins 26 (41%)  |  avg R +0.14  |  charges Rs 7,535.06  
+Exits: target 12, stop 20, 15:15 square-off 9
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -66,5 +66,9 @@ Exits: target 12, stop 18, 15:15 square-off 8
 | 2026-12-02 | ADANIGREEN | 101 | 1237.15 @ 09:40 | 1226.70 @ 10:10 | STOP | -1,146.68 | -1.06 |
 | 2026-12-02 | EMA9_21 SENSEX 83400 PE | 100 | 396.56 @ 11:40 | 100 EMA9_CLOSE 375.53 | EMA9_CLOSE | -2,240.18 | -0.98 |
 | 2026-12-02 | EMA9_21 SENSEX 83400 PE | 140 | 398.87 @ 11:52 | 100 PARTIAL_+100 445.81; 40 EMA9_CLOSE 439.76 | EMA9_CLOSE | 6,114.26 | +2.13 |
+| 2026-12-03 | ABB | 16 | 7528.80 @ 09:30 | 7460.50 @ 09:50 | STOP | -1,182.43 | -1.05 |
+| 2026-12-03 | DIVISLAB | 10 | 12502.25 @ 09:30 | 12426.75 @ 09:45 | STOP | -846.35 | -1.08 |
+| 2026-12-03 | ENRIN | 36 | 3465.75 @ 09:35 | 3414.25 @ 15:15 | SQUARE_OFF_15:15 | -1,944.94 | -0.77 |
+| 2026-12-03 | EMA9_21 SENSEX 83500 PE | 100 | 733.78 @ 10:30 | 60 PARTIAL_+100 785.18; 40 EMA9_CLOSE 770.06 | EMA9_CLOSE | 4,281.73 | +2.24 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
