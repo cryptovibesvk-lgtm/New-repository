@@ -3875,7 +3875,7 @@
           "charges": 90.94,
           "net_pnl": -1944.94,
           "exit": 3414.25,
-          "exit_time": "2026-12-03T15:15:01+05:30",
+          "exit_time": "2026-12-03T15:15:00+05:30",
           "exit_reason": "SQUARE_OFF_15:15",
           "r_multiple": -0.77
         }
@@ -4004,14 +4004,14 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25603.44,
-            "ema21": 25595.52,
+            "ema9": 25605.48,
+            "ema21": 25597.17,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83351.11,
-            "ema21": 83352.39,
-            "setup": "PE"
+            "ema9": 83359.67,
+            "ema21": 83356.02,
+            "setup": "CE"
           }
         },
         "index_today": "SENSEX",
@@ -4024,7 +4024,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-03T15:25:05+05:30",
+      "updated_at": "2026-12-03T15:30:05+05:30",
       "final": false
     }
   }
