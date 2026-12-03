@@ -1,104 +1,3 @@
-  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: done for the day: trade made money
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-Stocks book: Rs 500,000 -> **Rs 503,297.71** (+0.66%), 32 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 511,582.97** (+2.32%), 27 trades  
-All closed trades: 59  |  wins 25 (42%)  |  avg R +0.16  |  charges Rs 7,009.67  
-Exits: target 12, stop 18, 15:15 square-off 8
-journal: /home/runner/work/New-repository/New-repository/paper/journal.md
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +0 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +3 bars
-history INDIAVIX 1m: +0 bars
---- tick 2026-12-02 15:40 IST
-PAPER 2026-12-02  indices NIFTY, SENSEX  watchlist DIVISLAB, ADANIGREEN, ABB, AXISBANK, MAXHEALTH
-  DIVISLAB     OR 12076.00-12160.00
-  ADANIGREEN   OR 1221.00-1233.70
-  ABB          OR 7360.00-7518.50
-  AXISBANK     OR 1396.80-1407.40
-  MAXHEALTH    OR 1024.40-1044.90
-  CLOSED DIVISLAB     BUY 10 @ 12205.10 (09:30)  stop 12118.00  target 12335.75  -> TARGET 12335.75 (11:25)  net Rs 1,215.62
-  CLOSED AXISBANK     BUY 89 @ 1408.25 (09:35)  stop 1402.10  target 1417.50  -> STOP 1401.35 (10:15)  net Rs -705.60
-  CLOSED ADANIGREEN   BUY 101 @ 1237.15 (09:40)  stop 1227.35  target 1251.85  -> STOP 1226.70 (10:10)  net Rs -1,146.68
-  index today: SENSEX
-  NIFTY        first 1-min candle 25706.40-25808.95
-  SENSEX       first 1-min candle 83775.79-84104.94
-  EMA9_21  #1 BUY 100 SENSEX 83400 PE @ prem 396.56 (index 83429.84, SL 83476.87, 11:40)  100 EMA9_CLOSE @ 83470.09 (prem 375.53)  net Rs -2,240.18
-  EMA9_21  #2 BUY 140 SENSEX 83400 PE @ prem 398.87 (index 83417.54, SL 83458.97, 11:52)  100 PARTIAL_+100 @ 83317.54 (prem 445.81) | 40 EMA9_CLOSE @ 83318.74 (prem 439.76)  net Rs 6,114.26
-  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: done for the day: trade made money
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-Stocks book: Rs 500,000 -> **Rs 503,297.71** (+0.66%), 32 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 511,582.97** (+2.32%), 27 trades  
-All closed trades: 59  |  wins 25 (42%)  |  avg R +0.16  |  charges Rs 7,009.67  
-Exits: target 12, stop 18, 15:15 square-off 8
-journal: /home/runner/work/New-repository/New-repository/paper/journal.md
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +0 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +0 bars
-history INDIAVIX 1m: +0 bars
---- tick 2026-12-02 17:46 IST
-PAPER 2026-12-02  indices NIFTY, SENSEX  watchlist DIVISLAB, ADANIGREEN, ABB, AXISBANK, MAXHEALTH
-  DIVISLAB     OR 12076.00-12160.00
-  ADANIGREEN   OR 1221.00-1233.70
-  ABB          OR 7360.00-7518.50
-  AXISBANK     OR 1396.80-1407.40
-  MAXHEALTH    OR 1024.40-1044.90
-  CLOSED DIVISLAB     BUY 10 @ 12205.10 (09:30)  stop 12118.00  target 12335.75  -> TARGET 12335.75 (11:25)  net Rs 1,215.62
-  CLOSED AXISBANK     BUY 89 @ 1408.25 (09:35)  stop 1402.10  target 1417.50  -> STOP 1401.35 (10:15)  net Rs -705.60
-  CLOSED ADANIGREEN   BUY 101 @ 1237.15 (09:40)  stop 1227.35  target 1251.85  -> STOP 1226.70 (10:10)  net Rs -1,146.68
-  index today: SENSEX
-  NIFTY        first 1-min candle 25706.40-25808.95
-  SENSEX       first 1-min candle 83775.79-84104.94
-  EMA9_21  #1 BUY 100 SENSEX 83400 PE @ prem 396.56 (index 83429.84, SL 83476.87, 11:40)  100 EMA9_CLOSE @ 83470.09 (prem 375.53)  net Rs -2,240.18
-  EMA9_21  #2 BUY 140 SENSEX 83400 PE @ prem 398.87 (index 83417.54, SL 83458.97, 11:52)  100 PARTIAL_+100 @ 83317.54 (prem 445.81) | 40 EMA9_CLOSE @ 83318.74 (prem 439.76)  net Rs 6,114.26
-  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: done for the day: trade made money
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-Stocks book: Rs 500,000 -> **Rs 503,297.71** (+0.66%), 32 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 511,582.97** (+2.32%), 27 trades  
-All closed trades: 59  |  wins 25 (42%)  |  avg R +0.16  |  charges Rs 7,009.67  
-Exits: target 12, stop 18, 15:15 square-off 8
-journal: /home/runner/work/New-repository/New-repository/paper/journal.md
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +1 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +5 bars
-history INDIAVIX 1m: +0 bars
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +0 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +0 bars
-history INDIAVIX 1m: +0 bars
---- tick 2026-12-03 10:37 IST
-Scanning 100 NSE symbols (daily) ...
-MATCHES 5 (showing top 5)
-  ENRIN             3435.60   +3.48%  score  76  20D_BREAKOUT,BULL_FLAG
-  DIVISLAB         12468.00   +0.14%  score  64  20D_BREAKOUT,52W_HIGH_PROX
-  APOLLOHOSP        9190.00   +0.90%  score  58  BULL_FLAG,52W_HIGH_PROX
-  BEL                426.00   +2.04%  score  48  20D_BREAKOUT
-  ABB               7474.50   +1.83%  score  48  20D_BREAKOUT
-saved: nse-trader/watchlist.json
-watchlist 2026-12-03: ENRIN, DIVISLAB, APOLLOHOSP, BEL, ABB
-PAPER 2026-12-03  indices NIFTY, SENSEX  watchlist ENRIN, DIVISLAB, APOLLOHOSP, BEL, ABB
-  ENRIN        OR 3357.20-3439.60
-  DIVISLAB     OR 12389.00-12477.00
-  APOLLOHOSP   OR 9102.00-9164.50
   BEL          OR 421.45-425.70
   ABB          OR 7421.50-7507.00
   CLOSED ABB          BUY 16 @ 7528.80 (09:30)  stop 7464.25  target 7625.65  -> STOP 7460.50 (09:50)  net Rs -1,182.43
@@ -287,6 +186,107 @@ PAPER 2026-12-03  indices NIFTY, SENSEX  watchlist ENRIN, DIVISLAB, APOLLOHOSP, 
   NIFTY        first 1-min candle 25757.60-25816.00
   SENSEX       first 1-min candle 83986.43-84171.91
   EMA9_21  #1 BUY 100 SENSEX 83500 PE @ prem 733.78 (index 83462.80, SL 83499.34, 10:30)    open, unrealised Rs 2,673.79
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Thu) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Thu) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+history NIFTY 5m: +1 bars
+history SENSEX 5m: +2 bars
+history INDIAVIX 5m: +1 bars
+history NIFTY 1m: +5 bars
+history SENSEX 1m: +6 bars
+history INDIAVIX 1m: +5 bars
+--- tick 2026-12-03 10:49 IST
+PAPER 2026-12-03  indices NIFTY, SENSEX  watchlist ENRIN, DIVISLAB, APOLLOHOSP, BEL, ABB
+  ENRIN        OR 3357.20-3439.60
+  DIVISLAB     OR 12389.00-12477.00
+  APOLLOHOSP   OR 9102.00-9164.50
+  BEL          OR 421.45-425.70
+  ABB          OR 7421.50-7507.00
+  CLOSED ABB          BUY 16 @ 7528.80 (09:30)  stop 7464.25  target 7625.65  -> STOP 7460.50 (09:50)  net Rs -1,182.43
+  CLOSED DIVISLAB     BUY 10 @ 12502.25 (09:30)  stop 12433.00  target 12606.15  -> STOP 12426.75 (09:45)  net Rs -846.35
+  OPEN   ENRIN        BUY 36 @ 3465.75 (09:35)  stop 3398.40  target 3566.80  last 3452.80  unrealised Rs -466.20
+  index today: SENSEX
+  NIFTY        first 1-min candle 25757.60-25816.00
+  SENSEX       first 1-min candle 83986.43-84171.91
+  EMA9_21  #1 BUY 100 SENSEX 83500 PE @ prem 733.78 (index 83462.80, SL 83499.34, 10:30)    open, unrealised Rs 3,533.88
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Thu) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Thu) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-03 10:50 IST
+PAPER 2026-12-03  indices NIFTY, SENSEX  watchlist ENRIN, DIVISLAB, APOLLOHOSP, BEL, ABB
+  ENRIN        OR 3357.20-3439.60
+  DIVISLAB     OR 12389.00-12477.00
+  APOLLOHOSP   OR 9102.00-9164.50
+  BEL          OR 421.45-425.70
+  ABB          OR 7421.50-7507.00
+  CLOSED ABB          BUY 16 @ 7528.80 (09:30)  stop 7464.25  target 7625.65  -> STOP 7460.50 (09:50)  net Rs -1,182.43
+  CLOSED DIVISLAB     BUY 10 @ 12502.25 (09:30)  stop 12433.00  target 12606.15  -> STOP 12426.75 (09:45)  net Rs -846.35
+  OPEN   ENRIN        BUY 36 @ 3465.75 (09:35)  stop 3398.40  target 3566.80  last 3448.60  unrealised Rs -617.40
+  index today: SENSEX
+  NIFTY        first 1-min candle 25757.60-25816.00
+  SENSEX       first 1-min candle 83986.43-84171.91
+  EMA9_21  #1 BUY 100 SENSEX 83500 PE @ prem 733.78 (index 83462.80, SL 83499.34, 10:30)  60 PARTIAL_+100 @ 83362.80 (prem 785.18)  open, unrealised Rs 5,112.69
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Thu) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Thu) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-03 10:51 IST
+PAPER 2026-12-03  indices NIFTY, SENSEX  watchlist ENRIN, DIVISLAB, APOLLOHOSP, BEL, ABB
+  ENRIN        OR 3357.20-3439.60
+  DIVISLAB     OR 12389.00-12477.00
+  APOLLOHOSP   OR 9102.00-9164.50
+  BEL          OR 421.45-425.70
+  ABB          OR 7421.50-7507.00
+  CLOSED ABB          BUY 16 @ 7528.80 (09:30)  stop 7464.25  target 7625.65  -> STOP 7460.50 (09:50)  net Rs -1,182.43
+  CLOSED DIVISLAB     BUY 10 @ 12502.25 (09:30)  stop 12433.00  target 12606.15  -> STOP 12426.75 (09:45)  net Rs -846.35
+  OPEN   ENRIN        BUY 36 @ 3465.75 (09:35)  stop 3398.40  target 3566.80  last 3448.60  unrealised Rs -617.40
+  index today: SENSEX
+  NIFTY        first 1-min candle 25757.60-25816.00
+  SENSEX       first 1-min candle 83986.43-84171.91
+  EMA9_21  #1 BUY 100 SENSEX 83500 PE @ prem 733.78 (index 83462.80, SL 83499.34, 10:30)  60 PARTIAL_+100 @ 83362.80 (prem 785.18)  open, unrealised Rs 4,400.27
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Thu) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Thu) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-03 10:52 IST
+PAPER 2026-12-03  indices NIFTY, SENSEX  watchlist ENRIN, DIVISLAB, APOLLOHOSP, BEL, ABB
+  ENRIN        OR 3357.20-3439.60
+  DIVISLAB     OR 12389.00-12477.00
+  APOLLOHOSP   OR 9102.00-9164.50
+  BEL          OR 421.45-425.70
+  ABB          OR 7421.50-7507.00
+  CLOSED ABB          BUY 16 @ 7528.80 (09:30)  stop 7464.25  target 7625.65  -> STOP 7460.50 (09:50)  net Rs -1,182.43
+  CLOSED DIVISLAB     BUY 10 @ 12502.25 (09:30)  stop 12433.00  target 12606.15  -> STOP 12426.75 (09:45)  net Rs -846.35
+  OPEN   ENRIN        BUY 36 @ 3465.75 (09:35)  stop 3398.40  target 3566.80  last 3448.60  unrealised Rs -617.40
+  index today: SENSEX
+  NIFTY        first 1-min candle 25757.60-25816.00
+  SENSEX       first 1-min candle 83986.43-84171.91
+  EMA9_21  #1 BUY 100 SENSEX 83500 PE @ prem 733.78 (index 83462.80, SL 83499.34, 10:30)  60 PARTIAL_+100 @ 83362.80 (prem 785.18)  open, unrealised Rs 5,006.42
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Thu) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Thu) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-03 10:53 IST
+PAPER 2026-12-03  indices NIFTY, SENSEX  watchlist ENRIN, DIVISLAB, APOLLOHOSP, BEL, ABB
+  ENRIN        OR 3357.20-3439.60
+  DIVISLAB     OR 12389.00-12477.00
+  APOLLOHOSP   OR 9102.00-9164.50
+  BEL          OR 421.45-425.70
+  ABB          OR 7421.50-7507.00
+  CLOSED ABB          BUY 16 @ 7528.80 (09:30)  stop 7464.25  target 7625.65  -> STOP 7460.50 (09:50)  net Rs -1,182.43
+  CLOSED DIVISLAB     BUY 10 @ 12502.25 (09:30)  stop 12433.00  target 12606.15  -> STOP 12426.75 (09:45)  net Rs -846.35
+  OPEN   ENRIN        BUY 36 @ 3465.75 (09:35)  stop 3398.40  target 3566.80  last 3448.60  unrealised Rs -617.40
+  index today: SENSEX
+  NIFTY        first 1-min candle 25757.60-25816.00
+  SENSEX       first 1-min candle 83986.43-84171.91
+  EMA9_21  #1 BUY 100 SENSEX 83500 PE @ prem 733.78 (index 83462.80, SL 83499.34, 10:30)  60 PARTIAL_+100 @ 83362.80 (prem 785.18)  open, unrealised Rs 5,062.06
   ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Thu) is SENSEX EMA9_21
   EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
   SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Thu) is SENSEX EMA9_21
