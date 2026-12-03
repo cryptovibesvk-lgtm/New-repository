@@ -1,93 +1,93 @@
 {
-  "generated_ist": "2026-12-02T10:35:15+05:30",
+  "generated_ist": "2026-12-03T10:38:30+05:30",
   "mode": "daily",
   "universe": "nifty100",
   "scanned": 100,
   "matched": 5,
   "items": [
     {
+      "symbol": "ENRIN",
+      "ltp": 3435.6,
+      "chg_pct": 3.48,
+      "setup": "20D_BREAKOUT,BULL_FLAG",
+      "score": 76,
+      "note": "close above prior 20-day pivot 3356.70; 13.2% impulse, 1.0% pullback",
+      "turnover_cr": 301.54,
+      "rsi14": 69.1,
+      "volume_ratio": 0.92,
+      "levels": {
+        "or_high": null,
+        "or_low": null,
+        "pivot": 3356.7,
+        "stop_hint": 3305.8
+      }
+    },
+    {
       "symbol": "DIVISLAB",
-      "ltp": 12270.0,
-      "chg_pct": 0.92,
+      "ltp": 12468.0,
+      "chg_pct": 0.14,
       "setup": "20D_BREAKOUT,52W_HIGH_PROX",
       "score": 64,
-      "note": "close above prior 20-day pivot 12158.50; 0.2% below 52-week high",
-      "turnover_cr": 1061.41,
-      "rsi14": 77.6,
-      "volume_ratio": 0.23,
+      "note": "close above prior 20-day pivot 12450.00; 0.3% below 52-week high",
+      "turnover_cr": 1035.43,
+      "rsi14": 78.8,
+      "volume_ratio": 0.28,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 12158.5,
-        "stop_hint": 11949.0
+        "pivot": 12450.0,
+        "stop_hint": 12151.7
       }
     },
     {
-      "symbol": "ADANIGREEN",
-      "ltp": 1226.7,
-      "chg_pct": 0.96,
-      "setup": "OVERSOLD,OVERSOLD_BOUNCE",
-      "score": 48,
-      "note": "RSI14 34.5; RSI turned up 32.4->34.5",
-      "turnover_cr": 496.27,
-      "rsi14": 34.5,
-      "volume_ratio": 0.35,
-      "levels": {
-        "or_high": null,
-        "or_low": null,
-        "pivot": 1479.0,
-        "stop_hint": 1179.2
-      }
-    },
-    {
-      "symbol": "ABB",
-      "ltp": 7358.5,
-      "chg_pct": 0.62,
-      "setup": "20D_BREAKOUT",
-      "score": 48,
-      "note": "close above prior 20-day pivot 7313.00",
-      "turnover_cr": 253.22,
-      "rsi14": 65.0,
-      "volume_ratio": 0.54,
-      "levels": {
-        "or_high": null,
-        "or_low": null,
-        "pivot": 7313.0,
-        "stop_hint": 7153.9
-      }
-    },
-    {
-      "symbol": "AXISBANK",
-      "ltp": 1401.1,
-      "chg_pct": 0.73,
-      "setup": "BULL_FLAG",
-      "score": 42,
-      "note": "10.3% impulse, 4.7% pullback",
-      "turnover_cr": 1112.75,
-      "rsi14": 62.0,
+      "symbol": "APOLLOHOSP",
+      "ltp": 9190.0,
+      "chg_pct": 0.9,
+      "setup": "BULL_FLAG,52W_HIGH_PROX",
+      "score": 58,
+      "note": "9.4% impulse, 3.2% pullback; 2.3% below 52-week high",
+      "turnover_cr": 526.57,
+      "rsi14": 66.0,
       "volume_ratio": 0.16,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 1458.9,
-        "stop_hint": 1366.55
+        "pivot": 9410.0,
+        "stop_hint": 8997.15
       }
     },
     {
-      "symbol": "MAXHEALTH",
-      "ltp": 1037.2,
-      "chg_pct": 0.23,
-      "setup": "BULL_FLAG",
-      "score": 42,
-      "note": "21.1% impulse, 6.6% pullback",
-      "turnover_cr": 416.42,
-      "rsi14": 61.1,
-      "volume_ratio": 0.09,
+      "symbol": "BEL",
+      "ltp": 426.0,
+      "chg_pct": 2.04,
+      "setup": "20D_BREAKOUT",
+      "score": 48,
+      "note": "close above prior 20-day pivot 423.65",
+      "turnover_cr": 497.16,
+      "rsi14": 71.0,
+      "volume_ratio": 0.75,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 1107.7,
-        "stop_hint": 1007.75
+        "pivot": 423.65,
+        "stop_hint": 417.15
+      }
+    },
+    {
+      "symbol": "ABB",
+      "ltp": 7474.5,
+      "chg_pct": 1.83,
+      "setup": "20D_BREAKOUT",
+      "score": 48,
+      "note": "close above prior 20-day pivot 7388.00",
+      "turnover_cr": 259.48,
+      "rsi14": 67.7,
+      "volume_ratio": 0.33,
+      "levels": {
+        "or_high": null,
+        "or_low": null,
+        "pivot": 7388.0,
+        "stop_hint": 7275.55
       }
     }
   ],
