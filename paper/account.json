@@ -3874,8 +3874,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 3460.89990234375,
-          "unrealised": -174.6
+          "last": 3465.199951171875,
+          "unrealised": -19.8
         }
       ],
       "notes": {},
@@ -4002,14 +4002,14 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25612.38,
-            "ema21": 25617.62,
+            "ema9": 25617.81,
+            "ema21": 25619.62,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83407.99,
-            "ema21": 83426.61,
-            "setup": "PE"
+            "ema9": 83444.67,
+            "ema21": 83440.98,
+            "setup": "CE"
           }
         },
         "index_today": "SENSEX",
@@ -4022,7 +4022,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-03T11:17:05+05:30",
+      "updated_at": "2026-12-03T11:22:05+05:30",
       "final": false
     }
   }
