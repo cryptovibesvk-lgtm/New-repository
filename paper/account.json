@@ -3858,7 +3858,7 @@
         },
         {
           "symbol": "ENRIN",
-          "status": "OPEN",
+          "status": "CLOSED",
           "entry_time": "2026-12-03T09:35:00+05:30",
           "entry": 3465.75,
           "stop": 3398.4,
@@ -3871,11 +3871,13 @@
           "or_high": 3439.6,
           "or_low": 3357.2,
           "or_mid": 3398.4,
-          "gross_pnl": 0.0,
-          "charges": 0.0,
-          "net_pnl": 0.0,
-          "last": 3415.0,
-          "unrealised": -1827.0
+          "gross_pnl": -1854.0,
+          "charges": 90.94,
+          "net_pnl": -1944.94,
+          "exit": 3414.25,
+          "exit_time": "2026-12-03T15:15:01+05:30",
+          "exit_reason": "SQUARE_OFF_15:15",
+          "r_multiple": -0.77
         }
       ],
       "notes": {},
@@ -4002,13 +4004,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25597.69,
-            "ema21": 25591.71,
+            "ema9": 25600.88,
+            "ema21": 25593.71,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83318.25,
-            "ema21": 83340.76,
+            "ema9": 83324.85,
+            "ema21": 83342.22,
             "setup": "PE"
           }
         },
@@ -4022,7 +4024,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-03T15:17:05+05:30",
+      "updated_at": "2026-12-03T15:20:05+05:30",
       "final": false
     }
   }
