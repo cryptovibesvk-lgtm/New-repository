@@ -3874,8 +3874,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 3456.5,
-          "unrealised": -333.0
+          "last": 3460.89990234375,
+          "unrealised": -174.6
         }
       ],
       "notes": {},
@@ -3936,22 +3936,22 @@
                 "reason": "PARTIAL_+100"
               },
               {
-                "time": "2026-12-03T11:02:04+05:30",
+                "time": "2026-12-03T11:00:00+05:30",
                 "qty": 40,
                 "lots": 2.0,
-                "index": 83349.43,
-                "premium": 790.88,
+                "index": 83392.1,
+                "premium": 770.06,
                 "reason": "EMA9_CLOSE"
               }
             ],
-            "gross_pnl": 5368.0,
-            "charges": 255.07,
-            "net_pnl": 5112.93,
-            "exit_time": "2026-12-03T11:02:04+05:30",
+            "gross_pnl": 4535.2,
+            "charges": 253.47,
+            "net_pnl": 4281.73,
+            "exit_time": "2026-12-03T11:00:00+05:30",
             "exit_reason": "EMA9_CLOSE",
-            "exit_index": 83349.43,
-            "exit": 790.88,
-            "r_multiple": 2.67,
+            "exit_index": 83392.1,
+            "exit": 770.06,
+            "r_multiple": 2.24,
             "entry": 733.78
           }
         ],
@@ -3990,7 +3990,7 @@
             "done": true,
             "note": "done for the day: trade made money",
             "active": true,
-            "net": 5112.93
+            "net": 4281.73
           },
           "SELL_TIME:SENSEX": {
             "trades": 0,
@@ -4002,13 +4002,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25605.51,
-            "ema21": 25615.4,
+            "ema9": 25612.38,
+            "ema21": 25617.62,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83346.69,
-            "ema21": 83406.43,
+            "ema9": 83407.99,
+            "ema21": 83426.61,
             "setup": "PE"
           }
         },
@@ -4022,7 +4022,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-03T11:12:05+05:30",
+      "updated_at": "2026-12-03T11:17:05+05:30",
       "final": false
     }
   }
