@@ -3874,8 +3874,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 3448.60009765625,
-          "unrealised": -617.4
+          "last": 3452.0,
+          "unrealised": -495.0
         }
       ],
       "notes": {},
@@ -3917,7 +3917,7 @@
             "partial_index": 83362.8,
             "partial_done": true,
             "protected": true,
-            "best_points": 101.14,
+            "best_points": 142.78,
             "stop_moves": [
               {
                 "time": "2026-12-03T10:35:00+05:30",
@@ -3939,9 +3939,9 @@
             "gross_pnl": 0.0,
             "charges": 0.0,
             "net_pnl": 0.0,
-            "last_index": 83382.46,
-            "last_premium": 783.23,
-            "unrealised": 5062.06
+            "last_index": 83320.02,
+            "last_premium": 812.82,
+            "unrealised": 6245.8
           }
         ],
         "notes": {},
@@ -3991,13 +3991,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25598.48,
-            "ema21": 25619.13,
+            "ema9": 25592.61,
+            "ema21": 25614.59,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83429.45,
-            "ema21": 83496.1,
+            "ema9": 83392.18,
+            "ema21": 83466.7,
             "setup": "PE"
           }
         },
@@ -4011,7 +4011,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-03T10:53:05+05:30",
+      "updated_at": "2026-12-03T10:58:05+05:30",
       "final": false
     }
   }
