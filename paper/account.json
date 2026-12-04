@@ -4112,7 +4112,7 @@
         },
         {
           "symbol": "HINDUNILVR",
-          "status": "OPEN",
+          "status": "CLOSED",
           "entry_time": "2026-12-04T11:15:00+05:30",
           "entry": 2218.35,
           "stop": 2189.35,
@@ -4125,11 +4125,13 @@
           "or_high": 2216.9,
           "or_low": 2161.8,
           "or_mid": 2189.35,
-          "gross_pnl": 0.0,
-          "charges": 0.0,
-          "net_pnl": 0.0,
-          "last": 2208.800048828125,
-          "unrealised": -534.8
+          "gross_pnl": -604.8,
+          "charges": 91.1,
+          "net_pnl": -695.9,
+          "exit": 2207.55,
+          "exit_time": "2026-12-04T15:15:03+05:30",
+          "exit_reason": "SQUARE_OFF_15:15",
+          "r_multiple": -0.41
         }
       ],
       "notes": {},
@@ -4302,13 +4304,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25722.52,
-            "ema21": 25715.75,
+            "ema9": 25726.31,
+            "ema21": 25718.09,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83837.72,
-            "ema21": 83837.5,
+            "ema9": 83842.41,
+            "ema21": 83839.98,
             "setup": null
           }
         },
@@ -4322,7 +4324,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-04T15:15:05+05:30",
+      "updated_at": "2026-12-04T15:20:05+05:30",
       "final": false
     }
   }
