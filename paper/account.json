@@ -4089,7 +4089,7 @@
         },
         {
           "symbol": "TECHM",
-          "status": "OPEN",
+          "status": "CLOSED",
           "entry_time": "2026-12-04T09:35:00+05:30",
           "entry": 922.05,
           "stop": 912.15,
@@ -4102,11 +4102,13 @@
           "or_high": 918.95,
           "or_low": 905.35,
           "or_mid": 912.15,
-          "gross_pnl": 0.0,
-          "charges": 0.0,
-          "net_pnl": 0.0,
-          "last": 913.2000122070312,
-          "unrealised": -1194.75
+          "gross_pnl": -1404.0,
+          "charges": 90.96,
+          "net_pnl": -1494.96,
+          "exit": 911.65,
+          "exit_time": "2026-12-04T12:40:00+05:30",
+          "exit_reason": "STOP",
+          "r_multiple": -1.05
         },
         {
           "symbol": "HINDUNILVR",
@@ -4126,8 +4128,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 2208.10009765625,
-          "unrealised": -573.99
+          "last": 2206.89990234375,
+          "unrealised": -641.21
         }
       ],
       "notes": {},
@@ -4300,13 +4302,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25706.34,
-            "ema21": 25712.91,
+            "ema9": 25703.91,
+            "ema21": 25711.21,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83871.4,
-            "ema21": 83901.14,
+            "ema9": 83853.18,
+            "ema21": 83886.66,
             "setup": null
           }
         },
@@ -4320,7 +4322,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-04T12:40:05+05:30",
+      "updated_at": "2026-12-04T12:45:05+05:30",
       "final": false
     }
   }
