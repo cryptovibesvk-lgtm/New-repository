@@ -4066,7 +4066,7 @@
       "trades": [
         {
           "symbol": "DIVISLAB",
-          "status": "OPEN",
+          "status": "CLOSED",
           "entry_time": "2026-12-04T09:30:00+05:30",
           "entry": 12813.45,
           "stop": 12722.0,
@@ -4079,11 +4079,13 @@
           "or_high": 12793.0,
           "or_low": 12651.0,
           "or_mid": 12722.0,
-          "gross_pnl": 0.0,
-          "charges": 0.0,
-          "net_pnl": 0.0,
-          "last": 12734.0,
-          "unrealised": -715.05
+          "gross_pnl": -880.65,
+          "charges": 87.86,
+          "net_pnl": -968.51,
+          "exit": 12715.6,
+          "exit_time": "2026-12-04T12:10:00+05:30",
+          "exit_reason": "STOP",
+          "r_multiple": -1.06
         },
         {
           "symbol": "TECHM",
@@ -4103,8 +4105,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 917.2999877929688,
-          "unrealised": -641.25
+          "last": 916.6500244140625,
+          "unrealised": -729.0
         },
         {
           "symbol": "HINDUNILVR",
@@ -4124,8 +4126,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 2205.10009765625,
-          "unrealised": -741.99
+          "last": 2209.5,
+          "unrealised": -495.6
         }
       ],
       "notes": {},
@@ -4298,13 +4300,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25722.03,
-            "ema21": 25722.66,
+            "ema9": 25716.62,
+            "ema21": 25720.15,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83947.58,
-            "ema21": 83982.24,
+            "ema9": 83912.75,
+            "ema21": 83959.07,
             "setup": null
           }
         },
@@ -4318,7 +4320,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-04T12:10:05+05:30",
+      "updated_at": "2026-12-04T12:15:05+05:30",
       "final": false
     }
   }
