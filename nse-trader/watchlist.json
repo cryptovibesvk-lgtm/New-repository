@@ -1,93 +1,93 @@
 {
-  "generated_ist": "2026-12-03T10:38:30+05:30",
+  "generated_ist": "2026-12-04T09:47:06+05:30",
   "mode": "daily",
   "universe": "nifty100",
   "scanned": 100,
   "matched": 5,
   "items": [
     {
-      "symbol": "ENRIN",
-      "ltp": 3435.6,
-      "chg_pct": 3.48,
-      "setup": "20D_BREAKOUT,BULL_FLAG",
-      "score": 76,
-      "note": "close above prior 20-day pivot 3356.70; 13.2% impulse, 1.0% pullback",
-      "turnover_cr": 301.54,
-      "rsi14": 69.1,
-      "volume_ratio": 0.92,
-      "levels": {
-        "or_high": null,
-        "or_low": null,
-        "pivot": 3356.7,
-        "stop_hint": 3305.8
-      }
-    },
-    {
-      "symbol": "DIVISLAB",
-      "ltp": 12468.0,
-      "chg_pct": 0.14,
-      "setup": "20D_BREAKOUT,52W_HIGH_PROX",
-      "score": 64,
-      "note": "close above prior 20-day pivot 12450.00; 0.3% below 52-week high",
-      "turnover_cr": 1035.43,
-      "rsi14": 78.8,
-      "volume_ratio": 0.28,
-      "levels": {
-        "or_high": null,
-        "or_low": null,
-        "pivot": 12450.0,
-        "stop_hint": 12151.7
-      }
-    },
-    {
       "symbol": "APOLLOHOSP",
-      "ltp": 9190.0,
-      "chg_pct": 0.9,
-      "setup": "BULL_FLAG,52W_HIGH_PROX",
-      "score": 58,
-      "note": "9.4% impulse, 3.2% pullback; 2.3% below 52-week high",
-      "turnover_cr": 526.57,
-      "rsi14": 66.0,
-      "volume_ratio": 0.16,
+      "ltp": 9337.5,
+      "chg_pct": 2.52,
+      "setup": "20D_BREAKOUT,BULL_FLAG,52W_HIGH_PROX",
+      "score": 92,
+      "note": "close above prior 20-day pivot 9410.00; 9.4% impulse, 3.2% pullback; 0.8% below 52-week high",
+      "turnover_cr": 535.02,
+      "rsi14": 69.3,
+      "volume_ratio": 0.09,
       "levels": {
         "or_high": null,
         "or_low": null,
         "pivot": 9410.0,
-        "stop_hint": 8997.15
+        "stop_hint": 9129.8
       }
     },
     {
-      "symbol": "BEL",
-      "ltp": 426.0,
-      "chg_pct": 2.04,
-      "setup": "20D_BREAKOUT",
-      "score": 48,
-      "note": "close above prior 20-day pivot 423.65",
-      "turnover_cr": 497.16,
-      "rsi14": 71.0,
-      "volume_ratio": 0.75,
+      "symbol": "TECHM",
+      "ltp": 924.0,
+      "chg_pct": 3.12,
+      "setup": "BULL_FLAG,RECLAIM_20MA,52W_HIGH_PROX",
+      "score": 82,
+      "note": "7.4% impulse, 5.9% pullback; reclaimed 20DMA 899.82; 3.0% below 52-week high",
+      "turnover_cr": 400.46,
+      "rsi14": 57.8,
+      "volume_ratio": 0.34,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 423.65,
-        "stop_hint": 417.15
+        "pivot": 952.45,
+        "stop_hint": 896.75
       }
     },
     {
-      "symbol": "ABB",
-      "ltp": 7474.5,
-      "chg_pct": 1.83,
-      "setup": "20D_BREAKOUT",
-      "score": 48,
-      "note": "close above prior 20-day pivot 7388.00",
-      "turnover_cr": 259.48,
-      "rsi14": 67.7,
-      "volume_ratio": 0.33,
+      "symbol": "HINDUNILVR",
+      "ltp": 2192.2,
+      "chg_pct": 1.14,
+      "setup": "20D_BREAKOUT,BULL_FLAG",
+      "score": 76,
+      "note": "close above prior 20-day pivot 2190.10; 10.9% impulse, 1.0% pullback",
+      "turnover_cr": 436.6,
+      "rsi14": 69.8,
+      "volume_ratio": 0.55,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 7388.0,
-        "stop_hint": 7275.55
+        "pivot": 2190.1,
+        "stop_hint": 2141.75
+      }
+    },
+    {
+      "symbol": "NESTLEIND",
+      "ltp": 1298.6,
+      "chg_pct": 0.67,
+      "setup": "BULL_FLAG,RECLAIM_20MA",
+      "score": 66,
+      "note": "8.3% impulse, 5.5% pullback; reclaimed 20DMA 1297.75",
+      "turnover_cr": 196.5,
+      "rsi14": 51.2,
+      "volume_ratio": 0.14,
+      "levels": {
+        "or_high": null,
+        "or_low": null,
+        "pivot": 1365.0,
+        "stop_hint": 1268.85
+      }
+    },
+    {
+      "symbol": "DIVISLAB",
+      "ltp": 12864.0,
+      "chg_pct": 1.44,
+      "setup": "20D_BREAKOUT,52W_HIGH_PROX",
+      "score": 64,
+      "note": "close above prior 20-day pivot 12681.00; 0.1% below 52-week high",
+      "turnover_cr": 1081.68,
+      "rsi14": 81.7,
+      "volume_ratio": 0.21,
+      "levels": {
+        "or_high": null,
+        "or_low": null,
+        "pivot": 12681.0,
+        "stop_hint": 12542.65
       }
     }
   ],
