@@ -1,28 +1,3 @@
-  DIVISLAB     OR 12651.00-12793.00
-  OPEN   DIVISLAB     BUY 9 @ 12813.45 (09:30)  stop 12722.00  target 12950.65  last 12849.00  unrealised Rs 319.95
-  OPEN   TECHM        BUY 135 @ 922.05 (09:35)  stop 912.15  target 936.90  last 922.00  unrealised Rs -6.75
-  index today: NIFTY
-  NIFTY        first 1-min candle 25588.05-25683.85
-  SENSEX       first 1-min candle 83359.48-83623.68
-  ORB1     #1 BUY 195 NIFTY 25600 PE @ prem 174.08 (index 25581.00, SL 25601.00, 09:18)  195 STOP @ 25601.00 (prem 163.51)  net Rs -2,184.87
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Fri) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Fri) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-12-04 09:49 IST
-PAPER 2026-12-04  indices NIFTY, SENSEX  watchlist APOLLOHOSP, TECHM, HINDUNILVR, NESTLEIND, DIVISLAB
-  APOLLOHOSP   OR 9337.00-9409.50
-  TECHM        OR 905.35-918.95
-  HINDUNILVR   OR 2161.80-2216.90
-  NESTLEIND    OR 1292.00-1315.80
-  DIVISLAB     OR 12651.00-12793.00
-  OPEN   DIVISLAB     BUY 9 @ 12813.45 (09:30)  stop 12722.00  target 12950.65  last 12849.00  unrealised Rs 319.95
-  OPEN   TECHM        BUY 135 @ 922.05 (09:35)  stop 912.15  target 936.90  last 922.00  unrealised Rs -6.75
-  index today: NIFTY
-  NIFTY        first 1-min candle 25588.05-25683.85
-  SENSEX       first 1-min candle 83359.48-83623.68
-  ORB1     #1 BUY 195 NIFTY 25600 PE @ prem 174.08 (index 25581.00, SL 25601.00, 09:18)  195 STOP @ 25601.00 (prem 163.51)  net Rs -2,184.87
   EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
   SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Fri) is NIFTY ORB1
   ORB1:SENSEX: SENSEX ORB1 is not in the schedule
@@ -298,3 +273,28 @@ history INDIAVIX 5m: +1 bars
 history NIFTY 1m: +5 bars
 history SENSEX 1m: +6 bars
 history INDIAVIX 1m: +5 bars
+--- tick 2026-12-04 10:04 IST
+PAPER 2026-12-04  indices NIFTY, SENSEX  watchlist APOLLOHOSP, TECHM, HINDUNILVR, NESTLEIND, DIVISLAB
+  APOLLOHOSP   OR 9337.00-9409.50
+  TECHM        OR 905.35-918.95
+  HINDUNILVR   OR 2161.80-2216.90
+  NESTLEIND    OR 1292.00-1315.80
+  DIVISLAB     OR 12651.00-12793.00
+  OPEN   DIVISLAB     BUY 9 @ 12813.45 (09:30)  stop 12722.00  target 12950.65  last 12865.00  unrealised Rs 463.95
+  OPEN   TECHM        BUY 135 @ 922.05 (09:35)  stop 912.15  target 936.90  last 919.00  unrealised Rs -411.75
+  index today: NIFTY
+  NIFTY        first 1-min candle 25588.05-25683.85
+  SENSEX       first 1-min candle 83359.48-83623.68
+  ORB1     #1 BUY 195 NIFTY 25600 PE @ prem 174.08 (index 25581.00, SL 25601.00, 09:18)  195 STOP @ 25601.00 (prem 163.51)  net Rs -2,184.87
+  ORB1     #2 BUY 325 NIFTY 25550 PE @ prem 171.61 (index 25531.20, SL 25551.20, 10:04)    open, unrealised Rs -116.56
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Fri) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Fri) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+history NIFTY 5m: +0 bars
+history SENSEX 5m: +1 bars
+history INDIAVIX 5m: +0 bars
+history NIFTY 1m: +1 bars
+history SENSEX 1m: +2 bars
+history INDIAVIX 1m: +1 bars

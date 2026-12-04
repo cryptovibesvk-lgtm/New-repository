@@ -4168,12 +4168,49 @@
             "exit": 163.51,
             "r_multiple": -1.1,
             "entry": 174.08
+          },
+          {
+            "strategy": "ORB1",
+            "underlying": "NIFTY",
+            "side": "PE",
+            "strike": 25550,
+            "action": "BUY",
+            "expiry": "2026-12-08",
+            "symbol": "NIFTY 25550 PE",
+            "trade_no": 2,
+            "status": "OPEN",
+            "why": "1-min close 25531.20 below first-minute low 25588.05",
+            "entry_time": "2026-12-04T10:04:00+05:30",
+            "entry_index": 25531.2,
+            "entry_premium": 171.61,
+            "vix": 15.76,
+            "lot": 65,
+            "lots": 5.0,
+            "qty": 325,
+            "qty_open": 325,
+            "book_qty": 0,
+            "stop_index": 25551.2,
+            "initial_stop": 25551.2,
+            "sl_premium": 161.44,
+            "partial_index": 25501.2,
+            "partial_done": false,
+            "protected": false,
+            "best_points": 0.0,
+            "stop_moves": [],
+            "risk_at_stop": 3306.29,
+            "legs": [],
+            "gross_pnl": 0.0,
+            "charges": 0.0,
+            "net_pnl": 0.0,
+            "last_index": 25531.2,
+            "last_premium": 171.25,
+            "unrealised": -116.56
           }
         ],
         "notes": {},
         "status": {
           "ORB1:NIFTY": {
-            "trades": 1,
+            "trades": 2,
             "done": false,
             "note": "",
             "active": true,
@@ -4222,8 +4259,8 @@
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83475.6,
-            "ema21": 83434.92,
+            "ema9": 83486.98,
+            "ema21": 83443.56,
             "setup": null
           }
         },
@@ -4237,7 +4274,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-04T10:03:05+05:30",
+      "updated_at": "2026-12-04T10:04:05+05:30",
       "final": false
     }
   }
