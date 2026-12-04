@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 499,323.99** (-0.14%), 35 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 515,864.70** (+3.17%), 28 trades  
-All closed trades: 63  |  wins 26 (41%)  |  avg R +0.14  |  charges Rs 7,535.06  
-Exits: target 12, stop 20, 15:15 square-off 9
+Stocks book: Rs 500,000 -> **Rs 496,164.62** (-0.77%), 38 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 519,418.66** (+3.88%), 30 trades  
+All closed trades: 68  |  wins 27 (40%)  |  avg R +0.10  |  charges Rs 8,121.12  
+Exits: target 12, stop 23, 15:15 square-off 10
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -70,5 +70,10 @@ Exits: target 12, stop 20, 15:15 square-off 9
 | 2026-12-03 | DIVISLAB | 10 | 12502.25 @ 09:30 | 12426.75 @ 09:45 | STOP | -846.35 | -1.08 |
 | 2026-12-03 | ENRIN | 36 | 3465.75 @ 09:35 | 3414.25 @ 15:15 | SQUARE_OFF_15:15 | -1,944.94 | -0.77 |
 | 2026-12-03 | EMA9_21 SENSEX 83500 PE | 100 | 733.78 @ 10:30 | 60 PARTIAL_+100 785.18; 40 EMA9_CLOSE 770.06 | EMA9_CLOSE | 4,281.73 | +2.24 |
+| 2026-12-04 | DIVISLAB | 9 | 12813.45 @ 09:30 | 12715.60 @ 12:10 | STOP | -968.51 | -1.06 |
+| 2026-12-04 | TECHM | 135 | 922.05 @ 09:35 | 911.65 @ 12:40 | STOP | -1,494.96 | -1.05 |
+| 2026-12-04 | HINDUNILVR | 56 | 2218.35 @ 11:15 | 2207.55 @ 15:15 | SQUARE_OFF_15:15 | -695.90 | -0.41 |
+| 2026-12-04 | ORB1 NIFTY 25600 PE | 195 | 174.08 @ 09:18 | 195 STOP 163.51 | STOP | -2,184.87 | -1.10 |
+| 2026-12-04 | ORB1 NIFTY 25550 PE | 325 | 173.68 @ 10:04 | 325 TRAIL_STOP 191.93 | TRAIL_STOP | 5,738.83 | +1.73 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
