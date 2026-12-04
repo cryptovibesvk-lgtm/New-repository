@@ -4105,8 +4105,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 915.9500122070312,
-          "unrealised": -823.5
+          "last": 915.6500244140625,
+          "unrealised": -864.0
         },
         {
           "symbol": "HINDUNILVR",
@@ -4126,8 +4126,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 2211.60009765625,
-          "unrealised": -377.99
+          "last": 2209.39990234375,
+          "unrealised": -501.21
         }
       ],
       "notes": {},
@@ -4300,13 +4300,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25712.8,
-            "ema21": 25717.6,
+            "ema9": 25707.15,
+            "ema21": 25714.59,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83881.28,
-            "ema21": 83929.18,
+            "ema9": 83866.43,
+            "ema21": 83914.01,
             "setup": null
           }
         },
@@ -4320,7 +4320,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-04T12:25:05+05:30",
+      "updated_at": "2026-12-04T12:30:05+05:30",
       "final": false
     }
   }
