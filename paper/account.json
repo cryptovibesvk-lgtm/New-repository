@@ -4082,8 +4082,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 12908.0,
-          "unrealised": 850.95
+          "last": 12844.0,
+          "unrealised": 274.95
         },
         {
           "symbol": "TECHM",
@@ -4103,8 +4103,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 919.7000122070312,
-          "unrealised": -317.25
+          "last": 918.3499755859375,
+          "unrealised": -499.5
         }
       ],
       "notes": {},
@@ -4277,13 +4277,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25657.96,
-            "ema21": 25633.93,
+            "ema9": 25666.8,
+            "ema21": 25640.14,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83573.92,
-            "ema21": 83515.04,
+            "ema9": 83688.13,
+            "ema21": 83583.77,
             "setup": null
           }
         },
@@ -4297,7 +4297,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-04T10:32:05+05:30",
+      "updated_at": "2026-12-04T10:37:05+05:30",
       "final": false
     }
   }
