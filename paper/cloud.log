@@ -1,114 +1,3 @@
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-12-07 09:53 IST
-PAPER 2026-12-07  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, DRREDDY, NESTLEIND, GAIL
-  HAL          OR 5461.00-5515.00
-  BOSCHLTD     OR 53970.00-54740.00
-  DRREDDY      OR 1394.40-1416.50
-  NESTLEIND    OR 1295.10-1310.50
-  GAIL         OR 193.51-198.14
-  OPEN   BOSCHLTD     BUY 2 @ 54902.45 (09:30)  stop 54355.00  target 55723.65  last 54535.00  unrealised Rs -734.90
-  OPEN   NESTLEIND    BUY 94 @ 1314.00 (09:35)  stop 1302.80  target 1330.80  last 1310.50  unrealised Rs -329.00
-  index today: NIFTY
-  NIFTY        first 1-min candle 25689.20-25764.10
-  SENSEX       first 1-min candle 83815.57-84054.45
-  ORB1     #1 BUY 195 NIFTY 25750 CE @ prem 157.28 (index 25772.10, SL 25752.10, 09:20)  195 STOP @ 25746.10 (prem 142.39)  net Rs -3,017.88
-  ORB1     #2 BUY 325 NIFTY 25750 CE @ prem 152.65 (index 25767.80, SL 25747.80, 09:34)  325 TRAIL_STOP @ 25757.80 (prem 145.18)  net Rs -2,587.91
-  ORB1:NIFTY: done for the day: 2 losing trades
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +2 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +3 bars
-history SENSEX 1m: +4 bars
-history INDIAVIX 1m: +3 bars
---- tick 2026-12-07 09:54 IST
-PAPER 2026-12-07  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, DRREDDY, NESTLEIND, GAIL
-  HAL          OR 5461.00-5515.00
-  BOSCHLTD     OR 53970.00-54740.00
-  DRREDDY      OR 1394.40-1416.50
-  NESTLEIND    OR 1295.10-1310.50
-  GAIL         OR 193.51-198.14
-  OPEN   BOSCHLTD     BUY 2 @ 54902.45 (09:30)  stop 54355.00  target 55723.65  last 54535.00  unrealised Rs -734.90
-  OPEN   NESTLEIND    BUY 94 @ 1314.00 (09:35)  stop 1302.80  target 1330.80  last 1310.50  unrealised Rs -329.00
-  index today: NIFTY
-  NIFTY        first 1-min candle 25689.20-25764.10
-  SENSEX       first 1-min candle 83815.57-84054.45
-  ORB1     #1 BUY 195 NIFTY 25750 CE @ prem 157.28 (index 25772.10, SL 25752.10, 09:20)  195 STOP @ 25746.10 (prem 142.39)  net Rs -3,017.88
-  ORB1     #2 BUY 325 NIFTY 25750 CE @ prem 152.65 (index 25767.80, SL 25747.80, 09:34)  325 TRAIL_STOP @ 25757.80 (prem 145.05)  net Rs -2,630.08
-  ORB1:NIFTY: done for the day: 2 losing trades
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-12-07 09:55 IST
-PAPER 2026-12-07  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, DRREDDY, NESTLEIND, GAIL
-  HAL          OR 5461.00-5515.00
-  BOSCHLTD     OR 53970.00-54740.00
-  DRREDDY      OR 1394.40-1416.50
-  NESTLEIND    OR 1295.10-1310.50
-  GAIL         OR 193.51-198.14
-  OPEN   BOSCHLTD     BUY 2 @ 54902.45 (09:30)  stop 54355.00  target 55723.65  last 54660.00  unrealised Rs -484.90
-  OPEN   NESTLEIND    BUY 94 @ 1314.00 (09:35)  stop 1302.80  target 1330.80  last 1309.50  unrealised Rs -423.00
-  OPEN   DRREDDY      BUY 87 @ 1423.75 (09:50)  stop 1405.45  target 1451.20  last 1423.00  unrealised Rs -65.25
-  index today: NIFTY
-  NIFTY        first 1-min candle 25689.20-25764.10
-  SENSEX       first 1-min candle 83815.57-84054.45
-  ORB1     #1 BUY 195 NIFTY 25750 CE @ prem 157.28 (index 25772.10, SL 25752.10, 09:20)  195 STOP @ 25746.10 (prem 142.39)  net Rs -3,017.88
-  ORB1     #2 BUY 325 NIFTY 25750 CE @ prem 152.65 (index 25767.80, SL 25747.80, 09:34)  325 TRAIL_STOP @ 25757.80 (prem 145.07)  net Rs -2,623.59
-  ORB1:NIFTY: done for the day: 2 losing trades
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-history NIFTY 5m: +1 bars
-history SENSEX 5m: +1 bars
-history INDIAVIX 5m: +1 bars
-history NIFTY 1m: +2 bars
-history SENSEX 1m: +3 bars
-history INDIAVIX 1m: +2 bars
---- tick 2026-12-07 09:56 IST
-PAPER 2026-12-07  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, DRREDDY, NESTLEIND, GAIL
-  HAL          OR 5461.00-5515.00
-  BOSCHLTD     OR 53970.00-54740.00
-  DRREDDY      OR 1394.40-1416.50
-  NESTLEIND    OR 1295.10-1310.50
-  GAIL         OR 193.51-198.14
-  OPEN   BOSCHLTD     BUY 2 @ 54902.45 (09:30)  stop 54355.00  target 55723.65  last 54660.00  unrealised Rs -484.90
-  OPEN   NESTLEIND    BUY 94 @ 1314.00 (09:35)  stop 1302.80  target 1330.80  last 1309.50  unrealised Rs -423.00
-  OPEN   DRREDDY      BUY 87 @ 1423.75 (09:50)  stop 1405.45  target 1451.20  last 1423.00  unrealised Rs -65.25
-  index today: NIFTY
-  NIFTY        first 1-min candle 25689.20-25764.10
-  SENSEX       first 1-min candle 83815.57-84054.45
-  ORB1     #1 BUY 195 NIFTY 25750 CE @ prem 157.28 (index 25772.10, SL 25752.10, 09:20)  195 STOP @ 25746.10 (prem 142.39)  net Rs -3,017.88
-  ORB1     #2 BUY 325 NIFTY 25750 CE @ prem 152.65 (index 25767.80, SL 25747.80, 09:34)  325 TRAIL_STOP @ 25757.80 (prem 145.07)  net Rs -2,623.59
-  ORB1:NIFTY: done for the day: 2 losing trades
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-12-07 09:57 IST
-PAPER 2026-12-07  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, DRREDDY, NESTLEIND, GAIL
-  HAL          OR 5461.00-5515.00
-  BOSCHLTD     OR 53970.00-54740.00
-  DRREDDY      OR 1394.40-1416.50
-  NESTLEIND    OR 1295.10-1310.50
-  GAIL         OR 193.51-198.14
-  OPEN   BOSCHLTD     BUY 2 @ 54902.45 (09:30)  stop 54355.00  target 55723.65  last 54660.00  unrealised Rs -484.90
-  OPEN   NESTLEIND    BUY 94 @ 1314.00 (09:35)  stop 1302.80  target 1330.80  last 1309.50  unrealised Rs -423.00
-  OPEN   DRREDDY      BUY 87 @ 1423.75 (09:50)  stop 1405.45  target 1451.20  last 1423.00  unrealised Rs -65.25
-  index today: NIFTY
-  NIFTY        first 1-min candle 25689.20-25764.10
   SENSEX       first 1-min candle 83815.57-84054.45
   ORB1     #1 BUY 195 NIFTY 25750 CE @ prem 157.28 (index 25772.10, SL 25752.10, 09:20)  195 STOP @ 25746.10 (prem 142.39)  net Rs -3,017.88
   ORB1     #2 BUY 325 NIFTY 25750 CE @ prem 152.65 (index 25767.80, SL 25747.80, 09:34)  325 TRAIL_STOP @ 25757.80 (prem 145.07)  net Rs -2,623.59
@@ -281,6 +170,117 @@ PAPER 2026-12-07  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, DRREDDY, NESTL
   OPEN   BOSCHLTD     BUY 2 @ 54902.45 (09:30)  stop 54355.00  target 55723.65  last 54555.00  unrealised Rs -694.90
   OPEN   NESTLEIND    BUY 94 @ 1314.00 (09:35)  stop 1302.80  target 1330.80  last 1305.20  unrealised Rs -827.20
   OPEN   DRREDDY      BUY 87 @ 1423.75 (09:50)  stop 1405.45  target 1451.20  last 1421.70  unrealised Rs -178.35
+  index today: NIFTY
+  NIFTY        first 1-min candle 25689.20-25764.10
+  SENSEX       first 1-min candle 83815.57-84054.45
+  ORB1     #1 BUY 195 NIFTY 25750 CE @ prem 157.28 (index 25772.10, SL 25752.10, 09:20)  195 STOP @ 25746.10 (prem 142.39)  net Rs -3,017.88
+  ORB1     #2 BUY 325 NIFTY 25750 CE @ prem 152.65 (index 25767.80, SL 25747.80, 09:34)  325 TRAIL_STOP @ 25757.80 (prem 145.07)  net Rs -2,623.59
+  ORB1:NIFTY: done for the day: 2 losing trades
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+history NIFTY 5m: +1 bars
+history SENSEX 5m: +2 bars
+history INDIAVIX 5m: +1 bars
+history NIFTY 1m: +5 bars
+history SENSEX 1m: +6 bars
+history INDIAVIX 1m: +5 bars
+--- tick 2026-12-07 10:06 IST
+PAPER 2026-12-07  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, DRREDDY, NESTLEIND, GAIL
+  HAL          OR 5461.00-5515.00
+  BOSCHLTD     OR 53970.00-54740.00
+  DRREDDY      OR 1394.40-1416.50
+  NESTLEIND    OR 1295.10-1310.50
+  GAIL         OR 193.51-198.14
+  OPEN   BOSCHLTD     BUY 2 @ 54902.45 (09:30)  stop 54355.00  target 55723.65  last 54555.00  unrealised Rs -694.90
+  OPEN   NESTLEIND    BUY 94 @ 1314.00 (09:35)  stop 1302.80  target 1330.80  last 1305.20  unrealised Rs -827.20
+  OPEN   DRREDDY      BUY 87 @ 1423.75 (09:50)  stop 1405.45  target 1451.20  last 1421.70  unrealised Rs -178.35
+  index today: NIFTY
+  NIFTY        first 1-min candle 25689.20-25764.10
+  SENSEX       first 1-min candle 83815.57-84054.45
+  ORB1     #1 BUY 195 NIFTY 25750 CE @ prem 157.28 (index 25772.10, SL 25752.10, 09:20)  195 STOP @ 25746.10 (prem 142.39)  net Rs -3,017.88
+  ORB1     #2 BUY 325 NIFTY 25750 CE @ prem 152.65 (index 25767.80, SL 25747.80, 09:34)  325 TRAIL_STOP @ 25757.80 (prem 145.07)  net Rs -2,623.59
+  ORB1:NIFTY: done for the day: 2 losing trades
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-07 10:07 IST
+PAPER 2026-12-07  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, DRREDDY, NESTLEIND, GAIL
+  HAL          OR 5461.00-5515.00
+  BOSCHLTD     OR 53970.00-54740.00
+  DRREDDY      OR 1394.40-1416.50
+  NESTLEIND    OR 1295.10-1310.50
+  GAIL         OR 193.51-198.14
+  OPEN   BOSCHLTD     BUY 2 @ 54902.45 (09:30)  stop 54355.00  target 55723.65  last 54555.00  unrealised Rs -694.90
+  OPEN   NESTLEIND    BUY 94 @ 1314.00 (09:35)  stop 1302.80  target 1330.80  last 1305.20  unrealised Rs -827.20
+  OPEN   DRREDDY      BUY 87 @ 1423.75 (09:50)  stop 1405.45  target 1451.20  last 1421.70  unrealised Rs -178.35
+  index today: NIFTY
+  NIFTY        first 1-min candle 25689.20-25764.10
+  SENSEX       first 1-min candle 83815.57-84054.45
+  ORB1     #1 BUY 195 NIFTY 25750 CE @ prem 157.28 (index 25772.10, SL 25752.10, 09:20)  195 STOP @ 25746.10 (prem 142.39)  net Rs -3,017.88
+  ORB1     #2 BUY 325 NIFTY 25750 CE @ prem 152.65 (index 25767.80, SL 25747.80, 09:34)  325 TRAIL_STOP @ 25757.80 (prem 145.07)  net Rs -2,623.59
+  ORB1:NIFTY: done for the day: 2 losing trades
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-07 10:08 IST
+PAPER 2026-12-07  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, DRREDDY, NESTLEIND, GAIL
+  HAL          OR 5461.00-5515.00
+  BOSCHLTD     OR 53970.00-54740.00
+  DRREDDY      OR 1394.40-1416.50
+  NESTLEIND    OR 1295.10-1310.50
+  GAIL         OR 193.51-198.14
+  OPEN   BOSCHLTD     BUY 2 @ 54902.45 (09:30)  stop 54355.00  target 55723.65  last 54555.00  unrealised Rs -694.90
+  OPEN   NESTLEIND    BUY 94 @ 1314.00 (09:35)  stop 1302.80  target 1330.80  last 1305.20  unrealised Rs -827.20
+  OPEN   DRREDDY      BUY 87 @ 1423.75 (09:50)  stop 1405.45  target 1451.20  last 1421.70  unrealised Rs -178.35
+  index today: NIFTY
+  NIFTY        first 1-min candle 25689.20-25764.10
+  SENSEX       first 1-min candle 83815.57-84054.45
+  ORB1     #1 BUY 195 NIFTY 25750 CE @ prem 157.28 (index 25772.10, SL 25752.10, 09:20)  195 STOP @ 25746.10 (prem 142.39)  net Rs -3,017.88
+  ORB1     #2 BUY 325 NIFTY 25750 CE @ prem 152.65 (index 25767.80, SL 25747.80, 09:34)  325 TRAIL_STOP @ 25757.80 (prem 145.07)  net Rs -2,623.59
+  ORB1:NIFTY: done for the day: 2 losing trades
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-07 10:09 IST
+PAPER 2026-12-07  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, DRREDDY, NESTLEIND, GAIL
+  HAL          OR 5461.00-5515.00
+  BOSCHLTD     OR 53970.00-54740.00
+  DRREDDY      OR 1394.40-1416.50
+  NESTLEIND    OR 1295.10-1310.50
+  GAIL         OR 193.51-198.14
+  OPEN   BOSCHLTD     BUY 2 @ 54902.45 (09:30)  stop 54355.00  target 55723.65  last 54555.00  unrealised Rs -694.90
+  OPEN   NESTLEIND    BUY 94 @ 1314.00 (09:35)  stop 1302.80  target 1330.80  last 1305.20  unrealised Rs -827.20
+  OPEN   DRREDDY      BUY 87 @ 1423.75 (09:50)  stop 1405.45  target 1451.20  last 1421.70  unrealised Rs -178.35
+  index today: NIFTY
+  NIFTY        first 1-min candle 25689.20-25764.10
+  SENSEX       first 1-min candle 83815.57-84054.45
+  ORB1     #1 BUY 195 NIFTY 25750 CE @ prem 157.28 (index 25772.10, SL 25752.10, 09:20)  195 STOP @ 25746.10 (prem 142.39)  net Rs -3,017.88
+  ORB1     #2 BUY 325 NIFTY 25750 CE @ prem 152.65 (index 25767.80, SL 25747.80, 09:34)  325 TRAIL_STOP @ 25757.80 (prem 145.07)  net Rs -2,623.59
+  ORB1:NIFTY: done for the day: 2 losing trades
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-07 10:10 IST
+PAPER 2026-12-07  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, DRREDDY, NESTLEIND, GAIL
+  HAL          OR 5461.00-5515.00
+  BOSCHLTD     OR 53970.00-54740.00
+  DRREDDY      OR 1394.40-1416.50
+  NESTLEIND    OR 1295.10-1310.50
+  GAIL         OR 193.51-198.14
+  OPEN   BOSCHLTD     BUY 2 @ 54902.45 (09:30)  stop 54355.00  target 55723.65  last 54660.00  unrealised Rs -484.90
+  OPEN   NESTLEIND    BUY 94 @ 1314.00 (09:35)  stop 1302.80  target 1330.80  last 1304.40  unrealised Rs -902.40
+  OPEN   DRREDDY      BUY 87 @ 1423.75 (09:50)  stop 1405.45  target 1451.20  last 1422.10  unrealised Rs -143.55
   index today: NIFTY
   NIFTY        first 1-min candle 25689.20-25764.10
   SENSEX       first 1-min candle 83815.57-84054.45
