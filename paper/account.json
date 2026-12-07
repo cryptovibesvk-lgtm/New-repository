@@ -4382,8 +4382,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 54535.0,
-          "unrealised": -734.9
+          "last": 54660.0,
+          "unrealised": -484.9
         },
         {
           "symbol": "NESTLEIND",
@@ -4403,8 +4403,29 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 1310.5,
-          "unrealised": -329.0
+          "last": 1309.5,
+          "unrealised": -423.0
+        },
+        {
+          "symbol": "DRREDDY",
+          "status": "OPEN",
+          "entry_time": "2026-12-07T09:50:00+05:30",
+          "entry": 1423.75,
+          "stop": 1405.45,
+          "target": 1451.2,
+          "qty": 87,
+          "segment": "CASH",
+          "margin": 123866.25,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 1682.79,
+          "or_high": 1416.5,
+          "or_low": 1394.4,
+          "or_mid": 1405.45,
+          "gross_pnl": 0.0,
+          "charges": 0.0,
+          "net_pnl": 0.0,
+          "last": 1423.0,
+          "unrealised": -65.25
         }
       ],
       "notes": {},
@@ -4510,18 +4531,18 @@
                 "qty": 325,
                 "lots": 5.0,
                 "index": 25757.8,
-                "premium": 145.18,
+                "premium": 145.07,
                 "reason": "TRAIL_STOP"
               }
             ],
-            "gross_pnl": -2427.75,
-            "charges": 160.16,
-            "net_pnl": -2587.91,
+            "gross_pnl": -2463.5,
+            "charges": 160.09,
+            "net_pnl": -2623.59,
             "exit_time": "2026-12-07T09:53:00+05:30",
             "exit_reason": "TRAIL_STOP",
             "exit_index": 25757.8,
-            "exit": 145.18,
-            "r_multiple": -0.73,
+            "exit": 145.07,
+            "r_multiple": -0.74,
             "entry": 152.65
           }
         ],
@@ -4532,7 +4553,7 @@
             "done": true,
             "note": "done for the day: 2 losing trades",
             "active": true,
-            "net": -5605.79
+            "net": -5641.47
           },
           "EMA9_21:NIFTY": {
             "trades": 0,
@@ -4572,13 +4593,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25761.56,
-            "ema21": 25742.95,
+            "ema9": 25761.71,
+            "ema21": 25744.71,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83998.68,
-            "ema21": 83942.1,
+            "ema9": 84023.55,
+            "ema21": 83958.83,
             "setup": null
           }
         },
@@ -4592,7 +4613,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-07T09:53:05+05:30",
+      "updated_at": "2026-12-07T09:55:06+05:30",
       "final": false
     }
   }
