@@ -1,8 +1,8 @@
 # Paper trading journal (virtual money)
 
 Stocks book: Rs 500,000 -> **Rs 497,333.17** (-0.53%), 41 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 513,777.19** (+2.76%), 32 trades  
-All closed trades: 73  |  wins 29 (40%)  |  avg R +0.07  |  charges Rs 8,664.29  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 514,378.58** (+2.88%), 32 trades  
+All closed trades: 73  |  wins 29 (40%)  |  avg R +0.08  |  charges Rs 8,665.45  
 Exits: target 13, stop 25, 15:15 square-off 11
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
@@ -78,7 +78,7 @@ Exits: target 13, stop 25, 15:15 square-off 11
 | 2026-12-07 | BOSCHLTD | 2 | 54902.45 @ 09:30 | 55723.65 @ 10:25 | TARGET | 1,555.77 | +1.32 |
 | 2026-12-07 | NESTLEIND | 94 | 1314.00 @ 09:35 | 1302.10 @ 10:10 | STOP | -1,209.31 | -1.06 |
 | 2026-12-07 | DRREDDY | 87 | 1423.75 @ 09:50 | 1434.25 @ 15:15 | SQUARE_OFF_15:15 | 822.09 | +0.49 |
-| 2026-12-07 | ORB1 NIFTY 25750 CE | 195 | 157.28 @ 09:20 | 195 STOP 142.39 | STOP | -3,017.88 | -1.40 |
+| 2026-12-07 | ORB1 NIFTY 25750 CE | 195 | 157.28 @ 09:20 | 195 STOP 145.48 | STOP | -2,416.49 | -1.12 |
 | 2026-12-07 | ORB1 NIFTY 25750 CE | 325 | 152.65 @ 09:34 | 325 TRAIL_STOP 145.07 | TRAIL_STOP | -2,623.59 | -0.74 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
