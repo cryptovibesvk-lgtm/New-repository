@@ -4382,8 +4382,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 54660.0,
-          "unrealised": -484.9
+          "last": 54605.0,
+          "unrealised": -594.9
         },
         {
           "symbol": "NESTLEIND",
@@ -4403,8 +4403,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 1309.5,
-          "unrealised": -423.0
+          "last": 1308.5999755859375,
+          "unrealised": -507.6
         },
         {
           "symbol": "DRREDDY",
@@ -4424,8 +4424,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 1423.0,
-          "unrealised": -65.25
+          "last": 1425.5999755859375,
+          "unrealised": 160.95
         }
       ],
       "notes": {},
@@ -4593,13 +4593,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25761.71,
-            "ema21": 25744.71,
+            "ema9": 25759.0,
+            "ema21": 25745.02,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84023.55,
-            "ema21": 83958.83,
+            "ema9": 84046.22,
+            "ema21": 83980.65,
             "setup": null
           }
         },
@@ -4613,7 +4613,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-07T09:55:06+05:30",
+      "updated_at": "2026-12-07T10:00:05+05:30",
       "final": false
     }
   }
