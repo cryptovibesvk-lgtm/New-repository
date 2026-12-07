@@ -1,93 +1,93 @@
 {
-  "generated_ist": "2026-12-04T09:47:06+05:30",
+  "generated_ist": "2026-12-07T09:39:00+05:30",
   "mode": "daily",
   "universe": "nifty100",
   "scanned": 100,
   "matched": 5,
   "items": [
     {
-      "symbol": "APOLLOHOSP",
-      "ltp": 9337.5,
-      "chg_pct": 2.52,
+      "symbol": "HAL",
+      "ltp": 5485.5,
+      "chg_pct": 0.61,
       "setup": "20D_BREAKOUT,BULL_FLAG,52W_HIGH_PROX",
       "score": 92,
-      "note": "close above prior 20-day pivot 9410.00; 9.4% impulse, 3.2% pullback; 0.8% below 52-week high",
-      "turnover_cr": 535.02,
-      "rsi14": 69.3,
+      "note": "close above prior 20-day pivot 5508.50; 14.5% impulse, 1.0% pullback; 0.6% below 52-week high",
+      "turnover_cr": 627.78,
+      "rsi14": 73.8,
       "volume_ratio": 0.09,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 9410.0,
-        "stop_hint": 9129.8
+        "pivot": 5508.5,
+        "stop_hint": 5361.05
       }
     },
     {
-      "symbol": "TECHM",
-      "ltp": 924.0,
-      "chg_pct": 3.12,
-      "setup": "BULL_FLAG,RECLAIM_20MA,52W_HIGH_PROX",
-      "score": 82,
-      "note": "7.4% impulse, 5.9% pullback; reclaimed 20DMA 899.82; 3.0% below 52-week high",
-      "turnover_cr": 400.46,
-      "rsi14": 57.8,
-      "volume_ratio": 0.34,
+      "symbol": "BOSCHLTD",
+      "ltp": 54705.0,
+      "chg_pct": 1.31,
+      "setup": "20D_BREAKOUT,BULL_FLAG,52W_HIGH_PROX",
+      "score": 92,
+      "note": "close above prior 20-day pivot 54390.00; 10.1% impulse, 0.7% pullback; 0.4% below 52-week high",
+      "turnover_cr": 240.7,
+      "rsi14": 72.8,
+      "volume_ratio": 0.26,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 952.45,
-        "stop_hint": 896.75
+        "pivot": 54390.0,
+        "stop_hint": 53464.25
       }
     },
     {
-      "symbol": "HINDUNILVR",
-      "ltp": 2192.2,
-      "chg_pct": 1.14,
-      "setup": "20D_BREAKOUT,BULL_FLAG",
-      "score": 76,
-      "note": "close above prior 20-day pivot 2190.10; 10.9% impulse, 1.0% pullback",
-      "turnover_cr": 436.6,
-      "rsi14": 69.8,
-      "volume_ratio": 0.55,
+      "symbol": "DRREDDY",
+      "ltp": 1412.3,
+      "chg_pct": 2.07,
+      "setup": "20D_BREAKOUT,RECLAIM_20MA,52W_HIGH_PROX",
+      "score": 88,
+      "note": "close above prior 20-day pivot 1408.60; reclaimed 20DMA 1386.03; 0.3% below 52-week high",
+      "turnover_cr": 240.56,
+      "rsi14": 62.7,
+      "volume_ratio": 0.22,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 2190.1,
-        "stop_hint": 2141.75
+        "pivot": 1408.6,
+        "stop_hint": 1384.1
       }
     },
     {
       "symbol": "NESTLEIND",
-      "ltp": 1298.6,
-      "chg_pct": 0.67,
+      "ltp": 1310.6,
+      "chg_pct": 1.27,
       "setup": "BULL_FLAG,RECLAIM_20MA",
       "score": 66,
-      "note": "8.3% impulse, 5.5% pullback; reclaimed 20DMA 1297.75",
-      "turnover_cr": 196.5,
-      "rsi14": 51.2,
-      "volume_ratio": 0.14,
+      "note": "8.1% impulse, 5.2% pullback; reclaimed 20DMA 1300.14",
+      "turnover_cr": 188.27,
+      "rsi14": 53.7,
+      "volume_ratio": 0.06,
       "levels": {
         "or_high": null,
         "or_low": null,
         "pivot": 1365.0,
-        "stop_hint": 1268.85
+        "stop_hint": 1281.75
       }
     },
     {
-      "symbol": "DIVISLAB",
-      "ltp": 12864.0,
-      "chg_pct": 1.44,
+      "symbol": "GAIL",
+      "ltp": 193.6,
+      "chg_pct": 0.69,
       "setup": "20D_BREAKOUT,52W_HIGH_PROX",
       "score": 64,
-      "note": "close above prior 20-day pivot 12681.00; 0.1% below 52-week high",
-      "turnover_cr": 1081.68,
-      "rsi14": 81.7,
-      "volume_ratio": 0.21,
+      "note": "close above prior 20-day pivot 192.30; 2.5% below 52-week high",
+      "turnover_cr": 214.21,
+      "rsi14": 65.4,
+      "volume_ratio": 0.42,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 12681.0,
-        "stop_hint": 12542.65
+        "pivot": 192.3,
+        "stop_hint": 189.25
       }
     }
   ],
