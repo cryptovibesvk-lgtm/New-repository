@@ -4478,7 +4478,7 @@
             "expiry": "2026-12-08",
             "symbol": "NIFTY 25750 CE",
             "trade_no": 2,
-            "status": "OPEN",
+            "status": "CLOSED",
             "why": "1-min close 25767.80 above first-minute high 25764.10",
             "entry_time": "2026-12-07T09:34:00+05:30",
             "entry_index": 25767.8,
@@ -4487,7 +4487,7 @@
             "lot": 65,
             "lots": 5.0,
             "qty": 325,
-            "qty_open": 325,
+            "qty_open": 0,
             "book_qty": 0,
             "stop_index": 25757.8,
             "initial_stop": 25747.8,
@@ -4504,23 +4504,35 @@
               }
             ],
             "risk_at_stop": 3548.19,
-            "legs": [],
-            "gross_pnl": 0.0,
-            "charges": 0.0,
-            "net_pnl": 0.0,
-            "last_index": 25772.1,
-            "last_premium": 153.48,
-            "unrealised": 269.92
+            "legs": [
+              {
+                "time": "2026-12-07T09:53:00+05:30",
+                "qty": 325,
+                "lots": 5.0,
+                "index": 25757.8,
+                "premium": 145.18,
+                "reason": "TRAIL_STOP"
+              }
+            ],
+            "gross_pnl": -2427.75,
+            "charges": 160.16,
+            "net_pnl": -2587.91,
+            "exit_time": "2026-12-07T09:53:00+05:30",
+            "exit_reason": "TRAIL_STOP",
+            "exit_index": 25757.8,
+            "exit": 145.18,
+            "r_multiple": -0.73,
+            "entry": 152.65
           }
         ],
         "notes": {},
         "status": {
           "ORB1:NIFTY": {
             "trades": 2,
-            "done": false,
-            "note": "",
+            "done": true,
+            "note": "done for the day: 2 losing trades",
             "active": true,
-            "net": -3017.88
+            "net": -5605.79
           },
           "EMA9_21:NIFTY": {
             "trades": 0,
@@ -4565,8 +4577,8 @@
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83952.72,
-            "ema21": 83912.78,
+            "ema9": 83998.68,
+            "ema21": 83942.1,
             "setup": null
           }
         },
@@ -4580,7 +4592,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-07T09:50:05+05:30",
+      "updated_at": "2026-12-07T09:53:05+05:30",
       "final": false
     }
   }
