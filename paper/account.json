@@ -4382,8 +4382,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 54990.0,
-          "unrealised": 175.1
+          "last": 55340.0,
+          "unrealised": 875.1
         },
         {
           "symbol": "NESTLEIND",
@@ -4426,8 +4426,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 1422.4000244140625,
-          "unrealised": -117.45
+          "last": 1430.0,
+          "unrealised": 543.75
         }
       ],
       "notes": {},
@@ -4595,13 +4595,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25744.31,
-            "ema21": 25741.24,
+            "ema9": 25739.24,
+            "ema21": 25739.22,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83980.33,
-            "ema21": 83972.92,
+            "ema9": 83945.94,
+            "ema21": 83957.3,
             "setup": null
           }
         },
@@ -4615,7 +4615,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-07T10:15:06+05:30",
+      "updated_at": "2026-12-07T10:20:05+05:30",
       "final": false
     }
   }
