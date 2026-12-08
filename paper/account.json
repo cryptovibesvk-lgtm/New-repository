@@ -4748,7 +4748,7 @@
             "symbol": "NIFTY 25950 CE",
             "trade_no": 1,
             "window": "OTM1 09:16-14:25",
-            "status": "OPEN",
+            "status": "CLOSED",
             "why": "OTM1 09:16-14:25: sell OTM1 CE at 09:16, index 25918.35",
             "entry_time": "2026-12-08T09:16:00+05:30",
             "entry_index": 25918.35,
@@ -4757,7 +4757,7 @@
             "lot": 65,
             "lots": 2,
             "qty": 130,
-            "qty_open": 130,
+            "qty_open": 0,
             "book_qty": 0,
             "stop_index": null,
             "initial_stop": null,
@@ -4767,13 +4767,25 @@
             "best_points": 0.0,
             "stop_moves": [],
             "risk_at_stop": 5342.81,
-            "legs": [],
-            "gross_pnl": 0.0,
-            "charges": 0.0,
-            "net_pnl": 0.0,
-            "last_index": 26077.6,
-            "last_premium": 166.34,
-            "unrealised": -10937.86
+            "legs": [
+              {
+                "time": "2026-12-08T10:28:00+05:30",
+                "qty": 130,
+                "lots": 2,
+                "index": 26129.35,
+                "premium": 207.3,
+                "reason": "PAIR_STOP_+50%"
+              }
+            ],
+            "gross_pnl": -16263.0,
+            "charges": 79.86,
+            "net_pnl": -16342.86,
+            "exit_time": "2026-12-08T10:28:00+05:30",
+            "exit_reason": "PAIR_STOP_+50%",
+            "exit_index": 26129.35,
+            "exit": 207.3,
+            "r_multiple": -3.06,
+            "entry": 82.2
           },
           {
             "strategy": "SELL_TIME",
@@ -4785,7 +4797,7 @@
             "symbol": "NIFTY 25850 PE",
             "trade_no": 1,
             "window": "OTM1 09:16-14:25",
-            "status": "OPEN",
+            "status": "CLOSED",
             "why": "OTM1 09:16-14:25: sell OTM1 PE at 09:16, index 25918.35",
             "entry_time": "2026-12-08T09:16:00+05:30",
             "entry_index": 25918.35,
@@ -4794,7 +4806,7 @@
             "lot": 65,
             "lots": 2,
             "qty": 130,
-            "qty_open": 130,
+            "qty_open": 0,
             "book_qty": 0,
             "stop_index": null,
             "initial_stop": null,
@@ -4804,13 +4816,25 @@
             "best_points": 0.0,
             "stop_moves": [],
             "risk_at_stop": 3980.83,
-            "legs": [],
-            "gross_pnl": 0.0,
-            "charges": 0.0,
-            "net_pnl": 0.0,
-            "last_index": 26077.6,
-            "last_premium": 13.9,
-            "unrealised": 6154.61
+            "legs": [
+              {
+                "time": "2026-12-08T10:28:00+05:30",
+                "qty": 130,
+                "lots": 2,
+                "index": 26129.35,
+                "premium": 8.53,
+                "reason": "PAIR_STOP_+50%"
+              }
+            ],
+            "gross_pnl": 6852.3,
+            "charges": 62.99,
+            "net_pnl": 6789.31,
+            "exit_time": "2026-12-08T10:28:00+05:30",
+            "exit_reason": "PAIR_STOP_+50%",
+            "exit_index": 26129.35,
+            "exit": 8.53,
+            "r_multiple": 1.71,
+            "entry": 61.24
           }
         ],
         "notes": {},
@@ -4834,7 +4858,7 @@
             "done": false,
             "note": "",
             "active": true,
-            "net": 0.0
+            "net": -9553.55
           },
           "ORB1:SENSEX": {
             "trades": 0,
@@ -4865,8 +4889,8 @@
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84672.92,
-            "ema21": 84581.24,
+            "ema9": 84693.12,
+            "ema21": 84606.96,
             "setup": null
           }
         },
@@ -4880,7 +4904,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-08T10:25:05+05:30",
+      "updated_at": "2026-12-08T10:29:05+05:30",
       "final": false
     }
   }
