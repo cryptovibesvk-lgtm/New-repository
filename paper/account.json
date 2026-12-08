@@ -4658,7 +4658,29 @@
           "or_mid": 5492.75
         }
       },
-      "trades": [],
+      "trades": [
+        {
+          "symbol": "BOSCHLTD",
+          "status": "OPEN",
+          "entry_time": "2026-12-08T09:30:00+05:30",
+          "entry": 57243.65,
+          "stop": 56675.0,
+          "target": 58096.65,
+          "qty": 2,
+          "segment": "CASH",
+          "margin": 114487.3,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 1224.8,
+          "or_high": 56940.0,
+          "or_low": 56410.0,
+          "or_mid": 56675.0,
+          "gross_pnl": 0.0,
+          "charges": 0.0,
+          "net_pnl": 0.0,
+          "last": 57215.0,
+          "unrealised": -57.3
+        }
+      ],
       "notes": {},
       "options": {
         "levels": {
@@ -4705,9 +4727,9 @@
             "gross_pnl": 0.0,
             "charges": 0.0,
             "net_pnl": 0.0,
-            "last_index": 25952.3,
-            "last_premium": 96.41,
-            "unrealised": -1847.8
+            "last_index": 25957.9,
+            "last_premium": 98.64,
+            "unrealised": -2136.71
           },
           {
             "strategy": "SELL_TIME",
@@ -4742,9 +4764,9 @@
             "gross_pnl": 0.0,
             "charges": 0.0,
             "net_pnl": 0.0,
-            "last_index": 25952.3,
-            "last_premium": 47.54,
-            "unrealised": 1780.92
+            "last_index": 25957.9,
+            "last_premium": 45.21,
+            "unrealised": 2083.28
           }
         ],
         "notes": {},
@@ -4794,13 +4816,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25871.4,
-            "ema21": 25825.24,
+            "ema9": 25888.7,
+            "ema21": 25837.3,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84231.98,
-            "ema21": 84138.58,
+            "ema9": 84275.04,
+            "ema21": 84167.5,
             "setup": null
           }
         },
@@ -4814,7 +4836,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-08T09:32:16+05:30",
+      "updated_at": "2026-12-08T09:35:05+05:30",
       "final": false
     }
   }
