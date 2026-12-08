@@ -4707,7 +4707,7 @@
         },
         {
           "symbol": "NESTLEIND",
-          "status": "OPEN",
+          "status": "CLOSED",
           "entry_time": "2026-12-08T09:45:00+05:30",
           "entry": 1321.2,
           "stop": 1311.05,
@@ -4720,11 +4720,13 @@
           "or_high": 1316.3,
           "or_low": 1305.8,
           "or_mid": 1311.05,
-          "gross_pnl": 0.0,
-          "charges": 0.0,
-          "net_pnl": 0.0,
-          "last": 1331.9000244140625,
-          "unrealised": 1005.8
+          "gross_pnl": 1433.5,
+          "charges": 91.68,
+          "net_pnl": 1341.82,
+          "exit": 1336.45,
+          "exit_time": "2026-12-08T11:00:00+05:30",
+          "exit_reason": "TARGET",
+          "r_multiple": 1.28
         }
       ],
       "notes": {},
@@ -4886,13 +4888,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 26071.32,
-            "ema21": 26012.27,
+            "ema9": 26076.07,
+            "ema21": 26019.79,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 85010.24,
-            "ema21": 84909.43,
+            "ema9": 85026.59,
+            "ema21": 84935.42,
             "setup": null
           }
         },
@@ -4906,7 +4908,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-08T11:00:05+05:30",
+      "updated_at": "2026-12-08T11:05:05+05:30",
       "final": false
     }
   }
