@@ -4700,8 +4700,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 523.9500122070312,
-          "unrealised": -23.7
+          "last": 523.2999877929688,
+          "unrealised": -177.75
         },
         {
           "symbol": "NESTLEIND",
@@ -4721,8 +4721,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 1329.5999755859375,
-          "unrealised": 789.6
+          "last": 1332.4000244140625,
+          "unrealised": 1052.8
         }
       ],
       "notes": {},
@@ -4773,18 +4773,18 @@
                 "qty": 130,
                 "lots": 2,
                 "index": 26129.35,
-                "premium": 207.3,
+                "premium": 207.56,
                 "reason": "PAIR_STOP_+50%"
               }
             ],
-            "gross_pnl": -16263.0,
-            "charges": 79.86,
-            "net_pnl": -16342.86,
+            "gross_pnl": -16296.8,
+            "charges": 79.87,
+            "net_pnl": -16376.67,
             "exit_time": "2026-12-08T10:28:00+05:30",
             "exit_reason": "PAIR_STOP_+50%",
             "exit_index": 26129.35,
-            "exit": 207.3,
-            "r_multiple": -3.06,
+            "exit": 207.56,
+            "r_multiple": -3.07,
             "entry": 82.2
           },
           {
@@ -4822,18 +4822,18 @@
                 "qty": 130,
                 "lots": 2,
                 "index": 26129.35,
-                "premium": 8.53,
+                "premium": 8.69,
                 "reason": "PAIR_STOP_+50%"
               }
             ],
-            "gross_pnl": 6852.3,
-            "charges": 62.99,
-            "net_pnl": 6789.31,
+            "gross_pnl": 6831.5,
+            "charges": 63.0,
+            "net_pnl": 6768.5,
             "exit_time": "2026-12-08T10:28:00+05:30",
             "exit_reason": "PAIR_STOP_+50%",
             "exit_index": 26129.35,
-            "exit": 8.53,
-            "r_multiple": 1.71,
+            "exit": 8.69,
+            "r_multiple": 1.7,
             "entry": 61.24
           }
         ],
@@ -4858,7 +4858,7 @@
             "done": false,
             "note": "",
             "active": true,
-            "net": -9553.55
+            "net": -9608.17
           },
           "ORB1:SENSEX": {
             "trades": 0,
@@ -4884,13 +4884,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 26002.43,
-            "ema21": 25939.35,
+            "ema9": 26021.81,
+            "ema21": 25953.9,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84693.12,
-            "ema21": 84606.96,
+            "ema9": 84784.38,
+            "ema21": 84666.48,
             "setup": null
           }
         },
@@ -4904,7 +4904,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-08T10:29:05+05:30",
+      "updated_at": "2026-12-08T10:34:05+05:30",
       "final": false
     }
   }
