@@ -4700,8 +4700,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 524.0,
-          "unrealised": -11.85
+          "last": 523.75,
+          "unrealised": -71.1
         },
         {
           "symbol": "NESTLEIND",
@@ -4721,8 +4721,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 1322.0999755859375,
-          "unrealised": 84.6
+          "last": 1322.699951171875,
+          "unrealised": 141.0
         }
       ],
       "notes": {},
@@ -4771,9 +4771,9 @@
             "gross_pnl": 0.0,
             "charges": 0.0,
             "net_pnl": 0.0,
-            "last_index": 25961.5,
-            "last_premium": 97.35,
-            "unrealised": -1969.75
+            "last_index": 25976.35,
+            "last_premium": 104.76,
+            "unrealised": -2933.06
           },
           {
             "strategy": "SELL_TIME",
@@ -4808,9 +4808,9 @@
             "gross_pnl": 0.0,
             "charges": 0.0,
             "net_pnl": 0.0,
-            "last_index": 25961.5,
-            "last_premium": 41.61,
-            "unrealised": 2552.41
+            "last_index": 25976.35,
+            "last_premium": 36.85,
+            "unrealised": 3170.4
           }
         ],
         "notes": {},
@@ -4860,13 +4860,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25935.01,
-            "ema21": 25878.45,
+            "ema9": 25943.28,
+            "ema21": 25887.35,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84526.89,
-            "ema21": 84379.58,
+            "ema9": 84571.33,
+            "ema21": 84426.86,
             "setup": null
           }
         },
@@ -4880,7 +4880,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-08T09:55:05+05:30",
+      "updated_at": "2026-12-08T10:00:05+05:30",
       "final": false
     }
   }
