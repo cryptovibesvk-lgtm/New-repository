@@ -4677,8 +4677,29 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 57215.0,
-          "unrealised": -57.3
+          "last": 57145.0,
+          "unrealised": -197.3
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "status": "OPEN",
+          "entry_time": "2026-12-08T09:35:00+05:30",
+          "entry": 524.05,
+          "stop": 522.1,
+          "target": 527.0,
+          "qty": 237,
+          "segment": "CASH",
+          "margin": 124199.85,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 553.28,
+          "or_high": 523.25,
+          "or_low": 521.0,
+          "or_mid": 522.12,
+          "gross_pnl": 0.0,
+          "charges": 0.0,
+          "net_pnl": 0.0,
+          "last": 523.75,
+          "unrealised": -71.1
         }
       ],
       "notes": {},
@@ -4727,9 +4748,9 @@
             "gross_pnl": 0.0,
             "charges": 0.0,
             "net_pnl": 0.0,
-            "last_index": 25957.9,
-            "last_premium": 98.64,
-            "unrealised": -2136.71
+            "last_index": 25960.45,
+            "last_premium": 99.21,
+            "unrealised": -2211.89
           },
           {
             "strategy": "SELL_TIME",
@@ -4764,9 +4785,9 @@
             "gross_pnl": 0.0,
             "charges": 0.0,
             "net_pnl": 0.0,
-            "last_index": 25957.9,
-            "last_premium": 45.21,
-            "unrealised": 2083.28
+            "last_index": 25960.45,
+            "last_premium": 43.83,
+            "unrealised": 2263.25
           }
         ],
         "notes": {},
@@ -4816,13 +4837,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25888.7,
-            "ema21": 25837.3,
+            "ema9": 25903.05,
+            "ema21": 25848.5,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84275.04,
-            "ema21": 84167.5,
+            "ema9": 84345.54,
+            "ema21": 84220.57,
             "setup": null
           }
         },
@@ -4836,7 +4857,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-08T09:35:05+05:30",
+      "updated_at": "2026-12-08T09:40:05+05:30",
       "final": false
     }
   }
