@@ -4661,7 +4661,7 @@
       "trades": [
         {
           "symbol": "BOSCHLTD",
-          "status": "OPEN",
+          "status": "CLOSED",
           "entry_time": "2026-12-08T09:30:00+05:30",
           "entry": 57243.65,
           "stop": 56675.0,
@@ -4674,11 +4674,13 @@
           "or_high": 56940.0,
           "or_low": 56410.0,
           "or_mid": 56675.0,
-          "gross_pnl": 0.0,
-          "charges": 0.0,
-          "net_pnl": 0.0,
-          "last": 57145.0,
-          "unrealised": -197.3
+          "gross_pnl": -1194.0,
+          "charges": 87.48,
+          "net_pnl": -1281.48,
+          "exit": 56646.65,
+          "exit_time": "2026-12-08T09:40:00+05:30",
+          "exit_reason": "STOP",
+          "r_multiple": -1.05
         },
         {
           "symbol": "KOTAKBANK",
@@ -4698,8 +4700,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 523.75,
-          "unrealised": -71.1
+          "last": 524.0,
+          "unrealised": -11.85
         }
       ],
       "notes": {},
@@ -4748,9 +4750,9 @@
             "gross_pnl": 0.0,
             "charges": 0.0,
             "net_pnl": 0.0,
-            "last_index": 25960.45,
-            "last_premium": 99.21,
-            "unrealised": -2211.89
+            "last_index": 25969.4,
+            "last_premium": 103.28,
+            "unrealised": -2740.62
           },
           {
             "strategy": "SELL_TIME",
@@ -4785,9 +4787,9 @@
             "gross_pnl": 0.0,
             "charges": 0.0,
             "net_pnl": 0.0,
-            "last_index": 25960.45,
-            "last_premium": 43.83,
-            "unrealised": 2263.25
+            "last_index": 25969.4,
+            "last_premium": 40.61,
+            "unrealised": 2682.43
           }
         ],
         "notes": {},
@@ -4837,13 +4839,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25903.05,
-            "ema21": 25848.5,
+            "ema9": 25916.32,
+            "ema21": 25859.49,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84345.54,
-            "ema21": 84220.57,
+            "ema9": 84408.59,
+            "ema21": 84272.98,
             "setup": null
           }
         },
@@ -4857,7 +4859,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-08T09:40:05+05:30",
+      "updated_at": "2026-12-08T09:45:05+05:30",
       "final": false
     }
   }

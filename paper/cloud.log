@@ -1,134 +1,3 @@
-  ORB1     #2 BUY 325 NIFTY 25750 CE @ prem 152.65 (index 25767.80, SL 25747.80, 09:34)  325 TRAIL_STOP @ 25757.80 (prem 145.07)  net Rs -2,623.59
-  ORB1:NIFTY: done for the day: 2 losing trades
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-Stocks book: Rs 500,000 -> **Rs 497,333.17** (-0.53%), 41 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 513,777.19** (+2.76%), 32 trades  
-All closed trades: 73  |  wins 29 (40%)  |  avg R +0.07  |  charges Rs 8,664.29  
-Exits: target 13, stop 25, 15:15 square-off 11
-journal: /home/runner/work/New-repository/New-repository/paper/journal.md
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +0 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +0 bars
-history INDIAVIX 1m: +0 bars
---- tick 2026-12-07 16:47 IST
-PAPER 2026-12-07  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, DRREDDY, NESTLEIND, GAIL
-  HAL          OR 5461.00-5515.00
-  BOSCHLTD     OR 53970.00-54740.00
-  DRREDDY      OR 1394.40-1416.50
-  NESTLEIND    OR 1295.10-1310.50
-  GAIL         OR 193.51-198.14
-  CLOSED BOSCHLTD     BUY 2 @ 54902.45 (09:30)  stop 54355.00  target 55723.65  -> TARGET 55723.65 (10:25)  net Rs 1,555.77
-  CLOSED NESTLEIND    BUY 94 @ 1314.00 (09:35)  stop 1302.80  target 1330.80  -> STOP 1302.10 (10:10)  net Rs -1,209.31
-  CLOSED DRREDDY      BUY 87 @ 1423.75 (09:50)  stop 1405.45  target 1451.20  -> SQUARE_OFF_15:15 1434.25 (15:15)  net Rs 822.09
-  index today: NIFTY
-  NIFTY        first 1-min candle 25689.20-25764.10
-  SENSEX       first 1-min candle 83815.57-84054.45
-  ORB1     #1 BUY 195 NIFTY 25750 CE @ prem 157.28 (index 25772.10, SL 25752.10, 09:20)  195 STOP @ 25752.10 (prem 145.48)  net Rs -2,416.49
-  ORB1     #2 BUY 325 NIFTY 25750 CE @ prem 152.65 (index 25767.80, SL 25747.80, 09:34)  325 TRAIL_STOP @ 25757.80 (prem 145.07)  net Rs -2,623.59
-  ORB1:NIFTY: done for the day: 2 losing trades
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-Stocks book: Rs 500,000 -> **Rs 497,333.17** (-0.53%), 41 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 514,378.58** (+2.88%), 32 trades  
-All closed trades: 73  |  wins 29 (40%)  |  avg R +0.08  |  charges Rs 8,665.45  
-Exits: target 13, stop 25, 15:15 square-off 11
-journal: /home/runner/work/New-repository/New-repository/paper/journal.md
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +1 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +5 bars
-history INDIAVIX 1m: +0 bars
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +0 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +0 bars
-history INDIAVIX 1m: +0 bars
---- tick 2026-12-08 09:31 IST
-Scanning 100 NSE symbols (daily) ...
-MATCHES 5 (showing top 5)
-  NESTLEIND         1308.30   +1.09%  score  66  BULL_FLAG,RECLAIM_20MA
-  TATACONSUM        1142.50   +2.21%  score  66  BULL_FLAG,RECLAIM_20MA
-  BOSCHLTD         56915.00   +1.09%  score  64  20D_BREAKOUT,52W_HIGH_PROX
-  KOTAKBANK          522.50   +0.02%  score  58  BULL_FLAG,52W_HIGH_PROX
-  HAL               5468.00   +0.42%  score  58  BULL_FLAG,52W_HIGH_PROX
-saved: nse-trader/watchlist.json
-watchlist 2026-12-08: NESTLEIND, TATACONSUM, BOSCHLTD, KOTAKBANK, HAL
-PAPER 2026-12-08  indices NIFTY, SENSEX  watchlist NESTLEIND, TATACONSUM, BOSCHLTD, KOTAKBANK, HAL
-  NESTLEIND    OR 1305.80-1316.30
-  TATACONSUM   OR 1138.50-1149.90
-  BOSCHLTD     OR 56410.00-56940.00
-  KOTAKBANK    OR 521.00-523.25
-  HAL          OR 5455.00-5530.50
-  no stock trades yet
-  index today: NIFTY
-  NIFTY        first 1-min candle 25876.40-25926.05
-  SENSEX       first 1-min candle 84351.41-84487.95
-Traceback (most recent call last):
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
-    main()
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
-    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
-    cmd_update(args)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
-    print_day(day.isoformat(), rec)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
-    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
-                                        ^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: unsupported format string passed to NoneType.__format__
-history NIFTY 5m: +3 bars
-history SENSEX 5m: +2 bars
-history INDIAVIX 5m: +3 bars
-history NIFTY 1m: +17 bars
-history SENSEX 1m: +3 bars
-history INDIAVIX 1m: +17 bars
---- tick 2026-12-08 09:33 IST
-PAPER 2026-12-08  indices NIFTY, SENSEX  watchlist NESTLEIND, TATACONSUM, BOSCHLTD, KOTAKBANK, HAL
-  NESTLEIND    OR 1305.80-1316.30
-  TATACONSUM   OR 1138.50-1149.90
-  BOSCHLTD     OR 56410.00-56940.00
-  KOTAKBANK    OR 521.00-523.25
-  HAL          OR 5455.00-5530.50
-  no stock trades yet
-  index today: NIFTY
-  NIFTY        first 1-min candle 25876.40-25926.05
-  SENSEX       first 1-min candle 84351.41-84487.95
-Traceback (most recent call last):
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
-    main()
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
-    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
-    cmd_update(args)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
-    print_day(day.isoformat(), rec)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
-    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
-                                        ^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: unsupported format string passed to NoneType.__format__
---- tick 2026-12-08 09:34 IST
-PAPER 2026-12-08  indices NIFTY, SENSEX  watchlist NESTLEIND, TATACONSUM, BOSCHLTD, KOTAKBANK, HAL
-  NESTLEIND    OR 1305.80-1316.30
-  TATACONSUM   OR 1138.50-1149.90
-  BOSCHLTD     OR 56410.00-56940.00
-  KOTAKBANK    OR 521.00-523.25
-  HAL          OR 5455.00-5530.50
-  no stock trades yet
-  index today: NIFTY
-  NIFTY        first 1-min candle 25876.40-25926.05
-  SENSEX       first 1-min candle 84351.41-84487.95
-Traceback (most recent call last):
   File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
     main()
   File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
@@ -276,6 +145,137 @@ PAPER 2026-12-08  indices NIFTY, SENSEX  watchlist NESTLEIND, TATACONSUM, BOSCHL
   HAL          OR 5455.00-5530.50
   OPEN   BOSCHLTD     BUY 2 @ 57243.65 (09:30)  stop 56675.00  target 58096.65  last 57145.00  unrealised Rs -197.30
   OPEN   KOTAKBANK    BUY 237 @ 524.05 (09:35)  stop 522.10  target 527.00  last 523.75  unrealised Rs -71.10
+  index today: NIFTY
+  NIFTY        first 1-min candle 25876.40-25926.05
+  SENSEX       first 1-min candle 84351.41-84487.95
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+history NIFTY 5m: +1 bars
+history SENSEX 5m: +2 bars
+history INDIAVIX 5m: +1 bars
+history NIFTY 1m: +5 bars
+history SENSEX 1m: +6 bars
+history INDIAVIX 1m: +5 bars
+--- tick 2026-12-08 09:41 IST
+PAPER 2026-12-08  indices NIFTY, SENSEX  watchlist NESTLEIND, TATACONSUM, BOSCHLTD, KOTAKBANK, HAL
+  NESTLEIND    OR 1305.80-1316.30
+  TATACONSUM   OR 1138.50-1149.90
+  BOSCHLTD     OR 56410.00-56940.00
+  KOTAKBANK    OR 521.00-523.25
+  HAL          OR 5455.00-5530.50
+  OPEN   BOSCHLTD     BUY 2 @ 57243.65 (09:30)  stop 56675.00  target 58096.65  last 57100.00  unrealised Rs -287.30
+  OPEN   KOTAKBANK    BUY 237 @ 524.05 (09:35)  stop 522.10  target 527.00  last 523.75  unrealised Rs -71.10
+  index today: NIFTY
+  NIFTY        first 1-min candle 25876.40-25926.05
+  SENSEX       first 1-min candle 84351.41-84487.95
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+--- tick 2026-12-08 09:42 IST
+PAPER 2026-12-08  indices NIFTY, SENSEX  watchlist NESTLEIND, TATACONSUM, BOSCHLTD, KOTAKBANK, HAL
+  NESTLEIND    OR 1305.80-1316.30
+  TATACONSUM   OR 1138.50-1149.90
+  BOSCHLTD     OR 56410.00-56940.00
+  KOTAKBANK    OR 521.00-523.25
+  HAL          OR 5455.00-5530.50
+  OPEN   BOSCHLTD     BUY 2 @ 57243.65 (09:30)  stop 56675.00  target 58096.65  last 57100.00  unrealised Rs -287.30
+  OPEN   KOTAKBANK    BUY 237 @ 524.05 (09:35)  stop 522.10  target 527.00  last 523.75  unrealised Rs -71.10
+  index today: NIFTY
+  NIFTY        first 1-min candle 25876.40-25926.05
+  SENSEX       first 1-min candle 84351.41-84487.95
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+--- tick 2026-12-08 09:43 IST
+PAPER 2026-12-08  indices NIFTY, SENSEX  watchlist NESTLEIND, TATACONSUM, BOSCHLTD, KOTAKBANK, HAL
+  NESTLEIND    OR 1305.80-1316.30
+  TATACONSUM   OR 1138.50-1149.90
+  BOSCHLTD     OR 56410.00-56940.00
+  KOTAKBANK    OR 521.00-523.25
+  HAL          OR 5455.00-5530.50
+  OPEN   BOSCHLTD     BUY 2 @ 57243.65 (09:30)  stop 56675.00  target 58096.65  last 57100.00  unrealised Rs -287.30
+  OPEN   KOTAKBANK    BUY 237 @ 524.05 (09:35)  stop 522.10  target 527.00  last 523.75  unrealised Rs -71.10
+  index today: NIFTY
+  NIFTY        first 1-min candle 25876.40-25926.05
+  SENSEX       first 1-min candle 84351.41-84487.95
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+--- tick 2026-12-08 09:44 IST
+PAPER 2026-12-08  indices NIFTY, SENSEX  watchlist NESTLEIND, TATACONSUM, BOSCHLTD, KOTAKBANK, HAL
+  NESTLEIND    OR 1305.80-1316.30
+  TATACONSUM   OR 1138.50-1149.90
+  BOSCHLTD     OR 56410.00-56940.00
+  KOTAKBANK    OR 521.00-523.25
+  HAL          OR 5455.00-5530.50
+  OPEN   BOSCHLTD     BUY 2 @ 57243.65 (09:30)  stop 56675.00  target 58096.65  last 57100.00  unrealised Rs -287.30
+  OPEN   KOTAKBANK    BUY 237 @ 524.05 (09:35)  stop 522.10  target 527.00  last 523.75  unrealised Rs -71.10
+  index today: NIFTY
+  NIFTY        first 1-min candle 25876.40-25926.05
+  SENSEX       first 1-min candle 84351.41-84487.95
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+--- tick 2026-12-08 09:45 IST
+PAPER 2026-12-08  indices NIFTY, SENSEX  watchlist NESTLEIND, TATACONSUM, BOSCHLTD, KOTAKBANK, HAL
+  NESTLEIND    OR 1305.80-1316.30
+  TATACONSUM   OR 1138.50-1149.90
+  BOSCHLTD     OR 56410.00-56940.00
+  KOTAKBANK    OR 521.00-523.25
+  HAL          OR 5455.00-5530.50
+  CLOSED BOSCHLTD     BUY 2 @ 57243.65 (09:30)  stop 56675.00  target 58096.65  -> STOP 56646.65 (09:40)  net Rs -1,281.48
+  OPEN   KOTAKBANK    BUY 237 @ 524.05 (09:35)  stop 522.10  target 527.00  last 524.00  unrealised Rs -11.85
   index today: NIFTY
   NIFTY        first 1-min candle 25876.40-25926.05
   SENSEX       first 1-min candle 84351.41-84487.95
