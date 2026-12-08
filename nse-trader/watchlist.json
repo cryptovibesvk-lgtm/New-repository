@@ -1,93 +1,93 @@
 {
-  "generated_ist": "2026-12-07T09:39:00+05:30",
+  "generated_ist": "2026-12-08T09:32:16+05:30",
   "mode": "daily",
   "universe": "nifty100",
   "scanned": 100,
   "matched": 5,
   "items": [
     {
-      "symbol": "HAL",
-      "ltp": 5485.5,
-      "chg_pct": 0.61,
-      "setup": "20D_BREAKOUT,BULL_FLAG,52W_HIGH_PROX",
-      "score": 92,
-      "note": "close above prior 20-day pivot 5508.50; 14.5% impulse, 1.0% pullback; 0.6% below 52-week high",
-      "turnover_cr": 627.78,
-      "rsi14": 73.8,
-      "volume_ratio": 0.09,
-      "levels": {
-        "or_high": null,
-        "or_low": null,
-        "pivot": 5508.5,
-        "stop_hint": 5361.05
-      }
-    },
-    {
-      "symbol": "BOSCHLTD",
-      "ltp": 54705.0,
-      "chg_pct": 1.31,
-      "setup": "20D_BREAKOUT,BULL_FLAG,52W_HIGH_PROX",
-      "score": 92,
-      "note": "close above prior 20-day pivot 54390.00; 10.1% impulse, 0.7% pullback; 0.4% below 52-week high",
-      "turnover_cr": 240.7,
-      "rsi14": 72.8,
-      "volume_ratio": 0.26,
-      "levels": {
-        "or_high": null,
-        "or_low": null,
-        "pivot": 54390.0,
-        "stop_hint": 53464.25
-      }
-    },
-    {
-      "symbol": "DRREDDY",
-      "ltp": 1412.3,
-      "chg_pct": 2.07,
-      "setup": "20D_BREAKOUT,RECLAIM_20MA,52W_HIGH_PROX",
-      "score": 88,
-      "note": "close above prior 20-day pivot 1408.60; reclaimed 20DMA 1386.03; 0.3% below 52-week high",
-      "turnover_cr": 240.56,
-      "rsi14": 62.7,
-      "volume_ratio": 0.22,
-      "levels": {
-        "or_high": null,
-        "or_low": null,
-        "pivot": 1408.6,
-        "stop_hint": 1384.1
-      }
-    },
-    {
       "symbol": "NESTLEIND",
-      "ltp": 1310.6,
-      "chg_pct": 1.27,
+      "ltp": 1308.3,
+      "chg_pct": 1.09,
       "setup": "BULL_FLAG,RECLAIM_20MA",
       "score": 66,
-      "note": "8.1% impulse, 5.2% pullback; reclaimed 20DMA 1300.14",
-      "turnover_cr": 188.27,
-      "rsi14": 53.7,
-      "volume_ratio": 0.06,
+      "note": "8.1% impulse, 5.2% pullback; reclaimed 20DMA 1300.03",
+      "turnover_cr": 187.94,
+      "rsi14": 53.2,
+      "volume_ratio": 0.04,
       "levels": {
         "or_high": null,
         "or_low": null,
         "pivot": 1365.0,
-        "stop_hint": 1281.75
+        "stop_hint": 1279.1
       }
     },
     {
-      "symbol": "GAIL",
-      "ltp": 193.6,
-      "chg_pct": 0.69,
-      "setup": "20D_BREAKOUT,52W_HIGH_PROX",
-      "score": 64,
-      "note": "close above prior 20-day pivot 192.30; 2.5% below 52-week high",
-      "turnover_cr": 214.21,
-      "rsi14": 65.4,
-      "volume_ratio": 0.42,
+      "symbol": "TATACONSUM",
+      "ltp": 1142.5,
+      "chg_pct": 2.21,
+      "setup": "BULL_FLAG,RECLAIM_20MA",
+      "score": 66,
+      "note": "9.9% impulse, 5.7% pullback; reclaimed 20DMA 1123.49",
+      "turnover_cr": 171.53,
+      "rsi14": 58.8,
+      "volume_ratio": 0.06,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 192.3,
-        "stop_hint": 189.25
+        "pivot": 1185.8,
+        "stop_hint": 1115.2
+      }
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "ltp": 56915.0,
+      "chg_pct": 1.09,
+      "setup": "20D_BREAKOUT,52W_HIGH_PROX",
+      "score": 64,
+      "note": "close above prior 20-day pivot 56740.00; 0.3% below 52-week high",
+      "turnover_cr": 266.16,
+      "rsi14": 77.8,
+      "volume_ratio": 0.24,
+      "levels": {
+        "or_high": null,
+        "or_low": null,
+        "pivot": 56740.0,
+        "stop_hint": 55587.1
+      }
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "ltp": 522.5,
+      "chg_pct": 0.02,
+      "setup": "BULL_FLAG,52W_HIGH_PROX",
+      "score": 58,
+      "note": "8.7% impulse, 2.7% pullback; 2.7% below 52-week high",
+      "turnover_cr": 947.36,
+      "rsi14": 67.0,
+      "volume_ratio": 0.02,
+      "levels": {
+        "or_high": null,
+        "or_low": null,
+        "pivot": 537.05,
+        "stop_hint": 511.15
+      }
+    },
+    {
+      "symbol": "HAL",
+      "ltp": 5468.0,
+      "chg_pct": 0.42,
+      "setup": "BULL_FLAG,52W_HIGH_PROX",
+      "score": 58,
+      "note": "15.0% impulse, 1.2% pullback; 1.1% below 52-week high",
+      "turnover_cr": 619.05,
+      "rsi14": 73.0,
+      "volume_ratio": 0.1,
+      "levels": {
+        "or_high": null,
+        "or_low": null,
+        "pivot": 5520.0,
+        "stop_hint": 5343.7
       }
     }
   ],
