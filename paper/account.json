@@ -4684,7 +4684,7 @@
         },
         {
           "symbol": "KOTAKBANK",
-          "status": "OPEN",
+          "status": "CLOSED",
           "entry_time": "2026-12-08T09:35:00+05:30",
           "entry": 524.05,
           "stop": 522.1,
@@ -4697,11 +4697,13 @@
           "or_high": 523.25,
           "or_low": 521.0,
           "or_mid": 522.12,
-          "gross_pnl": 0.0,
-          "charges": 0.0,
-          "net_pnl": 0.0,
-          "last": 523.1500244140625,
-          "unrealised": -213.29
+          "gross_pnl": -533.25,
+          "charges": 91.11,
+          "net_pnl": -624.36,
+          "exit": 521.8,
+          "exit_time": "2026-12-08T10:35:00+05:30",
+          "exit_reason": "STOP",
+          "r_multiple": -1.13
         },
         {
           "symbol": "NESTLEIND",
@@ -4721,8 +4723,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 1333.0,
-          "unrealised": 1109.2
+          "last": 1332.0999755859375,
+          "unrealised": 1024.6
         }
       ],
       "notes": {},
@@ -4884,13 +4886,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 26036.11,
-            "ema21": 25966.57,
+            "ema9": 26045.4,
+            "ema21": 25977.12,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84859.2,
-            "ema21": 84722.59,
+            "ema9": 84897.6,
+            "ema21": 84752.88,
             "setup": null
           }
         },
@@ -4904,7 +4906,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-08T10:39:05+05:30",
+      "updated_at": "2026-12-08T10:40:05+05:30",
       "final": false
     }
   }
