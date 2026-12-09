@@ -5064,8 +5064,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 4104.5,
-          "unrealised": -1119.4
+          "last": 4098.2001953125,
+          "unrealised": -1302.09
         },
         {
           "symbol": "HAL",
@@ -5108,8 +5108,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 402.3500061035156,
-          "unrealised": 2386.4
+          "last": 402.70001220703125,
+          "unrealised": 2496.3
         }
       ],
       "notes": {},
@@ -5273,13 +5273,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25918.82,
-            "ema21": 25932.58,
+            "ema9": 25917.68,
+            "ema21": 25930.81,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84461.29,
-            "ema21": 84506.41,
+            "ema9": 84455.98,
+            "ema21": 84495.94,
             "setup": "PE"
           }
         },
@@ -5293,7 +5293,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-09T11:25:05+05:30",
+      "updated_at": "2026-12-09T11:30:06+05:30",
       "final": false
     }
   }
