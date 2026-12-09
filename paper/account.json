@@ -5181,33 +5181,45 @@
             "expiry": "2026-12-10",
             "symbol": "SENSEX 84700 PE",
             "trade_no": 2,
-            "status": "OPEN",
-            "why": "retest of 9 EMA 84691.4 after bearish cross, closed below",
-            "entry_time": "2026-12-09T10:17:03+05:30",
-            "entry_index": 84683.0,
-            "entry_premium": 408.57,
+            "status": "CLOSED",
+            "why": "retest of 9 EMA 84696.8 after bearish cross, closed below",
+            "entry_time": "2026-12-09T10:17:05+05:30",
+            "entry_index": 84685.22,
+            "entry_premium": 407.47,
             "vix": 14.54,
             "lot": 20,
             "lots": 7.0,
             "qty": 140,
-            "qty_open": 140,
+            "qty_open": 0,
             "book_qty": 100,
-            "stop_index": 84713.0,
-            "initial_stop": 84713.0,
-            "sl_premium": 393.06,
-            "partial_index": 84583.0,
+            "stop_index": 84724.44,
+            "initial_stop": 84724.44,
+            "sl_premium": 387.61,
+            "partial_index": 84585.22,
             "partial_done": false,
             "protected": false,
             "best_points": 0.0,
             "stop_moves": [],
-            "risk_at_stop": 2171.54,
-            "legs": [],
-            "gross_pnl": 0.0,
-            "charges": 0.0,
-            "net_pnl": 0.0,
-            "last_index": 84683.0,
-            "last_premium": 408.93,
-            "unrealised": 49.7
+            "risk_at_stop": 2780.32,
+            "legs": [
+              {
+                "time": "2026-12-09T10:18:03+05:30",
+                "qty": 140,
+                "lots": 7.0,
+                "index": 84719.85,
+                "premium": 388.55,
+                "reason": "EMA9_CLOSE"
+              }
+            ],
+            "gross_pnl": -2648.8,
+            "charges": 177.37,
+            "net_pnl": -2826.17,
+            "exit_time": "2026-12-09T10:18:03+05:30",
+            "exit_reason": "EMA9_CLOSE",
+            "exit_index": 84719.85,
+            "exit": 388.55,
+            "r_multiple": -1.02,
+            "entry": 407.47
           }
         ],
         "notes": {
@@ -5244,10 +5256,10 @@
           },
           "EMA9_21:SENSEX": {
             "trades": 2,
-            "done": false,
-            "note": "",
+            "done": true,
+            "note": "done for the day: 2 losing trades",
             "active": true,
-            "net": -1869.69
+            "net": -4695.86
           },
           "SELL_TIME:SENSEX": {
             "trades": 0,
@@ -5264,8 +5276,8 @@
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84691.39,
-            "ema21": 84706.58,
+            "ema9": 84701.38,
+            "ema21": 84710.6,
             "setup": "PE"
           }
         },
@@ -5279,7 +5291,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-09T10:27:05+05:30",
+      "updated_at": "2026-12-09T10:28:05+05:30",
       "final": false
     }
   }
