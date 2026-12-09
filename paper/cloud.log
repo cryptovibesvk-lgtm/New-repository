@@ -1,9 +1,3 @@
-  HAL          OR 5471.50-5518.00
-  BOSCHLTD     OR 56520.00-57300.00
-  BSE          OR 4030.30-4118.30
-  ETERNAL      OR 381.80-394.50
-  DRREDDY      OR 1431.50-1446.80
-  CLOSED BSE          BUY 29 @ 4143.10 (09:30)  stop 4074.30  target 4246.30  -> STOP 4072.25 (14:05)  net Rs -2,143.89
   CLOSED HAL          BUY 22 @ 5527.80 (09:30)  stop 5494.75  target 5577.40  -> STOP 5492.00 (11:10)  net Rs -877.73
   CLOSED ETERNAL      BUY 314 @ 394.75 (09:40)  stop 388.15  target 404.65  -> TARGET 404.65 (11:50)  net Rs 3,016.52
   index today: SENSEX
@@ -297,4 +291,10 @@ history SENSEX 5m: +1 bars
 history INDIAVIX 5m: +0 bars
 history NIFTY 1m: +0 bars
 history SENSEX 1m: +5 bars
+history INDIAVIX 1m: +0 bars
+history NIFTY 5m: +0 bars
+history SENSEX 5m: +0 bars
+history INDIAVIX 5m: +0 bars
+history NIFTY 1m: +0 bars
+history SENSEX 1m: +0 bars
 history INDIAVIX 1m: +0 bars
