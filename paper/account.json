@@ -5085,8 +5085,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 5532.0,
-          "unrealised": 92.4
+          "last": 5525.0,
+          "unrealised": -61.6
         },
         {
           "symbol": "ETERNAL",
@@ -5106,8 +5106,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 402.0,
-          "unrealised": 2276.5
+          "last": 401.45001220703125,
+          "unrealised": 2103.8
         }
       ],
       "notes": {},
@@ -5222,14 +5222,14 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25979.7,
-            "ema21": 25978.01,
+            "ema9": 25972.75,
+            "ema21": 25975.01,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84730.5,
-            "ema21": 84726.9,
-            "setup": "CE"
+            "ema9": 84699.35,
+            "ema21": 84712.48,
+            "setup": "PE"
           }
         },
         "index_today": "SENSEX",
@@ -5242,7 +5242,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-09T10:20:05+05:30",
+      "updated_at": "2026-12-09T10:25:05+05:30",
       "final": false
     }
   }
