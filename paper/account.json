@@ -5122,57 +5122,7 @@
             "low": 84525.39
           }
         },
-        "trades": [
-          {
-            "strategy": "EMA9_21",
-            "underlying": "SENSEX",
-            "side": "CE",
-            "strike": 84800,
-            "action": "BUY",
-            "expiry": "2026-12-10",
-            "symbol": "SENSEX 84800 CE",
-            "trade_no": 1,
-            "status": "CLOSED",
-            "why": "retest of 9 EMA 84777.8 after bullish cross, closed above",
-            "entry_time": "2026-12-09T10:05:00+05:30",
-            "entry_index": 84777.9,
-            "entry_premium": 435.45,
-            "vix": 14.6,
-            "lot": 20,
-            "lots": 5.0,
-            "qty": 100,
-            "qty_open": 0,
-            "book_qty": 60,
-            "stop_index": 84715.75,
-            "initial_stop": 84715.75,
-            "sl_premium": 403.42,
-            "partial_index": 84877.9,
-            "partial_done": false,
-            "protected": false,
-            "best_points": 0.0,
-            "stop_moves": [],
-            "risk_at_stop": 3202.82,
-            "legs": [
-              {
-                "time": "2026-12-09T10:06:03+05:30",
-                "qty": 100,
-                "lots": 5.0,
-                "index": 84768.64,
-                "premium": 428.24,
-                "reason": "EMA9_CLOSE"
-              }
-            ],
-            "gross_pnl": -721.0,
-            "charges": 149.05,
-            "net_pnl": -870.05,
-            "exit_time": "2026-12-09T10:06:03+05:30",
-            "exit_reason": "EMA9_CLOSE",
-            "exit_index": 84768.64,
-            "exit": 428.24,
-            "r_multiple": -0.27,
-            "entry": 435.45
-          }
-        ],
+        "trades": [],
         "notes": {
           "EMA9_21:SENSEX:0935": "09:35 EMA9_21 SENSEX CE skipped: stop 156 pts > max 130"
         },
@@ -5206,11 +5156,11 @@
             "net": 0
           },
           "EMA9_21:SENSEX": {
-            "trades": 1,
+            "trades": 0,
             "done": false,
             "note": "",
             "active": true,
-            "net": -870.05
+            "net": 0
           },
           "SELL_TIME:SENSEX": {
             "trades": 0,
@@ -5227,8 +5177,8 @@
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84775.96,
-            "ema21": 84745.38,
+            "ema9": 84765.75,
+            "ema21": 84743.12,
             "setup": "CE"
           }
         },
@@ -5242,7 +5192,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-09T10:16:05+05:30",
+      "updated_at": "2026-12-09T10:17:05+05:30",
       "final": false
     }
   }
