@@ -5064,8 +5064,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 4124.7001953125,
-          "unrealised": -533.59
+          "last": 4134.7001953125,
+          "unrealised": -243.59
         },
         {
           "symbol": "HAL",
@@ -5085,8 +5085,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 5520.5,
-          "unrealised": -160.6
+          "last": 5527.5,
+          "unrealised": -6.6
         },
         {
           "symbol": "ETERNAL",
@@ -5106,8 +5106,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 398.6000061035156,
-          "unrealised": 1208.9
+          "last": 399.6499938964844,
+          "unrealised": 1538.6
         }
       ],
       "notes": {},
@@ -5122,7 +5122,45 @@
             "low": 84525.39
           }
         },
-        "trades": [],
+        "trades": [
+          {
+            "strategy": "EMA9_21",
+            "underlying": "SENSEX",
+            "side": "CE",
+            "strike": 84800,
+            "action": "BUY",
+            "expiry": "2026-12-10",
+            "symbol": "SENSEX 84800 CE",
+            "trade_no": 1,
+            "status": "OPEN",
+            "why": "retest of 9 EMA 84799.2 after bullish cross, closed above",
+            "entry_time": "2026-12-09T10:00:04+05:30",
+            "entry_index": 84810.52,
+            "entry_premium": 451.77,
+            "vix": 14.52,
+            "lot": 20,
+            "lots": 5.0,
+            "qty": 100,
+            "qty_open": 100,
+            "book_qty": 60,
+            "stop_index": 84780.52,
+            "initial_stop": 84780.52,
+            "sl_premium": 435.15,
+            "partial_index": 84910.52,
+            "partial_done": false,
+            "protected": false,
+            "best_points": 0.0,
+            "stop_moves": [],
+            "risk_at_stop": 1661.37,
+            "legs": [],
+            "gross_pnl": 0.0,
+            "charges": 0.0,
+            "net_pnl": 0.0,
+            "last_index": 84810.52,
+            "last_premium": 452.29,
+            "unrealised": 52.17
+          }
+        ],
         "notes": {
           "EMA9_21:SENSEX:0935": "09:35 EMA9_21 SENSEX CE skipped: stop 156 pts > max 130"
         },
@@ -5156,11 +5194,11 @@
             "net": 0
           },
           "EMA9_21:SENSEX": {
-            "trades": 0,
+            "trades": 1,
             "done": false,
             "note": "",
             "active": true,
-            "net": 0
+            "net": 0.0
           },
           "SELL_TIME:SENSEX": {
             "trades": 0,
@@ -5172,13 +5210,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25985.26,
-            "ema21": 25979.52,
+            "ema9": 25980.07,
+            "ema21": 25977.68,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84804.28,
-            "ema21": 84731.91,
+            "ema9": 84799.22,
+            "ema21": 84735.35,
             "setup": "CE"
           }
         },
@@ -5192,7 +5230,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-09T10:06:05+05:30",
+      "updated_at": "2026-12-09T10:10:05+05:30",
       "final": false
     }
   }
