@@ -5064,8 +5064,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 4112.2001953125,
-          "unrealised": -896.09
+          "last": 4102.0,
+          "unrealised": -1191.9
         },
         {
           "symbol": "HAL",
@@ -5085,8 +5085,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 5520.5,
-          "unrealised": -160.6
+          "last": 5509.0,
+          "unrealised": -413.6
         },
         {
           "symbol": "ETERNAL",
@@ -5106,8 +5106,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 402.54998779296875,
-          "unrealised": 2449.2
+          "last": 401.04998779296875,
+          "unrealised": 1978.2
         }
       ],
       "notes": {},
@@ -5271,13 +5271,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25919.6,
-            "ema21": 25942.54,
+            "ema9": 25917.35,
+            "ema21": 25939.43,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 84518.86,
-            "ema21": 84584.65,
+            "ema9": 84477.98,
+            "ema21": 84553.14,
             "setup": "PE"
           }
         },
@@ -5291,7 +5291,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-09T11:01:06+05:30",
+      "updated_at": "2026-12-09T11:06:05+05:30",
       "final": false
     }
   }
