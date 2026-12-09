@@ -1,82 +1,3 @@
-Traceback (most recent call last):
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
-    main()
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
-    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
-    cmd_update(args)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
-    print_day(day.isoformat(), rec)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
-    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
-                                        ^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: unsupported format string passed to NoneType.__format__
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +1 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +5 bars
-history INDIAVIX 1m: +0 bars
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +0 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +0 bars
-history INDIAVIX 1m: +0 bars
---- tick 2026-12-09 09:59 IST
-Scanning 100 NSE symbols (daily) ...
-MATCHES 5 (showing top 5)
-  HAL               5529.50   +1.55%  score  92  20D_BREAKOUT,BULL_FLAG,52W_HIGH_PROX
-  BOSCHLTD         56625.00   +0.27%  score  92  20D_BREAKOUT,BULL_FLAG,52W_HIGH_PROX
-  BSE               4128.80   +2.00%  score  76  20D_BREAKOUT,BULL_FLAG
-  ETERNAL            397.50   +4.77%  score  64  20D_BREAKOUT,52W_HIGH_PROX
-  DRREDDY           1437.70   +0.05%  score  64  20D_BREAKOUT,52W_HIGH_PROX
-saved: nse-trader/watchlist.json
-watchlist 2026-12-09: HAL, BOSCHLTD, BSE, ETERNAL, DRREDDY
-PAPER 2026-12-09  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, BSE, ETERNAL, DRREDDY
-  HAL          OR 5471.50-5518.00
-  BOSCHLTD     OR 56520.00-57300.00
-  BSE          OR 4030.30-4118.30
-  ETERNAL      OR 381.80-394.50
-  DRREDDY      OR 1431.50-1446.80
-  OPEN   BSE          BUY 29 @ 4143.10 (09:30)  stop 4074.30  target 4246.30  last 4129.50  unrealised Rs -394.40
-  OPEN   HAL          BUY 22 @ 5527.80 (09:30)  stop 5494.75  target 5577.40  last 5529.50  unrealised Rs 37.40
-  OPEN   ETERNAL      BUY 314 @ 394.75 (09:40)  stop 388.15  target 404.65  last 397.60  unrealised Rs 894.90
-  index today: SENSEX
-  NIFTY        first 1-min candle 25913.30-25979.50
-  SENSEX       first 1-min candle 84525.39-84748.86
-  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-history NIFTY 5m: +9 bars
-history SENSEX 5m: +7 bars
-history INDIAVIX 5m: +9 bars
-history NIFTY 1m: +45 bars
-history SENSEX 1m: +31 bars
-history INDIAVIX 1m: +45 bars
---- tick 2026-12-09 10:01 IST
-PAPER 2026-12-09  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, BSE, ETERNAL, DRREDDY
-  HAL          OR 5471.50-5518.00
-  BOSCHLTD     OR 56520.00-57300.00
-  BSE          OR 4030.30-4118.30
-  ETERNAL      OR 381.80-394.50
-  DRREDDY      OR 1431.50-1446.80
-  OPEN   BSE          BUY 29 @ 4143.10 (09:30)  stop 4074.30  target 4246.30  last 4129.50  unrealised Rs -394.40
-  OPEN   HAL          BUY 22 @ 5527.80 (09:30)  stop 5494.75  target 5577.40  last 5530.00  unrealised Rs 48.40
-  OPEN   ETERNAL      BUY 314 @ 394.75 (09:40)  stop 388.15  target 404.65  last 397.60  unrealised Rs 894.90
-  index today: SENSEX
-  NIFTY        first 1-min candle 25913.30-25979.50
-  SENSEX       first 1-min candle 84525.39-84748.86
-  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-12-09 10:02 IST
-PAPER 2026-12-09  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, BSE, ETERNAL, DRREDDY
-  HAL          OR 5471.50-5518.00
   BOSCHLTD     OR 56520.00-57300.00
   BSE          OR 4030.30-4118.30
   ETERNAL      OR 381.80-394.50
@@ -298,3 +219,82 @@ history INDIAVIX 5m: +0 bars
 history NIFTY 1m: +1 bars
 history SENSEX 1m: +2 bars
 history INDIAVIX 1m: +1 bars
+--- tick 2026-12-09 10:13 IST
+PAPER 2026-12-09  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, BSE, ETERNAL, DRREDDY
+  HAL          OR 5471.50-5518.00
+  BOSCHLTD     OR 56520.00-57300.00
+  BSE          OR 4030.30-4118.30
+  ETERNAL      OR 381.80-394.50
+  DRREDDY      OR 1431.50-1446.80
+  OPEN   BSE          BUY 29 @ 4143.10 (09:30)  stop 4074.30  target 4246.30  last 4134.70  unrealised Rs -243.59
+  OPEN   HAL          BUY 22 @ 5527.80 (09:30)  stop 5494.75  target 5577.40  last 5522.00  unrealised Rs -127.60
+  OPEN   ETERNAL      BUY 314 @ 394.75 (09:40)  stop 388.15  target 404.65  last 399.65  unrealised Rs 1,538.60
+  index today: SENSEX
+  NIFTY        first 1-min candle 25913.30-25979.50
+  SENSEX       first 1-min candle 84525.39-84748.86
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-09 10:14 IST
+PAPER 2026-12-09  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, BSE, ETERNAL, DRREDDY
+  HAL          OR 5471.50-5518.00
+  BOSCHLTD     OR 56520.00-57300.00
+  BSE          OR 4030.30-4118.30
+  ETERNAL      OR 381.80-394.50
+  DRREDDY      OR 1431.50-1446.80
+  OPEN   BSE          BUY 29 @ 4143.10 (09:30)  stop 4074.30  target 4246.30  last 4134.70  unrealised Rs -243.59
+  OPEN   HAL          BUY 22 @ 5527.80 (09:30)  stop 5494.75  target 5577.40  last 5522.00  unrealised Rs -127.60
+  OPEN   ETERNAL      BUY 314 @ 394.75 (09:40)  stop 388.15  target 404.65  last 399.65  unrealised Rs 1,538.60
+  index today: SENSEX
+  NIFTY        first 1-min candle 25913.30-25979.50
+  SENSEX       first 1-min candle 84525.39-84748.86
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-09 10:15 IST
+PAPER 2026-12-09  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, BSE, ETERNAL, DRREDDY
+  HAL          OR 5471.50-5518.00
+  BOSCHLTD     OR 56520.00-57300.00
+  BSE          OR 4030.30-4118.30
+  ETERNAL      OR 381.80-394.50
+  DRREDDY      OR 1431.50-1446.80
+  OPEN   BSE          BUY 29 @ 4143.10 (09:30)  stop 4074.30  target 4246.30  last 4133.20  unrealised Rs -287.09
+  OPEN   HAL          BUY 22 @ 5527.80 (09:30)  stop 5494.75  target 5577.40  last 5524.00  unrealised Rs -83.60
+  OPEN   ETERNAL      BUY 314 @ 394.75 (09:40)  stop 388.15  target 404.65  last 403.35  unrealised Rs 2,700.40
+  index today: SENSEX
+  NIFTY        first 1-min candle 25913.30-25979.50
+  SENSEX       first 1-min candle 84525.39-84748.86
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-09 10:16 IST
+PAPER 2026-12-09  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, BSE, ETERNAL, DRREDDY
+  HAL          OR 5471.50-5518.00
+  BOSCHLTD     OR 56520.00-57300.00
+  BSE          OR 4030.30-4118.30
+  ETERNAL      OR 381.80-394.50
+  DRREDDY      OR 1431.50-1446.80
+  OPEN   BSE          BUY 29 @ 4143.10 (09:30)  stop 4074.30  target 4246.30  last 4133.20  unrealised Rs -287.09
+  OPEN   HAL          BUY 22 @ 5527.80 (09:30)  stop 5494.75  target 5577.40  last 5524.00  unrealised Rs -83.60
+  OPEN   ETERNAL      BUY 314 @ 394.75 (09:40)  stop 388.15  target 404.65  last 403.35  unrealised Rs 2,700.40
+  index today: SENSEX
+  NIFTY        first 1-min candle 25913.30-25979.50
+  SENSEX       first 1-min candle 84525.39-84748.86
+  EMA9_21  #1 BUY 100 SENSEX 84800 CE @ prem 435.45 (index 84777.90, SL 84715.75, 10:05)  100 EMA9_CLOSE @ 84768.64 (prem 428.24)  net Rs -870.05
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+history NIFTY 5m: +1 bars
+history SENSEX 5m: +2 bars
+history INDIAVIX 5m: +1 bars
+history NIFTY 1m: +4 bars
+history SENSEX 1m: +5 bars
+history INDIAVIX 1m: +4 bars
