@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 497,333.17** (-0.53%), 41 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 514,378.58** (+2.88%), 32 trades  
-All closed trades: 73  |  wins 29 (40%)  |  avg R +0.08  |  charges Rs 8,665.45  
-Exits: target 13, stop 25, 15:15 square-off 11
+Stocks book: Rs 500,000 -> **Rs 496,764.05** (-0.65%), 47 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 501,188.59** (+0.24%), 38 trades  
+All closed trades: 85  |  wins 33 (39%)  |  avg R +0.03  |  charges Rs 9,790.16  
+Exits: target 15, stop 29, 15:15 square-off 11
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -80,5 +80,17 @@ Exits: target 13, stop 25, 15:15 square-off 11
 | 2026-12-07 | DRREDDY | 87 | 1423.75 @ 09:50 | 1434.25 @ 15:15 | SQUARE_OFF_15:15 | 822.09 | +0.49 |
 | 2026-12-07 | ORB1 NIFTY 25750 CE | 195 | 157.28 @ 09:20 | 195 STOP 145.48 | STOP | -2,416.49 | -1.12 |
 | 2026-12-07 | ORB1 NIFTY 25750 CE | 325 | 152.65 @ 09:34 | 325 TRAIL_STOP 145.07 | TRAIL_STOP | -2,623.59 | -0.74 |
+| 2026-12-08 | BOSCHLTD | 2 | 57243.65 @ 09:30 | 56646.65 @ 09:40 | STOP | -1,281.48 | -1.05 |
+| 2026-12-08 | KOTAKBANK | 237 | 524.05 @ 09:35 | 521.80 @ 10:35 | STOP | -624.36 | -1.13 |
+| 2026-12-08 | NESTLEIND | 94 | 1321.20 @ 09:45 | 1336.45 @ 11:00 | TARGET | 1,341.82 | +1.28 |
+| 2026-12-08 | SELL_TIME NIFTY 25950 CE | 130 | 82.20 @ 09:16 | 130 PAIR_STOP_+50% 207.56 | PAIR_STOP_+50% | -16,376.67 | -3.07 |
+| 2026-12-08 | SELL_TIME NIFTY 25850 PE | 130 | 61.24 @ 09:16 | 130 PAIR_STOP_+50% 8.69 | PAIR_STOP_+50% | 6,768.50 | +1.70 |
+| 2026-12-08 | SELL_TIME NIFTY 26000 CE | 130 | 31.98 @ 14:30 | 130 TIME_EXIT_15:15 2.15 | TIME_EXIT_15:15 | 3,822.59 | +1.84 |
+| 2026-12-08 | SELL_TIME NIFTY 26000 PE | 130 | 43.32 @ 14:30 | 130 TIME_EXIT_15:15 63.68 | TIME_EXIT_15:15 | -2,708.55 | -0.96 |
+| 2026-12-09 | BSE | 29 | 4143.10 @ 09:30 | 4072.25 @ 14:05 | STOP | -2,143.89 | -1.03 |
+| 2026-12-09 | HAL | 22 | 5527.80 @ 09:30 | 5492.00 @ 11:10 | STOP | -877.73 | -1.07 |
+| 2026-12-09 | ETERNAL | 314 | 394.75 @ 09:40 | 404.65 @ 11:50 | TARGET | 3,016.52 | +1.39 |
+| 2026-12-09 | EMA9_21 SENSEX 84800 CE | 100 | 429.37 @ 10:06 | 100 EMA9_CLOSE 412.13 | EMA9_CLOSE | -1,869.69 | -0.32 |
+| 2026-12-09 | EMA9_21 SENSEX 84700 PE | 140 | 407.47 @ 10:17 | 140 EMA9_CLOSE 388.55 | EMA9_CLOSE | -2,826.17 | -0.51 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
