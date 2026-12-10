@@ -5355,8 +5355,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 12751.0,
-          "unrealised": -66.6
+          "last": 12753.0,
+          "unrealised": -48.6
         },
         {
           "symbol": "HAL",
@@ -5376,8 +5376,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 5580.0,
-          "unrealised": -1571.85
+          "last": 5561.0,
+          "unrealised": -1970.85
         },
         {
           "symbol": "ETERNAL",
@@ -5397,8 +5397,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 408.1000061035156,
-          "unrealised": -257.55
+          "last": 407.29998779296875,
+          "unrealised": -499.95
         }
       ],
       "notes": {},
@@ -5456,7 +5456,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-10T10:18:06+05:30",
+      "updated_at": "2026-12-10T10:24:05+05:30",
       "final": false
     }
   }
