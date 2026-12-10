@@ -5299,6 +5299,165 @@
       },
       "updated_at": "2026-12-09T17:16:03+05:30",
       "final": true
+    },
+    "2026-12-10": {
+      "watchlist": [
+        "HAL",
+        "BOSCHLTD",
+        "ETERNAL",
+        "ZYDUSLIFE",
+        "DIVISLAB"
+      ],
+      "scanned_at": "2026-12-10T10:18:06+05:30",
+      "ranges": {
+        "HAL": {
+          "or_high": 5629.5,
+          "or_low": 5458.5,
+          "or_mid": 5544.0
+        },
+        "BOSCHLTD": {
+          "or_high": 57600.0,
+          "or_low": 56900.0,
+          "or_mid": 57250.0
+        },
+        "ETERNAL": {
+          "or_high": 408.0,
+          "or_low": 402.2,
+          "or_mid": 405.1
+        },
+        "ZYDUSLIFE": {
+          "or_high": 1249.8,
+          "or_low": 1230.0,
+          "or_mid": 1239.9
+        },
+        "DIVISLAB": {
+          "or_high": 12746.0,
+          "or_low": 12584.0,
+          "or_mid": 12665.0
+        }
+      },
+      "trades": [
+        {
+          "symbol": "DIVISLAB",
+          "status": "OPEN",
+          "entry_time": "2026-12-10T09:30:00+05:30",
+          "entry": 12758.4,
+          "stop": 12665.0,
+          "target": 12898.5,
+          "qty": 9,
+          "segment": "CASH",
+          "margin": 114825.6,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 928.3,
+          "or_high": 12746.0,
+          "or_low": 12584.0,
+          "or_mid": 12665.0,
+          "gross_pnl": 0.0,
+          "charges": 0.0,
+          "net_pnl": 0.0,
+          "last": 12751.0,
+          "unrealised": -66.6
+        },
+        {
+          "symbol": "HAL",
+          "status": "OPEN",
+          "entry_time": "2026-12-10T09:30:00+05:30",
+          "entry": 5654.85,
+          "stop": 5544.0,
+          "target": 5821.15,
+          "qty": 21,
+          "segment": "CASH",
+          "margin": 118751.85,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 2416.51,
+          "or_high": 5629.5,
+          "or_low": 5458.5,
+          "or_mid": 5544.0,
+          "gross_pnl": 0.0,
+          "charges": 0.0,
+          "net_pnl": 0.0,
+          "last": 5580.0,
+          "unrealised": -1571.85
+        },
+        {
+          "symbol": "ETERNAL",
+          "status": "OPEN",
+          "entry_time": "2026-12-10T10:00:00+05:30",
+          "entry": 408.95,
+          "stop": 405.1,
+          "target": 414.75,
+          "qty": 303,
+          "segment": "CASH",
+          "margin": 123911.85,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 1257.38,
+          "or_high": 408.0,
+          "or_low": 402.2,
+          "or_mid": 405.1,
+          "gross_pnl": 0.0,
+          "charges": 0.0,
+          "net_pnl": 0.0,
+          "last": 408.1000061035156,
+          "unrealised": -257.55
+        }
+      ],
+      "notes": {},
+      "options": {
+        "levels": {},
+        "trades": [],
+        "notes": {},
+        "status": {
+          "ORB1:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)",
+            "net": 0.0
+          },
+          "ORB1:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)",
+            "net": 0.0
+          },
+          "EMA9_21:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)",
+            "net": 0.0
+          },
+          "EMA9_21:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)",
+            "net": 0.0
+          },
+          "SELL_TIME:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)",
+            "net": 0.0
+          },
+          "SELL_TIME:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)",
+            "net": 0.0
+          }
+        },
+        "ema": {},
+        "paused": "paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)",
+        "index_today": "SENSEX",
+        "strategy_today": "EMA9_21",
+        "schedule": {
+          "Mon": "NIFTY ORB1",
+          "Tue": "NIFTY SELL_TIME",
+          "Wed": "SENSEX EMA9_21",
+          "Thu": "SENSEX EMA9_21",
+          "Fri": "NIFTY ORB1"
+        }
+      },
+      "updated_at": "2026-12-10T10:18:06+05:30",
+      "final": false
     }
   }
 }
