@@ -5355,8 +5355,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 12745.0,
-          "unrealised": -120.6
+          "last": 12771.0,
+          "unrealised": 113.4
         },
         {
           "symbol": "HAL",
@@ -5399,8 +5399,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 405.95001220703125,
-          "unrealised": -909.0
+          "last": 405.5,
+          "unrealised": -1045.35
         }
       ],
       "notes": {},
@@ -5458,7 +5458,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-10T10:40:05+05:30",
+      "updated_at": "2026-12-10T10:45:05+05:30",
       "final": false
     }
   }
