@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 496,764.05** (-0.65%), 47 trades  
+Stocks book: Rs 500,000 -> **Rs 492,195.15** (-1.56%), 50 trades  
 NIFTY + SENSEX options book: Rs 500,000 -> **Rs 501,188.59** (+0.24%), 38 trades  
-All closed trades: 85  |  wins 33 (39%)  |  avg R +0.03  |  charges Rs 9,790.16  
-Exits: target 15, stop 29, 15:15 square-off 11
+All closed trades: 88  |  wins 33 (38%)  |  avg R -0.00  |  charges Rs 10,057.36  
+Exits: target 15, stop 31, 15:15 square-off 12
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -92,5 +92,8 @@ Exits: target 15, stop 29, 15:15 square-off 11
 | 2026-12-09 | ETERNAL | 314 | 394.75 @ 09:40 | 404.65 @ 11:50 | TARGET | 3,016.52 | +1.39 |
 | 2026-12-09 | EMA9_21 SENSEX 84800 CE | 100 | 429.37 @ 10:06 | 100 EMA9_CLOSE 412.13 | EMA9_CLOSE | -1,869.69 | -0.32 |
 | 2026-12-09 | EMA9_21 SENSEX 84700 PE | 140 | 407.47 @ 10:17 | 140 EMA9_CLOSE 388.55 | EMA9_CLOSE | -2,826.17 | -0.51 |
+| 2026-12-10 | DIVISLAB | 9 | 12758.40 @ 09:30 | 12683.65 @ 15:15 | SQUARE_OFF_15:15 | -760.50 | -0.82 |
+| 2026-12-10 | HAL | 21 | 5654.85 @ 09:30 | 5541.20 @ 10:30 | STOP | -2,475.29 | -1.02 |
+| 2026-12-10 | ETERNAL | 303 | 408.95 @ 10:00 | 404.85 @ 11:25 | STOP | -1,333.11 | -1.06 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
