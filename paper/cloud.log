@@ -1,9 +1,3 @@
-  CLOSED ETERNAL      BUY 303 @ 408.95 (10:00)  stop 405.10  target 414.75  -> STOP 404.85 (11:25)  net Rs -1,333.11
-  index today: SENSEX
-  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
   SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
   SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
 --- tick 2026-12-10 15:30 IST
@@ -297,4 +291,10 @@ history SENSEX 5m: +1 bars
 history INDIAVIX 5m: +0 bars
 history NIFTY 1m: +0 bars
 history SENSEX 1m: +5 bars
+history INDIAVIX 1m: +0 bars
+history NIFTY 5m: +0 bars
+history SENSEX 5m: +0 bars
+history INDIAVIX 5m: +0 bars
+history NIFTY 1m: +0 bars
+history SENSEX 1m: +0 bars
 history INDIAVIX 1m: +0 bars
