@@ -5355,12 +5355,12 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 12722.0,
-          "unrealised": -327.6
+          "last": 12728.0,
+          "unrealised": -273.6
         },
         {
           "symbol": "HAL",
-          "status": "OPEN",
+          "status": "CLOSED",
           "entry_time": "2026-12-10T09:30:00+05:30",
           "entry": 5654.85,
           "stop": 5544.0,
@@ -5373,11 +5373,13 @@
           "or_high": 5629.5,
           "or_low": 5458.5,
           "or_mid": 5544.0,
-          "gross_pnl": 0.0,
-          "charges": 0.0,
-          "net_pnl": 0.0,
-          "last": 5554.0,
-          "unrealised": -2117.85
+          "gross_pnl": -2386.65,
+          "charges": 88.64,
+          "net_pnl": -2475.29,
+          "exit": 5541.2,
+          "exit_time": "2026-12-10T10:30:00+05:30",
+          "exit_reason": "STOP",
+          "r_multiple": -1.02
         },
         {
           "symbol": "ETERNAL",
@@ -5397,8 +5399,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 406.8999938964844,
-          "unrealised": -621.15
+          "last": 407.20001220703125,
+          "unrealised": -530.25
         }
       ],
       "notes": {},
@@ -5456,7 +5458,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-10T10:34:05+05:30",
+      "updated_at": "2026-12-10T10:35:05+05:30",
       "final": false
     }
   }
