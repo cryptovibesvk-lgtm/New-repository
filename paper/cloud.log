@@ -2,97 +2,6 @@
   EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
   SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
   SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
---- tick 2026-12-10 11:00 IST
-PAPER 2026-12-10  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, ETERNAL, ZYDUSLIFE, DIVISLAB
-  HAL          OR 5458.50-5629.50
-  BOSCHLTD     OR 56900.00-57600.00
-  ETERNAL      OR 402.20-408.00
-  ZYDUSLIFE    OR 1230.00-1249.80
-  DIVISLAB     OR 12584.00-12746.00
-  OPEN   DIVISLAB     BUY 9 @ 12758.40 (09:30)  stop 12665.00  target 12898.50  last 12765.00  unrealised Rs 59.40
-  CLOSED HAL          BUY 21 @ 5654.85 (09:30)  stop 5544.00  target 5821.15  -> STOP 5541.20 (10:30)  net Rs -2,475.29
-  OPEN   ETERNAL      BUY 303 @ 408.95 (10:00)  stop 405.10  target 414.75  last 407.35  unrealised Rs -484.80
-  index today: SENSEX
-  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-history NIFTY 5m: +1 bars
-history SENSEX 5m: +2 bars
-history INDIAVIX 5m: +1 bars
-history NIFTY 1m: +5 bars
-history SENSEX 1m: +6 bars
-history INDIAVIX 1m: +5 bars
---- tick 2026-12-10 11:01 IST
-PAPER 2026-12-10  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, ETERNAL, ZYDUSLIFE, DIVISLAB
-  HAL          OR 5458.50-5629.50
-  BOSCHLTD     OR 56900.00-57600.00
-  ETERNAL      OR 402.20-408.00
-  ZYDUSLIFE    OR 1230.00-1249.80
-  DIVISLAB     OR 12584.00-12746.00
-  OPEN   DIVISLAB     BUY 9 @ 12758.40 (09:30)  stop 12665.00  target 12898.50  last 12765.00  unrealised Rs 59.40
-  CLOSED HAL          BUY 21 @ 5654.85 (09:30)  stop 5544.00  target 5821.15  -> STOP 5541.20 (10:30)  net Rs -2,475.29
-  OPEN   ETERNAL      BUY 303 @ 408.95 (10:00)  stop 405.10  target 414.75  last 407.35  unrealised Rs -484.80
-  index today: SENSEX
-  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
---- tick 2026-12-10 11:02 IST
-PAPER 2026-12-10  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, ETERNAL, ZYDUSLIFE, DIVISLAB
-  HAL          OR 5458.50-5629.50
-  BOSCHLTD     OR 56900.00-57600.00
-  ETERNAL      OR 402.20-408.00
-  ZYDUSLIFE    OR 1230.00-1249.80
-  DIVISLAB     OR 12584.00-12746.00
-  OPEN   DIVISLAB     BUY 9 @ 12758.40 (09:30)  stop 12665.00  target 12898.50  last 12765.00  unrealised Rs 59.40
-  CLOSED HAL          BUY 21 @ 5654.85 (09:30)  stop 5544.00  target 5821.15  -> STOP 5541.20 (10:30)  net Rs -2,475.29
-  OPEN   ETERNAL      BUY 303 @ 408.95 (10:00)  stop 405.10  target 414.75  last 407.35  unrealised Rs -484.80
-  index today: SENSEX
-  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
---- tick 2026-12-10 11:03 IST
-PAPER 2026-12-10  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, ETERNAL, ZYDUSLIFE, DIVISLAB
-  HAL          OR 5458.50-5629.50
-  BOSCHLTD     OR 56900.00-57600.00
-  ETERNAL      OR 402.20-408.00
-  ZYDUSLIFE    OR 1230.00-1249.80
-  DIVISLAB     OR 12584.00-12746.00
-  OPEN   DIVISLAB     BUY 9 @ 12758.40 (09:30)  stop 12665.00  target 12898.50  last 12765.00  unrealised Rs 59.40
-  CLOSED HAL          BUY 21 @ 5654.85 (09:30)  stop 5544.00  target 5821.15  -> STOP 5541.20 (10:30)  net Rs -2,475.29
-  OPEN   ETERNAL      BUY 303 @ 408.95 (10:00)  stop 405.10  target 414.75  last 407.35  unrealised Rs -484.80
-  index today: SENSEX
-  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
---- tick 2026-12-10 11:04 IST
-PAPER 2026-12-10  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, ETERNAL, ZYDUSLIFE, DIVISLAB
-  HAL          OR 5458.50-5629.50
-  BOSCHLTD     OR 56900.00-57600.00
-  ETERNAL      OR 402.20-408.00
-  ZYDUSLIFE    OR 1230.00-1249.80
-  DIVISLAB     OR 12584.00-12746.00
-  OPEN   DIVISLAB     BUY 9 @ 12758.40 (09:30)  stop 12665.00  target 12898.50  last 12765.00  unrealised Rs 59.40
-  CLOSED HAL          BUY 21 @ 5654.85 (09:30)  stop 5544.00  target 5821.15  -> STOP 5541.20 (10:30)  net Rs -2,475.29
-  OPEN   ETERNAL      BUY 303 @ 408.95 (10:00)  stop 405.10  target 414.75  last 407.35  unrealised Rs -484.80
-  index today: SENSEX
-  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
 --- tick 2026-12-10 11:05 IST
 PAPER 2026-12-10  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, ETERNAL, ZYDUSLIFE, DIVISLAB
   HAL          OR 5458.50-5629.50
@@ -285,6 +194,97 @@ PAPER 2026-12-10  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, ETERNAL, ZYDUS
   OPEN   DIVISLAB     BUY 9 @ 12758.40 (09:30)  stop 12665.00  target 12898.50  last 12760.00  unrealised Rs 14.40
   CLOSED HAL          BUY 21 @ 5654.85 (09:30)  stop 5544.00  target 5821.15  -> STOP 5541.20 (10:30)  net Rs -2,475.29
   OPEN   ETERNAL      BUY 303 @ 408.95 (10:00)  stop 405.10  target 414.75  last 407.15  unrealised Rs -545.40
+  index today: SENSEX
+  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+history NIFTY 5m: +1 bars
+history SENSEX 5m: +2 bars
+history INDIAVIX 5m: +1 bars
+history NIFTY 1m: +5 bars
+history SENSEX 1m: +6 bars
+history INDIAVIX 1m: +5 bars
+--- tick 2026-12-10 11:16 IST
+PAPER 2026-12-10  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, ETERNAL, ZYDUSLIFE, DIVISLAB
+  HAL          OR 5458.50-5629.50
+  BOSCHLTD     OR 56900.00-57600.00
+  ETERNAL      OR 402.20-408.00
+  ZYDUSLIFE    OR 1230.00-1249.80
+  DIVISLAB     OR 12584.00-12746.00
+  OPEN   DIVISLAB     BUY 9 @ 12758.40 (09:30)  stop 12665.00  target 12898.50  last 12760.00  unrealised Rs 14.40
+  CLOSED HAL          BUY 21 @ 5654.85 (09:30)  stop 5544.00  target 5821.15  -> STOP 5541.20 (10:30)  net Rs -2,475.29
+  OPEN   ETERNAL      BUY 303 @ 408.95 (10:00)  stop 405.10  target 414.75  last 407.15  unrealised Rs -545.40
+  index today: SENSEX
+  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+--- tick 2026-12-10 11:17 IST
+PAPER 2026-12-10  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, ETERNAL, ZYDUSLIFE, DIVISLAB
+  HAL          OR 5458.50-5629.50
+  BOSCHLTD     OR 56900.00-57600.00
+  ETERNAL      OR 402.20-408.00
+  ZYDUSLIFE    OR 1230.00-1249.80
+  DIVISLAB     OR 12584.00-12746.00
+  OPEN   DIVISLAB     BUY 9 @ 12758.40 (09:30)  stop 12665.00  target 12898.50  last 12760.00  unrealised Rs 14.40
+  CLOSED HAL          BUY 21 @ 5654.85 (09:30)  stop 5544.00  target 5821.15  -> STOP 5541.20 (10:30)  net Rs -2,475.29
+  OPEN   ETERNAL      BUY 303 @ 408.95 (10:00)  stop 405.10  target 414.75  last 407.15  unrealised Rs -545.40
+  index today: SENSEX
+  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+--- tick 2026-12-10 11:18 IST
+PAPER 2026-12-10  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, ETERNAL, ZYDUSLIFE, DIVISLAB
+  HAL          OR 5458.50-5629.50
+  BOSCHLTD     OR 56900.00-57600.00
+  ETERNAL      OR 402.20-408.00
+  ZYDUSLIFE    OR 1230.00-1249.80
+  DIVISLAB     OR 12584.00-12746.00
+  OPEN   DIVISLAB     BUY 9 @ 12758.40 (09:30)  stop 12665.00  target 12898.50  last 12760.00  unrealised Rs 14.40
+  CLOSED HAL          BUY 21 @ 5654.85 (09:30)  stop 5544.00  target 5821.15  -> STOP 5541.20 (10:30)  net Rs -2,475.29
+  OPEN   ETERNAL      BUY 303 @ 408.95 (10:00)  stop 405.10  target 414.75  last 407.15  unrealised Rs -545.40
+  index today: SENSEX
+  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+--- tick 2026-12-10 11:19 IST
+PAPER 2026-12-10  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, ETERNAL, ZYDUSLIFE, DIVISLAB
+  HAL          OR 5458.50-5629.50
+  BOSCHLTD     OR 56900.00-57600.00
+  ETERNAL      OR 402.20-408.00
+  ZYDUSLIFE    OR 1230.00-1249.80
+  DIVISLAB     OR 12584.00-12746.00
+  OPEN   DIVISLAB     BUY 9 @ 12758.40 (09:30)  stop 12665.00  target 12898.50  last 12760.00  unrealised Rs 14.40
+  CLOSED HAL          BUY 21 @ 5654.85 (09:30)  stop 5544.00  target 5821.15  -> STOP 5541.20 (10:30)  net Rs -2,475.29
+  OPEN   ETERNAL      BUY 303 @ 408.95 (10:00)  stop 405.10  target 414.75  last 407.15  unrealised Rs -545.40
+  index today: SENSEX
+  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+--- tick 2026-12-10 11:20 IST
+PAPER 2026-12-10  indices NIFTY, SENSEX  watchlist HAL, BOSCHLTD, ETERNAL, ZYDUSLIFE, DIVISLAB
+  HAL          OR 5458.50-5629.50
+  BOSCHLTD     OR 56900.00-57600.00
+  ETERNAL      OR 402.20-408.00
+  ZYDUSLIFE    OR 1230.00-1249.80
+  DIVISLAB     OR 12584.00-12746.00
+  OPEN   DIVISLAB     BUY 9 @ 12758.40 (09:30)  stop 12665.00  target 12898.50  last 12732.00  unrealised Rs -237.60
+  CLOSED HAL          BUY 21 @ 5654.85 (09:30)  stop 5544.00  target 5821.15  -> STOP 5541.20 (10:30)  net Rs -2,475.29
+  OPEN   ETERNAL      BUY 303 @ 408.95 (10:00)  stop 405.10  target 414.75  last 407.05  unrealised Rs -575.70
   index today: SENSEX
   ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
   ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
