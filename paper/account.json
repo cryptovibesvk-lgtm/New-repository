@@ -5339,7 +5339,7 @@
       "trades": [
         {
           "symbol": "DIVISLAB",
-          "status": "OPEN",
+          "status": "CLOSED",
           "entry_time": "2026-12-10T09:30:00+05:30",
           "entry": 12758.4,
           "stop": 12665.0,
@@ -5352,11 +5352,13 @@
           "or_high": 12746.0,
           "or_low": 12584.0,
           "or_mid": 12665.0,
-          "gross_pnl": 0.0,
-          "charges": 0.0,
-          "net_pnl": 0.0,
-          "last": 12683.0,
-          "unrealised": -678.6
+          "gross_pnl": -672.75,
+          "charges": 87.75,
+          "net_pnl": -760.5,
+          "exit": 12683.65,
+          "exit_time": "2026-12-10T15:15:00+05:30",
+          "exit_reason": "SQUARE_OFF_15:15",
+          "r_multiple": -0.82
         },
         {
           "symbol": "HAL",
@@ -5460,7 +5462,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-10T15:15:06+05:30",
+      "updated_at": "2026-12-10T15:20:05+05:30",
       "final": false
     }
   }
