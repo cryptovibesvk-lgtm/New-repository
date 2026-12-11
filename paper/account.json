@@ -5520,8 +5520,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 8313.0,
-          "unrealised": -352.8
+          "last": 8326.0,
+          "unrealised": -170.8
         },
         {
           "symbol": "ZYDUSLIFE",
@@ -5564,8 +5564,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 1494.199951171875,
-          "unrealised": -745.2
+          "last": 1498.0999755859375,
+          "unrealised": -429.3
         }
       ],
       "notes": {},
@@ -5623,7 +5623,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-11T10:30:05+05:30",
+      "updated_at": "2026-12-11T10:35:05+05:30",
       "final": false
     }
   }
