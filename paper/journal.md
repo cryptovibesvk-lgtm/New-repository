@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 492,195.15** (-1.56%), 50 trades  
+Stocks book: Rs 500,000 -> **Rs 490,810.18** (-1.84%), 53 trades  
 NIFTY + SENSEX options book: Rs 500,000 -> **Rs 501,188.59** (+0.24%), 38 trades  
-All closed trades: 88  |  wins 33 (38%)  |  avg R -0.00  |  charges Rs 10,057.36  
-Exits: target 15, stop 31, 15:15 square-off 12
+All closed trades: 91  |  wins 33 (36%)  |  avg R -0.02  |  charges Rs 10,326.58  
+Exits: target 15, stop 32, 15:15 square-off 14
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -95,5 +95,8 @@ Exits: target 15, stop 31, 15:15 square-off 12
 | 2026-12-10 | DIVISLAB | 9 | 12758.40 @ 09:30 | 12683.65 @ 15:15 | SQUARE_OFF_15:15 | -760.50 | -0.82 |
 | 2026-12-10 | HAL | 21 | 5654.85 @ 09:30 | 5541.20 @ 10:30 | STOP | -2,475.29 | -1.02 |
 | 2026-12-10 | ETERNAL | 303 | 408.95 @ 10:00 | 404.85 @ 11:25 | STOP | -1,333.11 | -1.06 |
+| 2026-12-11 | EICHERMOT | 14 | 8338.20 @ 09:35 | 8318.80 @ 15:15 | SQUARE_OFF_15:15 | -360.14 | -0.32 |
+| 2026-12-11 | ZYDUSLIFE | 97 | 1258.55 @ 09:35 | 1251.10 @ 10:15 | STOP | -812.96 | -1.08 |
+| 2026-12-11 | CIPLA | 81 | 1503.40 @ 09:40 | 1501.90 @ 15:15 | SQUARE_OFF_15:15 | -211.87 | -0.23 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
