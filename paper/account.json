@@ -5564,8 +5564,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 1497.699951171875,
-          "unrealised": -461.7
+          "last": 1499.199951171875,
+          "unrealised": -340.2
         }
       ],
       "notes": {},
@@ -5623,7 +5623,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-11T13:06:05+05:30",
+      "updated_at": "2026-12-11T13:11:05+05:30",
       "final": false
     }
   }
