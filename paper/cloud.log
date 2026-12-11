@@ -2,97 +2,6 @@
   EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
   SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
   SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
---- tick 2026-12-11 13:41 IST
-PAPER 2026-12-11  indices NIFTY, SENSEX  watchlist EICHERMOT, ZYDUSLIFE, DIVISLAB, CIPLA, BOSCHLTD
-  EICHERMOT    OR 8199.50-8329.50
-  ZYDUSLIFE    OR 1246.30-1257.20
-  DIVISLAB     OR 12665.00-12822.00
-  CIPLA        OR 1486.00-1500.10
-  BOSCHLTD     OR 56575.00-57000.00
-  OPEN   EICHERMOT    BUY 14 @ 8338.20 (09:35)  stop 8264.50  target 8448.75  last 8330.00  unrealised Rs -114.80
-  CLOSED ZYDUSLIFE    BUY 97 @ 1258.55 (09:35)  stop 1251.75  target 1268.75  -> STOP 1251.10 (10:15)  net Rs -812.96
-  OPEN   CIPLA        BUY 81 @ 1503.40 (09:40)  stop 1493.05  target 1518.95  last 1503.40  unrealised Rs 0.00
-  index today: NIFTY
-  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-history NIFTY 5m: +1 bars
-history SENSEX 5m: +2 bars
-history INDIAVIX 5m: +1 bars
-history NIFTY 1m: +5 bars
-history SENSEX 1m: +6 bars
-history INDIAVIX 1m: +5 bars
---- tick 2026-12-11 13:42 IST
-PAPER 2026-12-11  indices NIFTY, SENSEX  watchlist EICHERMOT, ZYDUSLIFE, DIVISLAB, CIPLA, BOSCHLTD
-  EICHERMOT    OR 8199.50-8329.50
-  ZYDUSLIFE    OR 1246.30-1257.20
-  DIVISLAB     OR 12665.00-12822.00
-  CIPLA        OR 1486.00-1500.10
-  BOSCHLTD     OR 56575.00-57000.00
-  OPEN   EICHERMOT    BUY 14 @ 8338.20 (09:35)  stop 8264.50  target 8448.75  last 8330.00  unrealised Rs -114.80
-  CLOSED ZYDUSLIFE    BUY 97 @ 1258.55 (09:35)  stop 1251.75  target 1268.75  -> STOP 1251.10 (10:15)  net Rs -812.96
-  OPEN   CIPLA        BUY 81 @ 1503.40 (09:40)  stop 1493.05  target 1518.95  last 1503.40  unrealised Rs 0.00
-  index today: NIFTY
-  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
---- tick 2026-12-11 13:43 IST
-PAPER 2026-12-11  indices NIFTY, SENSEX  watchlist EICHERMOT, ZYDUSLIFE, DIVISLAB, CIPLA, BOSCHLTD
-  EICHERMOT    OR 8199.50-8329.50
-  ZYDUSLIFE    OR 1246.30-1257.20
-  DIVISLAB     OR 12665.00-12822.00
-  CIPLA        OR 1486.00-1500.10
-  BOSCHLTD     OR 56575.00-57000.00
-  OPEN   EICHERMOT    BUY 14 @ 8338.20 (09:35)  stop 8264.50  target 8448.75  last 8330.00  unrealised Rs -114.80
-  CLOSED ZYDUSLIFE    BUY 97 @ 1258.55 (09:35)  stop 1251.75  target 1268.75  -> STOP 1251.10 (10:15)  net Rs -812.96
-  OPEN   CIPLA        BUY 81 @ 1503.40 (09:40)  stop 1493.05  target 1518.95  last 1503.40  unrealised Rs 0.00
-  index today: NIFTY
-  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
---- tick 2026-12-11 13:44 IST
-PAPER 2026-12-11  indices NIFTY, SENSEX  watchlist EICHERMOT, ZYDUSLIFE, DIVISLAB, CIPLA, BOSCHLTD
-  EICHERMOT    OR 8199.50-8329.50
-  ZYDUSLIFE    OR 1246.30-1257.20
-  DIVISLAB     OR 12665.00-12822.00
-  CIPLA        OR 1486.00-1500.10
-  BOSCHLTD     OR 56575.00-57000.00
-  OPEN   EICHERMOT    BUY 14 @ 8338.20 (09:35)  stop 8264.50  target 8448.75  last 8330.00  unrealised Rs -114.80
-  CLOSED ZYDUSLIFE    BUY 97 @ 1258.55 (09:35)  stop 1251.75  target 1268.75  -> STOP 1251.10 (10:15)  net Rs -812.96
-  OPEN   CIPLA        BUY 81 @ 1503.40 (09:40)  stop 1493.05  target 1518.95  last 1503.40  unrealised Rs 0.00
-  index today: NIFTY
-  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
---- tick 2026-12-11 13:45 IST
-PAPER 2026-12-11  indices NIFTY, SENSEX  watchlist EICHERMOT, ZYDUSLIFE, DIVISLAB, CIPLA, BOSCHLTD
-  EICHERMOT    OR 8199.50-8329.50
-  ZYDUSLIFE    OR 1246.30-1257.20
-  DIVISLAB     OR 12665.00-12822.00
-  CIPLA        OR 1486.00-1500.10
-  BOSCHLTD     OR 56575.00-57000.00
-  OPEN   EICHERMOT    BUY 14 @ 8338.20 (09:35)  stop 8264.50  target 8448.75  last 8325.50  unrealised Rs -177.80
-  CLOSED ZYDUSLIFE    BUY 97 @ 1258.55 (09:35)  stop 1251.75  target 1268.75  -> STOP 1251.10 (10:15)  net Rs -812.96
-  OPEN   CIPLA        BUY 81 @ 1503.40 (09:40)  stop 1493.05  target 1518.95  last 1503.20  unrealised Rs -16.20
-  index today: NIFTY
-  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
-  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
 --- tick 2026-12-11 13:46 IST
 PAPER 2026-12-11  indices NIFTY, SENSEX  watchlist EICHERMOT, ZYDUSLIFE, DIVISLAB, CIPLA, BOSCHLTD
   EICHERMOT    OR 8199.50-8329.50
@@ -285,6 +194,97 @@ PAPER 2026-12-11  indices NIFTY, SENSEX  watchlist EICHERMOT, ZYDUSLIFE, DIVISLA
   OPEN   EICHERMOT    BUY 14 @ 8338.20 (09:35)  stop 8264.50  target 8448.75  last 8324.50  unrealised Rs -191.80
   CLOSED ZYDUSLIFE    BUY 97 @ 1258.55 (09:35)  stop 1251.75  target 1268.75  -> STOP 1251.10 (10:15)  net Rs -812.96
   OPEN   CIPLA        BUY 81 @ 1503.40 (09:40)  stop 1493.05  target 1518.95  last 1502.70  unrealised Rs -56.70
+  index today: NIFTY
+  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+history NIFTY 5m: +1 bars
+history SENSEX 5m: +2 bars
+history INDIAVIX 5m: +1 bars
+history NIFTY 1m: +5 bars
+history SENSEX 1m: +6 bars
+history INDIAVIX 1m: +5 bars
+--- tick 2026-12-11 13:57 IST
+PAPER 2026-12-11  indices NIFTY, SENSEX  watchlist EICHERMOT, ZYDUSLIFE, DIVISLAB, CIPLA, BOSCHLTD
+  EICHERMOT    OR 8199.50-8329.50
+  ZYDUSLIFE    OR 1246.30-1257.20
+  DIVISLAB     OR 12665.00-12822.00
+  CIPLA        OR 1486.00-1500.10
+  BOSCHLTD     OR 56575.00-57000.00
+  OPEN   EICHERMOT    BUY 14 @ 8338.20 (09:35)  stop 8264.50  target 8448.75  last 8324.50  unrealised Rs -191.80
+  CLOSED ZYDUSLIFE    BUY 97 @ 1258.55 (09:35)  stop 1251.75  target 1268.75  -> STOP 1251.10 (10:15)  net Rs -812.96
+  OPEN   CIPLA        BUY 81 @ 1503.40 (09:40)  stop 1493.05  target 1518.95  last 1502.70  unrealised Rs -56.70
+  index today: NIFTY
+  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+--- tick 2026-12-11 13:58 IST
+PAPER 2026-12-11  indices NIFTY, SENSEX  watchlist EICHERMOT, ZYDUSLIFE, DIVISLAB, CIPLA, BOSCHLTD
+  EICHERMOT    OR 8199.50-8329.50
+  ZYDUSLIFE    OR 1246.30-1257.20
+  DIVISLAB     OR 12665.00-12822.00
+  CIPLA        OR 1486.00-1500.10
+  BOSCHLTD     OR 56575.00-57000.00
+  OPEN   EICHERMOT    BUY 14 @ 8338.20 (09:35)  stop 8264.50  target 8448.75  last 8324.50  unrealised Rs -191.80
+  CLOSED ZYDUSLIFE    BUY 97 @ 1258.55 (09:35)  stop 1251.75  target 1268.75  -> STOP 1251.10 (10:15)  net Rs -812.96
+  OPEN   CIPLA        BUY 81 @ 1503.40 (09:40)  stop 1493.05  target 1518.95  last 1502.70  unrealised Rs -56.70
+  index today: NIFTY
+  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+--- tick 2026-12-11 13:59 IST
+PAPER 2026-12-11  indices NIFTY, SENSEX  watchlist EICHERMOT, ZYDUSLIFE, DIVISLAB, CIPLA, BOSCHLTD
+  EICHERMOT    OR 8199.50-8329.50
+  ZYDUSLIFE    OR 1246.30-1257.20
+  DIVISLAB     OR 12665.00-12822.00
+  CIPLA        OR 1486.00-1500.10
+  BOSCHLTD     OR 56575.00-57000.00
+  OPEN   EICHERMOT    BUY 14 @ 8338.20 (09:35)  stop 8264.50  target 8448.75  last 8324.50  unrealised Rs -191.80
+  CLOSED ZYDUSLIFE    BUY 97 @ 1258.55 (09:35)  stop 1251.75  target 1268.75  -> STOP 1251.10 (10:15)  net Rs -812.96
+  OPEN   CIPLA        BUY 81 @ 1503.40 (09:40)  stop 1493.05  target 1518.95  last 1502.70  unrealised Rs -56.70
+  index today: NIFTY
+  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+--- tick 2026-12-11 14:00 IST
+PAPER 2026-12-11  indices NIFTY, SENSEX  watchlist EICHERMOT, ZYDUSLIFE, DIVISLAB, CIPLA, BOSCHLTD
+  EICHERMOT    OR 8199.50-8329.50
+  ZYDUSLIFE    OR 1246.30-1257.20
+  DIVISLAB     OR 12665.00-12822.00
+  CIPLA        OR 1486.00-1500.10
+  BOSCHLTD     OR 56575.00-57000.00
+  OPEN   EICHERMOT    BUY 14 @ 8338.20 (09:35)  stop 8264.50  target 8448.75  last 8329.50  unrealised Rs -121.80
+  CLOSED ZYDUSLIFE    BUY 97 @ 1258.55 (09:35)  stop 1251.75  target 1268.75  -> STOP 1251.10 (10:15)  net Rs -812.96
+  OPEN   CIPLA        BUY 81 @ 1503.40 (09:40)  stop 1493.05  target 1518.95  last 1502.60  unrealised Rs -64.80
+  index today: NIFTY
+  ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
+--- tick 2026-12-11 14:01 IST
+PAPER 2026-12-11  indices NIFTY, SENSEX  watchlist EICHERMOT, ZYDUSLIFE, DIVISLAB, CIPLA, BOSCHLTD
+  EICHERMOT    OR 8199.50-8329.50
+  ZYDUSLIFE    OR 1246.30-1257.20
+  DIVISLAB     OR 12665.00-12822.00
+  CIPLA        OR 1486.00-1500.10
+  BOSCHLTD     OR 56575.00-57000.00
+  OPEN   EICHERMOT    BUY 14 @ 8338.20 (09:35)  stop 8264.50  target 8448.75  last 8329.50  unrealised Rs -121.80
+  CLOSED ZYDUSLIFE    BUY 97 @ 1258.55 (09:35)  stop 1251.75  target 1268.75  -> STOP 1251.10 (10:15)  net Rs -812.96
+  OPEN   CIPLA        BUY 81 @ 1503.40 (09:40)  stop 1493.05  target 1518.95  last 1502.60  unrealised Rs -64.80
   index today: NIFTY
   ORB1:NIFTY: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
   ORB1:SENSEX: paused for the rest of the week: week loss Rs -18,230 (limit Rs 15,000)
