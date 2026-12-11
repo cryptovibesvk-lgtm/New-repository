@@ -5520,8 +5520,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 8372.5,
-          "unrealised": 480.2
+          "last": 8358.0,
+          "unrealised": 277.2
         },
         {
           "symbol": "ZYDUSLIFE",
@@ -5541,8 +5541,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 1254.9000244140625,
-          "unrealised": -354.05
+          "last": 1253.5999755859375,
+          "unrealised": -480.15
         },
         {
           "symbol": "CIPLA",
@@ -5562,8 +5562,8 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 1496.199951171875,
-          "unrealised": -583.2
+          "last": 1497.5999755859375,
+          "unrealised": -469.8
         }
       ],
       "notes": {},
@@ -5621,7 +5621,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-11T10:11:36+05:30",
+      "updated_at": "2026-12-11T10:17:05+05:30",
       "final": false
     }
   }
