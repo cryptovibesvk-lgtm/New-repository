@@ -5504,7 +5504,7 @@
       "trades": [
         {
           "symbol": "EICHERMOT",
-          "status": "OPEN",
+          "status": "CLOSED",
           "entry_time": "2026-12-11T09:35:00+05:30",
           "entry": 8338.2,
           "stop": 8264.5,
@@ -5517,11 +5517,13 @@
           "or_high": 8329.5,
           "or_low": 8199.5,
           "or_mid": 8264.5,
-          "gross_pnl": 0.0,
-          "charges": 0.0,
-          "net_pnl": 0.0,
-          "last": 8325.5,
-          "unrealised": -177.8
+          "gross_pnl": -271.6,
+          "charges": 88.54,
+          "net_pnl": -360.14,
+          "exit": 8318.8,
+          "exit_time": "2026-12-11T15:15:00+05:30",
+          "exit_reason": "SQUARE_OFF_15:15",
+          "r_multiple": -0.32
         },
         {
           "symbol": "ZYDUSLIFE",
@@ -5548,7 +5550,7 @@
         },
         {
           "symbol": "CIPLA",
-          "status": "OPEN",
+          "status": "CLOSED",
           "entry_time": "2026-12-11T09:40:00+05:30",
           "entry": 1503.4,
           "stop": 1493.05,
@@ -5561,11 +5563,13 @@
           "or_high": 1500.1,
           "or_low": 1486.0,
           "or_mid": 1493.05,
-          "gross_pnl": 0.0,
-          "charges": 0.0,
-          "net_pnl": 0.0,
-          "last": 1502.199951171875,
-          "unrealised": -97.2
+          "gross_pnl": -121.5,
+          "charges": 90.37,
+          "net_pnl": -211.87,
+          "exit": 1501.9,
+          "exit_time": "2026-12-11T15:15:00+05:30",
+          "exit_reason": "SQUARE_OFF_15:15",
+          "r_multiple": -0.23
         }
       ],
       "notes": {},
@@ -5623,7 +5627,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-11T15:16:05+05:30",
+      "updated_at": "2026-12-11T15:20:05+05:30",
       "final": false
     }
   }
