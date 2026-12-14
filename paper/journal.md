@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
 Stocks book: Rs 500,000 -> **Rs 490,810.18** (-1.84%), 53 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 501,188.59** (+0.24%), 38 trades  
-All closed trades: 91  |  wins 33 (36%)  |  avg R -0.02  |  charges Rs 10,326.58  
-Exits: target 15, stop 32, 15:15 square-off 14
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 499,189.19** (-0.16%), 39 trades  
+All closed trades: 92  |  wins 33 (36%)  |  avg R -0.03  |  charges Rs 10,428.63  
+Exits: target 15, stop 33, 15:15 square-off 14
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -98,5 +98,6 @@ Exits: target 15, stop 32, 15:15 square-off 14
 | 2026-12-11 | EICHERMOT | 14 | 8338.20 @ 09:35 | 8318.80 @ 15:15 | SQUARE_OFF_15:15 | -360.14 | -0.32 |
 | 2026-12-11 | ZYDUSLIFE | 97 | 1258.55 @ 09:35 | 1251.10 @ 10:15 | STOP | -812.96 | -1.08 |
 | 2026-12-11 | CIPLA | 81 | 1503.40 @ 09:40 | 1501.90 @ 15:15 | SQUARE_OFF_15:15 | -211.87 | -0.23 |
+| 2026-12-14 | ORB1 NIFTY 25950 PE | 195 | 126.53 @ 09:18 | 195 STOP 116.80 | STOP | -1,999.40 | -1.10 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
