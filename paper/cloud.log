@@ -2,97 +2,6 @@
   ORB1:SENSEX: SENSEX ORB1 is not in the schedule
   EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
   SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-12-14 13:27 IST
-PAPER 2026-12-14  indices NIFTY, SENSEX  watchlist ETERNAL, CIPLA, BOSCHLTD, AXISBANK, APOLLOHOSP
-  ETERNAL      OR 405.55-412.15
-  CIPLA        OR 1511.80-1527.90
-  BOSCHLTD     OR 57565.00-58680.00
-  AXISBANK     OR 1462.20-1480.60
-  APOLLOHOSP   OR 9374.50-9540.00
-  no stock trades yet
-  index today: NIFTY
-  NIFTY        first 1-min candle 25973.00-26045.05
-  SENSEX       first 1-min candle 84773.79-84964.64
-  ORB1     #1 BUY 195 NIFTY 25950 PE @ prem 126.53 (index 25967.30, SL 25987.30, 09:18)  195 STOP @ 25987.30 (prem 116.80)  net Rs -1,999.40
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-history NIFTY 5m: +1 bars
-history SENSEX 5m: +2 bars
-history INDIAVIX 5m: +1 bars
-history NIFTY 1m: +5 bars
-history SENSEX 1m: +6 bars
-history INDIAVIX 1m: +5 bars
---- tick 2026-12-14 13:28 IST
-PAPER 2026-12-14  indices NIFTY, SENSEX  watchlist ETERNAL, CIPLA, BOSCHLTD, AXISBANK, APOLLOHOSP
-  ETERNAL      OR 405.55-412.15
-  CIPLA        OR 1511.80-1527.90
-  BOSCHLTD     OR 57565.00-58680.00
-  AXISBANK     OR 1462.20-1480.60
-  APOLLOHOSP   OR 9374.50-9540.00
-  no stock trades yet
-  index today: NIFTY
-  NIFTY        first 1-min candle 25973.00-26045.05
-  SENSEX       first 1-min candle 84773.79-84964.64
-  ORB1     #1 BUY 195 NIFTY 25950 PE @ prem 126.53 (index 25967.30, SL 25987.30, 09:18)  195 STOP @ 25987.30 (prem 116.80)  net Rs -1,999.40
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-12-14 13:29 IST
-PAPER 2026-12-14  indices NIFTY, SENSEX  watchlist ETERNAL, CIPLA, BOSCHLTD, AXISBANK, APOLLOHOSP
-  ETERNAL      OR 405.55-412.15
-  CIPLA        OR 1511.80-1527.90
-  BOSCHLTD     OR 57565.00-58680.00
-  AXISBANK     OR 1462.20-1480.60
-  APOLLOHOSP   OR 9374.50-9540.00
-  no stock trades yet
-  index today: NIFTY
-  NIFTY        first 1-min candle 25973.00-26045.05
-  SENSEX       first 1-min candle 84773.79-84964.64
-  ORB1     #1 BUY 195 NIFTY 25950 PE @ prem 126.53 (index 25967.30, SL 25987.30, 09:18)  195 STOP @ 25987.30 (prem 116.80)  net Rs -1,999.40
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-12-14 13:30 IST
-PAPER 2026-12-14  indices NIFTY, SENSEX  watchlist ETERNAL, CIPLA, BOSCHLTD, AXISBANK, APOLLOHOSP
-  ETERNAL      OR 405.55-412.15
-  CIPLA        OR 1511.80-1527.90
-  BOSCHLTD     OR 57565.00-58680.00
-  AXISBANK     OR 1462.20-1480.60
-  APOLLOHOSP   OR 9374.50-9540.00
-  no stock trades yet
-  index today: NIFTY
-  NIFTY        first 1-min candle 25973.00-26045.05
-  SENSEX       first 1-min candle 84773.79-84964.64
-  ORB1     #1 BUY 195 NIFTY 25950 PE @ prem 126.53 (index 25967.30, SL 25987.30, 09:18)  195 STOP @ 25987.30 (prem 116.80)  net Rs -1,999.40
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-12-14 13:31 IST
-PAPER 2026-12-14  indices NIFTY, SENSEX  watchlist ETERNAL, CIPLA, BOSCHLTD, AXISBANK, APOLLOHOSP
-  ETERNAL      OR 405.55-412.15
-  CIPLA        OR 1511.80-1527.90
-  BOSCHLTD     OR 57565.00-58680.00
-  AXISBANK     OR 1462.20-1480.60
-  APOLLOHOSP   OR 9374.50-9540.00
-  no stock trades yet
-  index today: NIFTY
-  NIFTY        first 1-min candle 25973.00-26045.05
-  SENSEX       first 1-min candle 84773.79-84964.64
-  ORB1     #1 BUY 195 NIFTY 25950 PE @ prem 126.53 (index 25967.30, SL 25987.30, 09:18)  195 STOP @ 25987.30 (prem 116.80)  net Rs -1,999.40
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
 --- tick 2026-12-14 13:32 IST
 PAPER 2026-12-14  indices NIFTY, SENSEX  watchlist ETERNAL, CIPLA, BOSCHLTD, AXISBANK, APOLLOHOSP
   ETERNAL      OR 405.55-412.15
@@ -276,6 +185,97 @@ PAPER 2026-12-14  indices NIFTY, SENSEX  watchlist ETERNAL, CIPLA, BOSCHLTD, AXI
   EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
   SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
 --- tick 2026-12-14 13:42 IST
+PAPER 2026-12-14  indices NIFTY, SENSEX  watchlist ETERNAL, CIPLA, BOSCHLTD, AXISBANK, APOLLOHOSP
+  ETERNAL      OR 405.55-412.15
+  CIPLA        OR 1511.80-1527.90
+  BOSCHLTD     OR 57565.00-58680.00
+  AXISBANK     OR 1462.20-1480.60
+  APOLLOHOSP   OR 9374.50-9540.00
+  no stock trades yet
+  index today: NIFTY
+  NIFTY        first 1-min candle 25973.00-26045.05
+  SENSEX       first 1-min candle 84773.79-84964.64
+  ORB1     #1 BUY 195 NIFTY 25950 PE @ prem 126.53 (index 25967.30, SL 25987.30, 09:18)  195 STOP @ 25987.30 (prem 116.80)  net Rs -1,999.40
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+history NIFTY 5m: +1 bars
+history SENSEX 5m: +2 bars
+history INDIAVIX 5m: +1 bars
+history NIFTY 1m: +5 bars
+history SENSEX 1m: +6 bars
+history INDIAVIX 1m: +5 bars
+--- tick 2026-12-14 13:43 IST
+PAPER 2026-12-14  indices NIFTY, SENSEX  watchlist ETERNAL, CIPLA, BOSCHLTD, AXISBANK, APOLLOHOSP
+  ETERNAL      OR 405.55-412.15
+  CIPLA        OR 1511.80-1527.90
+  BOSCHLTD     OR 57565.00-58680.00
+  AXISBANK     OR 1462.20-1480.60
+  APOLLOHOSP   OR 9374.50-9540.00
+  no stock trades yet
+  index today: NIFTY
+  NIFTY        first 1-min candle 25973.00-26045.05
+  SENSEX       first 1-min candle 84773.79-84964.64
+  ORB1     #1 BUY 195 NIFTY 25950 PE @ prem 126.53 (index 25967.30, SL 25987.30, 09:18)  195 STOP @ 25987.30 (prem 116.80)  net Rs -1,999.40
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-14 13:44 IST
+PAPER 2026-12-14  indices NIFTY, SENSEX  watchlist ETERNAL, CIPLA, BOSCHLTD, AXISBANK, APOLLOHOSP
+  ETERNAL      OR 405.55-412.15
+  CIPLA        OR 1511.80-1527.90
+  BOSCHLTD     OR 57565.00-58680.00
+  AXISBANK     OR 1462.20-1480.60
+  APOLLOHOSP   OR 9374.50-9540.00
+  no stock trades yet
+  index today: NIFTY
+  NIFTY        first 1-min candle 25973.00-26045.05
+  SENSEX       first 1-min candle 84773.79-84964.64
+  ORB1     #1 BUY 195 NIFTY 25950 PE @ prem 126.53 (index 25967.30, SL 25987.30, 09:18)  195 STOP @ 25987.30 (prem 116.80)  net Rs -1,999.40
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-14 13:45 IST
+PAPER 2026-12-14  indices NIFTY, SENSEX  watchlist ETERNAL, CIPLA, BOSCHLTD, AXISBANK, APOLLOHOSP
+  ETERNAL      OR 405.55-412.15
+  CIPLA        OR 1511.80-1527.90
+  BOSCHLTD     OR 57565.00-58680.00
+  AXISBANK     OR 1462.20-1480.60
+  APOLLOHOSP   OR 9374.50-9540.00
+  no stock trades yet
+  index today: NIFTY
+  NIFTY        first 1-min candle 25973.00-26045.05
+  SENSEX       first 1-min candle 84773.79-84964.64
+  ORB1     #1 BUY 195 NIFTY 25950 PE @ prem 126.53 (index 25967.30, SL 25987.30, 09:18)  195 STOP @ 25987.30 (prem 116.80)  net Rs -1,999.40
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-14 13:46 IST
+PAPER 2026-12-14  indices NIFTY, SENSEX  watchlist ETERNAL, CIPLA, BOSCHLTD, AXISBANK, APOLLOHOSP
+  ETERNAL      OR 405.55-412.15
+  CIPLA        OR 1511.80-1527.90
+  BOSCHLTD     OR 57565.00-58680.00
+  AXISBANK     OR 1462.20-1480.60
+  APOLLOHOSP   OR 9374.50-9540.00
+  no stock trades yet
+  index today: NIFTY
+  NIFTY        first 1-min candle 25973.00-26045.05
+  SENSEX       first 1-min candle 84773.79-84964.64
+  ORB1     #1 BUY 195 NIFTY 25950 PE @ prem 126.53 (index 25967.30, SL 25987.30, 09:18)  195 STOP @ 25987.30 (prem 116.80)  net Rs -1,999.40
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Mon) is NIFTY ORB1
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Mon) is NIFTY ORB1
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-14 13:47 IST
 PAPER 2026-12-14  indices NIFTY, SENSEX  watchlist ETERNAL, CIPLA, BOSCHLTD, AXISBANK, APOLLOHOSP
   ETERNAL      OR 405.55-412.15
   CIPLA        OR 1511.80-1527.90
