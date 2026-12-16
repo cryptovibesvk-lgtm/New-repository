@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 490,810.18** (-1.84%), 53 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 499,189.19** (-0.16%), 39 trades  
-All closed trades: 92  |  wins 33 (36%)  |  avg R -0.03  |  charges Rs 10,428.63  
-Exits: target 15, stop 33, 15:15 square-off 14
+Stocks book: Rs 500,000 -> **Rs 487,282.82** (-2.54%), 56 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 497,581.37** (-0.48%), 41 trades  
+All closed trades: 97  |  wins 33 (34%)  |  avg R -0.07  |  charges Rs 11,012.96  
+Exits: target 15, stop 35, 15:15 square-off 15
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -99,5 +99,10 @@ Exits: target 15, stop 33, 15:15 square-off 14
 | 2026-12-11 | ZYDUSLIFE | 97 | 1258.55 @ 09:35 | 1251.10 @ 10:15 | STOP | -812.96 | -1.08 |
 | 2026-12-11 | CIPLA | 81 | 1503.40 @ 09:40 | 1501.90 @ 15:15 | SQUARE_OFF_15:15 | -211.87 | -0.23 |
 | 2026-12-14 | ORB1 NIFTY 25950 PE | 195 | 126.53 @ 09:18 | 195 STOP 116.80 | STOP | -1,999.40 | -1.10 |
+| 2026-12-16 | ETERNAL | 296 | 413.55 @ 09:30 | 410.10 @ 09:50 | STOP | -1,111.54 | -1.07 |
+| 2026-12-16 | TORNTPHARM | 23 | 5212.65 @ 10:05 | 5176.90 @ 15:15 | SQUARE_OFF_15:15 | -911.75 | -0.67 |
+| 2026-12-16 | LT | 28 | 4355.70 @ 11:25 | 4305.20 @ 13:30 | STOP | -1,504.07 | -1.04 |
+| 2026-12-16 | EMA9_21 SENSEX 83700 CE | 100 | 390.36 @ 13:20 | 100 EMA9_CLOSE 385.35 | EMA9_CLOSE | -639.78 | -0.38 |
+| 2026-12-16 | EMA9_21 SENSEX 83700 CE | 140 | 391.55 @ 13:24 | 140 EMA9_CLOSE 385.89 | EMA9_CLOSE | -968.04 | -0.41 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
