@@ -10,102 +10,6 @@ history INDIAVIX 5m: +1 bars
 history NIFTY 1m: +5 bars
 history SENSEX 1m: +6 bars
 history INDIAVIX 1m: +5 bars
---- tick 2026-12-16 13:11 IST
-PAPER 2026-12-16  indices NIFTY, SENSEX  watchlist ETERNAL, DIVISLAB, TORNTPHARM, ENRIN, LT
-  ETERNAL      OR 408.25-412.45
-  DIVISLAB     OR 12872.00-13016.00
-  TORNTPHARM   OR 5112.50-5203.00
-  ENRIN        OR 3419.40-3511.90
-  LT           OR 4265.00-4349.80
-  CLOSED ETERNAL      BUY 296 @ 413.55 (09:30)  stop 410.35  target 418.35  -> STOP 410.10 (09:50)  net Rs -1,111.54
-  OPEN   TORNTPHARM   BUY 23 @ 5212.65 (10:05)  stop 5157.75  target 5295.00  last 5200.50  unrealised Rs -279.45
-  OPEN   LT           BUY 28 @ 4355.70 (11:25)  stop 4307.40  target 4428.15  last 4325.40  unrealised Rs -848.40
-  index today: SENSEX
-  NIFTY        first 1-min candle 25791.15-25876.10
-  SENSEX       first 1-min candle 84071.06-84322.94
-  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-12-16 13:12 IST
-PAPER 2026-12-16  indices NIFTY, SENSEX  watchlist ETERNAL, DIVISLAB, TORNTPHARM, ENRIN, LT
-  ETERNAL      OR 408.25-412.45
-  DIVISLAB     OR 12872.00-13016.00
-  TORNTPHARM   OR 5112.50-5203.00
-  ENRIN        OR 3419.40-3511.90
-  LT           OR 4265.00-4349.80
-  CLOSED ETERNAL      BUY 296 @ 413.55 (09:30)  stop 410.35  target 418.35  -> STOP 410.10 (09:50)  net Rs -1,111.54
-  OPEN   TORNTPHARM   BUY 23 @ 5212.65 (10:05)  stop 5157.75  target 5295.00  last 5200.50  unrealised Rs -279.45
-  OPEN   LT           BUY 28 @ 4355.70 (11:25)  stop 4307.40  target 4428.15  last 4325.40  unrealised Rs -848.40
-  index today: SENSEX
-  NIFTY        first 1-min candle 25791.15-25876.10
-  SENSEX       first 1-min candle 84071.06-84322.94
-  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-12-16 13:13 IST
-PAPER 2026-12-16  indices NIFTY, SENSEX  watchlist ETERNAL, DIVISLAB, TORNTPHARM, ENRIN, LT
-  ETERNAL      OR 408.25-412.45
-  DIVISLAB     OR 12872.00-13016.00
-  TORNTPHARM   OR 5112.50-5203.00
-  ENRIN        OR 3419.40-3511.90
-  LT           OR 4265.00-4349.80
-  CLOSED ETERNAL      BUY 296 @ 413.55 (09:30)  stop 410.35  target 418.35  -> STOP 410.10 (09:50)  net Rs -1,111.54
-  OPEN   TORNTPHARM   BUY 23 @ 5212.65 (10:05)  stop 5157.75  target 5295.00  last 5200.50  unrealised Rs -279.45
-  OPEN   LT           BUY 28 @ 4355.70 (11:25)  stop 4307.40  target 4428.15  last 4325.40  unrealised Rs -848.40
-  index today: SENSEX
-  NIFTY        first 1-min candle 25791.15-25876.10
-  SENSEX       first 1-min candle 84071.06-84322.94
-  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-12-16 13:14 IST
-PAPER 2026-12-16  indices NIFTY, SENSEX  watchlist ETERNAL, DIVISLAB, TORNTPHARM, ENRIN, LT
-  ETERNAL      OR 408.25-412.45
-  DIVISLAB     OR 12872.00-13016.00
-  TORNTPHARM   OR 5112.50-5203.00
-  ENRIN        OR 3419.40-3511.90
-  LT           OR 4265.00-4349.80
-  CLOSED ETERNAL      BUY 296 @ 413.55 (09:30)  stop 410.35  target 418.35  -> STOP 410.10 (09:50)  net Rs -1,111.54
-  OPEN   TORNTPHARM   BUY 23 @ 5212.65 (10:05)  stop 5157.75  target 5295.00  last 5200.50  unrealised Rs -279.45
-  OPEN   LT           BUY 28 @ 4355.70 (11:25)  stop 4307.40  target 4428.15  last 4325.40  unrealised Rs -848.40
-  index today: SENSEX
-  NIFTY        first 1-min candle 25791.15-25876.10
-  SENSEX       first 1-min candle 84071.06-84322.94
-  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-12-16 13:15 IST
-PAPER 2026-12-16  indices NIFTY, SENSEX  watchlist ETERNAL, DIVISLAB, TORNTPHARM, ENRIN, LT
-  ETERNAL      OR 408.25-412.45
-  DIVISLAB     OR 12872.00-13016.00
-  TORNTPHARM   OR 5112.50-5203.00
-  ENRIN        OR 3419.40-3511.90
-  LT           OR 4265.00-4349.80
-  CLOSED ETERNAL      BUY 296 @ 413.55 (09:30)  stop 410.35  target 418.35  -> STOP 410.10 (09:50)  net Rs -1,111.54
-  OPEN   TORNTPHARM   BUY 23 @ 5212.65 (10:05)  stop 5157.75  target 5295.00  last 5196.00  unrealised Rs -382.95
-  OPEN   LT           BUY 28 @ 4355.70 (11:25)  stop 4307.40  target 4428.15  last 4320.70  unrealised Rs -979.99
-  index today: SENSEX
-  NIFTY        first 1-min candle 25791.15-25876.10
-  SENSEX       first 1-min candle 84071.06-84322.94
-  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-history NIFTY 5m: +1 bars
-history SENSEX 5m: +2 bars
-history INDIAVIX 5m: +1 bars
-history NIFTY 1m: +5 bars
-history SENSEX 1m: +6 bars
-history INDIAVIX 1m: +5 bars
 --- tick 2026-12-16 13:16 IST
 PAPER 2026-12-16  indices NIFTY, SENSEX  watchlist ETERNAL, DIVISLAB, TORNTPHARM, ENRIN, LT
   ETERNAL      OR 408.25-412.45
@@ -284,6 +188,102 @@ PAPER 2026-12-16  indices NIFTY, SENSEX  watchlist ETERNAL, DIVISLAB, TORNTPHARM
   CLOSED ETERNAL      BUY 296 @ 413.55 (09:30)  stop 410.35  target 418.35  -> STOP 410.10 (09:50)  net Rs -1,111.54
   OPEN   TORNTPHARM   BUY 23 @ 5212.65 (10:05)  stop 5157.75  target 5295.00  last 5195.50  unrealised Rs -394.45
   OPEN   LT           BUY 28 @ 4355.70 (11:25)  stop 4307.40  target 4428.15  last 4314.00  unrealised Rs -1,167.60
+  index today: SENSEX
+  NIFTY        first 1-min candle 25791.15-25876.10
+  SENSEX       first 1-min candle 84071.06-84322.94
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+history NIFTY 5m: +1 bars
+history SENSEX 5m: +2 bars
+history INDIAVIX 5m: +1 bars
+history NIFTY 1m: +5 bars
+history SENSEX 1m: +6 bars
+history INDIAVIX 1m: +5 bars
+--- tick 2026-12-16 13:26 IST
+PAPER 2026-12-16  indices NIFTY, SENSEX  watchlist ETERNAL, DIVISLAB, TORNTPHARM, ENRIN, LT
+  ETERNAL      OR 408.25-412.45
+  DIVISLAB     OR 12872.00-13016.00
+  TORNTPHARM   OR 5112.50-5203.00
+  ENRIN        OR 3419.40-3511.90
+  LT           OR 4265.00-4349.80
+  CLOSED ETERNAL      BUY 296 @ 413.55 (09:30)  stop 410.35  target 418.35  -> STOP 410.10 (09:50)  net Rs -1,111.54
+  OPEN   TORNTPHARM   BUY 23 @ 5212.65 (10:05)  stop 5157.75  target 5295.00  last 5195.50  unrealised Rs -394.45
+  OPEN   LT           BUY 28 @ 4355.70 (11:25)  stop 4307.40  target 4428.15  last 4314.00  unrealised Rs -1,167.60
+  index today: SENSEX
+  NIFTY        first 1-min candle 25791.15-25876.10
+  SENSEX       first 1-min candle 84071.06-84322.94
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-16 13:27 IST
+PAPER 2026-12-16  indices NIFTY, SENSEX  watchlist ETERNAL, DIVISLAB, TORNTPHARM, ENRIN, LT
+  ETERNAL      OR 408.25-412.45
+  DIVISLAB     OR 12872.00-13016.00
+  TORNTPHARM   OR 5112.50-5203.00
+  ENRIN        OR 3419.40-3511.90
+  LT           OR 4265.00-4349.80
+  CLOSED ETERNAL      BUY 296 @ 413.55 (09:30)  stop 410.35  target 418.35  -> STOP 410.10 (09:50)  net Rs -1,111.54
+  OPEN   TORNTPHARM   BUY 23 @ 5212.65 (10:05)  stop 5157.75  target 5295.00  last 5195.50  unrealised Rs -394.45
+  OPEN   LT           BUY 28 @ 4355.70 (11:25)  stop 4307.40  target 4428.15  last 4314.00  unrealised Rs -1,167.60
+  index today: SENSEX
+  NIFTY        first 1-min candle 25791.15-25876.10
+  SENSEX       first 1-min candle 84071.06-84322.94
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-16 13:28 IST
+PAPER 2026-12-16  indices NIFTY, SENSEX  watchlist ETERNAL, DIVISLAB, TORNTPHARM, ENRIN, LT
+  ETERNAL      OR 408.25-412.45
+  DIVISLAB     OR 12872.00-13016.00
+  TORNTPHARM   OR 5112.50-5203.00
+  ENRIN        OR 3419.40-3511.90
+  LT           OR 4265.00-4349.80
+  CLOSED ETERNAL      BUY 296 @ 413.55 (09:30)  stop 410.35  target 418.35  -> STOP 410.10 (09:50)  net Rs -1,111.54
+  OPEN   TORNTPHARM   BUY 23 @ 5212.65 (10:05)  stop 5157.75  target 5295.00  last 5195.50  unrealised Rs -394.45
+  OPEN   LT           BUY 28 @ 4355.70 (11:25)  stop 4307.40  target 4428.15  last 4314.00  unrealised Rs -1,167.60
+  index today: SENSEX
+  NIFTY        first 1-min candle 25791.15-25876.10
+  SENSEX       first 1-min candle 84071.06-84322.94
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-16 13:29 IST
+PAPER 2026-12-16  indices NIFTY, SENSEX  watchlist ETERNAL, DIVISLAB, TORNTPHARM, ENRIN, LT
+  ETERNAL      OR 408.25-412.45
+  DIVISLAB     OR 12872.00-13016.00
+  TORNTPHARM   OR 5112.50-5203.00
+  ENRIN        OR 3419.40-3511.90
+  LT           OR 4265.00-4349.80
+  CLOSED ETERNAL      BUY 296 @ 413.55 (09:30)  stop 410.35  target 418.35  -> STOP 410.10 (09:50)  net Rs -1,111.54
+  OPEN   TORNTPHARM   BUY 23 @ 5212.65 (10:05)  stop 5157.75  target 5295.00  last 5195.50  unrealised Rs -394.45
+  OPEN   LT           BUY 28 @ 4355.70 (11:25)  stop 4307.40  target 4428.15  last 4314.00  unrealised Rs -1,167.60
+  index today: SENSEX
+  NIFTY        first 1-min candle 25791.15-25876.10
+  SENSEX       first 1-min candle 84071.06-84322.94
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-16 13:30 IST
+PAPER 2026-12-16  indices NIFTY, SENSEX  watchlist ETERNAL, DIVISLAB, TORNTPHARM, ENRIN, LT
+  ETERNAL      OR 408.25-412.45
+  DIVISLAB     OR 12872.00-13016.00
+  TORNTPHARM   OR 5112.50-5203.00
+  ENRIN        OR 3419.40-3511.90
+  LT           OR 4265.00-4349.80
+  CLOSED ETERNAL      BUY 296 @ 413.55 (09:30)  stop 410.35  target 418.35  -> STOP 410.10 (09:50)  net Rs -1,111.54
+  OPEN   TORNTPHARM   BUY 23 @ 5212.65 (10:05)  stop 5157.75  target 5295.00  last 5194.50  unrealised Rs -417.45
+  OPEN   LT           BUY 28 @ 4355.70 (11:25)  stop 4307.40  target 4428.15  last 4308.50  unrealised Rs -1,321.60
   index today: SENSEX
   NIFTY        first 1-min candle 25791.15-25876.10
   SENSEX       first 1-min candle 84071.06-84322.94
