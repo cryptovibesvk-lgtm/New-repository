@@ -5878,12 +5878,12 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 5194.5,
-          "unrealised": -417.45
+          "last": 5191.0,
+          "unrealised": -497.95
         },
         {
           "symbol": "LT",
-          "status": "OPEN",
+          "status": "CLOSED",
           "entry_time": "2026-12-16T11:25:00+05:30",
           "entry": 4355.7,
           "stop": 4307.4,
@@ -5896,11 +5896,13 @@
           "or_high": 4349.8,
           "or_low": 4265.0,
           "or_mid": 4307.4,
-          "gross_pnl": 0.0,
-          "charges": 0.0,
-          "net_pnl": 0.0,
-          "last": 4308.5,
-          "unrealised": -1321.6
+          "gross_pnl": -1414.0,
+          "charges": 90.07,
+          "net_pnl": -1504.07,
+          "exit": 4305.2,
+          "exit_time": "2026-12-16T13:30:00+05:30",
+          "exit_reason": "STOP",
+          "r_multiple": -1.04
         }
       ],
       "notes": {},
@@ -5926,25 +5928,25 @@
             "symbol": "SENSEX 83700 CE",
             "trade_no": 1,
             "status": "CLOSED",
-            "why": "retest of 9 EMA 83733.1 after bullish cross, closed above",
+            "why": "retest of 9 EMA 83731.9 after bullish cross, closed above",
             "entry_time": "2026-12-16T13:20:00+05:30",
-            "entry_index": 83745.52,
-            "entry_premium": 393.56,
+            "entry_index": 83739.54,
+            "entry_premium": 390.36,
             "vix": 14.5,
             "lot": 20,
             "lots": 5.0,
             "qty": 100,
             "qty_open": 0,
             "book_qty": 60,
-            "stop_index": 83715.52,
-            "initial_stop": 83715.52,
-            "sl_premium": 376.72,
-            "partial_index": 83845.52,
+            "stop_index": 83709.54,
+            "initial_stop": 83709.54,
+            "sl_premium": 373.6,
+            "partial_index": 83839.54,
             "partial_done": false,
             "protected": false,
-            "best_points": 27.11,
+            "best_points": 33.09,
             "stop_moves": [],
-            "risk_at_stop": 1684.78,
+            "risk_at_stop": 1675.94,
             "legs": [
               {
                 "time": "2026-12-16T13:23:06+05:30",
@@ -5955,15 +5957,15 @@
                 "reason": "EMA9_CLOSE"
               }
             ],
-            "gross_pnl": -821.0,
-            "charges": 138.93,
-            "net_pnl": -959.93,
+            "gross_pnl": -501.0,
+            "charges": 138.78,
+            "net_pnl": -639.78,
             "exit_time": "2026-12-16T13:23:06+05:30",
             "exit_reason": "EMA9_CLOSE",
             "exit_index": 83735.99,
             "exit": 385.35,
-            "r_multiple": -0.57,
-            "entry": 393.56
+            "r_multiple": -0.38,
+            "entry": 390.36
           },
           {
             "strategy": "EMA9_21",
@@ -5975,10 +5977,10 @@
             "symbol": "SENSEX 83700 CE",
             "trade_no": 2,
             "status": "OPEN",
-            "why": "retest of 9 EMA 83740.9 after bullish cross, closed above",
+            "why": "retest of 9 EMA 83740.3 after bullish cross, closed above",
             "entry_time": "2026-12-16T13:24:04+05:30",
             "entry_index": 83744.67,
-            "entry_premium": 391.56,
+            "entry_premium": 391.55,
             "vix": 14.5,
             "lot": 20,
             "lots": 7.0,
@@ -5998,9 +6000,9 @@
             "gross_pnl": 0.0,
             "charges": 0.0,
             "net_pnl": 0.0,
-            "last_index": 83744.67,
-            "last_premium": 392.48,
-            "unrealised": 129.0
+            "last_index": 83743.27,
+            "last_premium": 391.23,
+            "unrealised": -45.4
           }
         ],
         "notes": {},
@@ -6038,7 +6040,7 @@
             "done": false,
             "note": "",
             "active": true,
-            "net": -959.93
+            "net": -639.78
           },
           "SELL_TIME:SENSEX": {
             "trades": 0,
@@ -6050,13 +6052,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25715.9,
-            "ema21": 25722.97,
+            "ema9": 25711.96,
+            "ema21": 25720.54,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83740.93,
-            "ema21": 83735.25,
+            "ema9": 83740.91,
+            "ema21": 83735.61,
             "setup": "CE"
           }
         },
@@ -6070,7 +6072,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-16T13:34:05+05:30",
+      "updated_at": "2026-12-16T13:35:05+05:30",
       "final": false
     }
   }
