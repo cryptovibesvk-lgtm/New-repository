@@ -5878,8 +5878,29 @@
           "gross_pnl": 0.0,
           "charges": 0.0,
           "net_pnl": 0.0,
-          "last": 5210.0,
-          "unrealised": -60.95
+          "last": 5217.0,
+          "unrealised": 100.05
+        },
+        {
+          "symbol": "LT",
+          "status": "OPEN",
+          "entry_time": "2026-12-16T11:25:00+05:30",
+          "entry": 4355.7,
+          "stop": 4307.4,
+          "target": 4428.15,
+          "qty": 28,
+          "segment": "CASH",
+          "margin": 121959.6,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 1442.48,
+          "or_high": 4349.8,
+          "or_low": 4265.0,
+          "or_mid": 4307.4,
+          "gross_pnl": 0.0,
+          "charges": 0.0,
+          "net_pnl": 0.0,
+          "last": 4353.5,
+          "unrealised": -61.6
         }
       ],
       "notes": {},
@@ -5942,13 +5963,13 @@
         },
         "ema": {
           "NIFTY": {
-            "ema9": 25782.4,
-            "ema21": 25794.52,
+            "ema9": 25784.19,
+            "ema21": 25794.23,
             "setup": null
           },
           "SENSEX": {
-            "ema9": 83965.15,
-            "ema21": 83983.88,
+            "ema9": 83956.5,
+            "ema21": 83976.32,
             "setup": null
           }
         },
@@ -5962,7 +5983,7 @@
           "Fri": "NIFTY ORB1"
         }
       },
-      "updated_at": "2026-12-16T11:25:05+05:30",
+      "updated_at": "2026-12-16T11:30:05+05:30",
       "final": false
     }
   }
