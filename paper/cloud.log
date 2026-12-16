@@ -1,9 +1,3 @@
-  SENSEX       first 1-min candle 84071.06-84322.94
-  EMA9_21  #1 BUY 100 SENSEX 83700 CE @ prem 390.36 (index 83739.54, SL 83709.54, 13:20)  100 EMA9_CLOSE @ 83735.99 (prem 385.35)  net Rs -639.78
-  EMA9_21  #2 BUY 140 SENSEX 83700 CE @ prem 391.55 (index 83744.67, SL 83714.67, 13:24)  140 EMA9_CLOSE @ 83738.59 (prem 385.89)  net Rs -968.04
-  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
   ORB1:SENSEX: SENSEX ORB1 is not in the schedule
   EMA9_21:SENSEX: done for the day: 2 losing trades
   SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
@@ -297,4 +291,10 @@ history SENSEX 5m: +1 bars
 history INDIAVIX 5m: +0 bars
 history NIFTY 1m: +0 bars
 history SENSEX 1m: +5 bars
+history INDIAVIX 1m: +0 bars
+history NIFTY 5m: +0 bars
+history SENSEX 5m: +0 bars
+history INDIAVIX 5m: +0 bars
+history NIFTY 1m: +0 bars
+history SENSEX 1m: +0 bars
 history INDIAVIX 1m: +0 bars
