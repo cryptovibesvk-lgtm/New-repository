@@ -1,114 +1,3 @@
-  CLOSED LT           BUY 28 @ 4355.70 (11:25)  stop 4307.40  target 4428.15  -> STOP 4305.20 (13:30)  net Rs -1,504.07
-  index today: SENSEX
-  NIFTY        first 1-min candle 25791.15-25876.10
-  SENSEX       first 1-min candle 84071.06-84322.94
-  EMA9_21  #1 BUY 100 SENSEX 83700 CE @ prem 390.36 (index 83739.54, SL 83709.54, 13:20)  100 EMA9_CLOSE @ 83735.99 (prem 385.35)  net Rs -639.78
-  EMA9_21  #2 BUY 140 SENSEX 83700 CE @ prem 391.55 (index 83744.67, SL 83714.67, 13:24)  140 EMA9_CLOSE @ 83738.59 (prem 385.89)  net Rs -968.04
-  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: done for the day: 2 losing trades
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-Stocks book: Rs 500,000 -> **Rs 487,282.82** (-2.54%), 56 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 497,581.37** (-0.48%), 41 trades  
-All closed trades: 97  |  wins 33 (34%)  |  avg R -0.07  |  charges Rs 11,012.96  
-Exits: target 15, stop 35, 15:15 square-off 15
-journal: /home/runner/work/New-repository/New-repository/paper/journal.md
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +1 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +5 bars
-history INDIAVIX 1m: +0 bars
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +0 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +0 bars
-history INDIAVIX 1m: +0 bars
---- tick 2026-12-17 01:24 IST
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +0 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +0 bars
-history INDIAVIX 1m: +0 bars
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +0 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +0 bars
-history INDIAVIX 1m: +0 bars
---- tick 2026-12-17 15:05 IST
-Scanning 100 NSE symbols (daily) ...
-MATCHES 5 (showing top 5)
-  ABB               7533.00   +1.14%  score  94  20D_BREAKOUT,BULL_FLAG
-  ZYDUSLIFE         1335.90   +6.60%  score  82  20D_BREAKOUT,52W_HIGH_PROX
-  SIEMENS           3809.10   +1.17%  score  66  20D_BREAKOUT
-  SUNPHARMA         2089.30   +0.24%  score  64  20D_BREAKOUT,52W_HIGH_PROX
-  APOLLOHOSP        9608.00   +0.44%  score  64  20D_BREAKOUT,52W_HIGH_PROX
-saved: nse-trader/watchlist.json
-watchlist 2026-12-17: ABB, ZYDUSLIFE, SIEMENS, SUNPHARMA, APOLLOHOSP
-PAPER 2026-12-17  indices NIFTY, SENSEX  watchlist ABB, ZYDUSLIFE, SIEMENS, SUNPHARMA, APOLLOHOSP
-  ABB          OR 7509.00-7595.00
-  ZYDUSLIFE    OR 1242.80-1263.70
-  SIEMENS      OR 3814.40-3922.80
-  SUNPHARMA    OR 2071.10-2091.70
-  APOLLOHOSP   OR 9535.00-9595.50
-  CLOSED ABB          BUY 15 @ 7623.85 (09:30)  stop 7552.00  target 7731.65  -> TARGET 7731.65 (09:40)  net Rs 1,528.76
-  CLOSED SIEMENS      BUY 30 @ 3942.10 (09:30)  stop 3868.60  target 4052.35  -> TARGET 4052.35 (10:00)  net Rs 3,217.39
-  CLOSED ZYDUSLIFE    BUY 95 @ 1271.75 (10:15)  stop 1253.25  target 1299.50  -> TARGET 1299.50 (11:45)  net Rs 2,545.43
-  index today: SENSEX
-  NIFTY        first 1-min candle 25513.75-25596.20
-  SENSEX       first 1-min candle 83031.27-83407.57
-  EMA9_21  #1 BUY 100 SENSEX 83400 CE @ prem 764.49 (index 83351.33, SL 83321.33, 11:00)  100 STOP @ 83321.33 (prem 744.33)  net Rs -2,240.58
-  EMA9_21  #2 BUY 140 SENSEX 83300 CE @ prem 800.30 (index 83330.24, SL 83255.67, 11:20)  140 EMA9_CLOSE @ 83276.40 (prem 768.11)  net Rs -4,810.78
-  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Thu) is SENSEX EMA9_21
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Thu) is SENSEX EMA9_21
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: done for the day: 2 losing trades
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-history NIFTY 5m: +70 bars
-history SENSEX 5m: +68 bars
-history INDIAVIX 5m: +70 bars
-history NIFTY 1m: +350 bars
-history SENSEX 1m: +336 bars
-history INDIAVIX 1m: +350 bars
---- tick 2026-12-17 15:07 IST
-PAPER 2026-12-17  indices NIFTY, SENSEX  watchlist ABB, ZYDUSLIFE, SIEMENS, SUNPHARMA, APOLLOHOSP
-  ABB          OR 7509.00-7595.00
-  ZYDUSLIFE    OR 1242.80-1263.70
-  SIEMENS      OR 3814.40-3922.80
-  SUNPHARMA    OR 2071.10-2091.70
-  APOLLOHOSP   OR 9535.00-9595.50
-  CLOSED ABB          BUY 15 @ 7623.85 (09:30)  stop 7552.00  target 7731.65  -> TARGET 7731.65 (09:40)  net Rs 1,528.76
-  CLOSED SIEMENS      BUY 30 @ 3942.10 (09:30)  stop 3868.60  target 4052.35  -> TARGET 4052.35 (10:00)  net Rs 3,217.39
-  CLOSED ZYDUSLIFE    BUY 95 @ 1271.75 (10:15)  stop 1253.25  target 1299.50  -> TARGET 1299.50 (11:45)  net Rs 2,545.43
-  index today: SENSEX
-  NIFTY        first 1-min candle 25513.75-25596.20
-  SENSEX       first 1-min candle 83031.27-83407.57
-  EMA9_21  #1 BUY 100 SENSEX 83400 CE @ prem 764.49 (index 83351.33, SL 83321.33, 11:00)  100 STOP @ 83321.33 (prem 744.33)  net Rs -2,240.58
-  EMA9_21  #2 BUY 140 SENSEX 83300 CE @ prem 800.30 (index 83330.24, SL 83255.67, 11:20)  140 EMA9_CLOSE @ 83276.40 (prem 768.11)  net Rs -4,810.78
-  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Thu) is SENSEX EMA9_21
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Thu) is SENSEX EMA9_21
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: done for the day: 2 losing trades
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-12-17 15:08 IST
-PAPER 2026-12-17  indices NIFTY, SENSEX  watchlist ABB, ZYDUSLIFE, SIEMENS, SUNPHARMA, APOLLOHOSP
-  ABB          OR 7509.00-7595.00
-  ZYDUSLIFE    OR 1242.80-1263.70
-  SIEMENS      OR 3814.40-3922.80
-  SUNPHARMA    OR 2071.10-2091.70
-  APOLLOHOSP   OR 9535.00-9595.50
-  CLOSED ABB          BUY 15 @ 7623.85 (09:30)  stop 7552.00  target 7731.65  -> TARGET 7731.65 (09:40)  net Rs 1,528.76
-  CLOSED SIEMENS      BUY 30 @ 3942.10 (09:30)  stop 3868.60  target 4052.35  -> TARGET 4052.35 (10:00)  net Rs 3,217.39
-  CLOSED ZYDUSLIFE    BUY 95 @ 1271.75 (10:15)  stop 1253.25  target 1299.50  -> TARGET 1299.50 (11:45)  net Rs 2,545.43
-  index today: SENSEX
-  NIFTY        first 1-min candle 25513.75-25596.20
   SENSEX       first 1-min candle 83031.27-83407.57
   EMA9_21  #1 BUY 100 SENSEX 83400 CE @ prem 764.49 (index 83351.33, SL 83321.33, 11:00)  100 STOP @ 83321.33 (prem 744.33)  net Rs -2,240.58
   EMA9_21  #2 BUY 140 SENSEX 83300 CE @ prem 800.30 (index 83330.24, SL 83255.67, 11:20)  140 EMA9_CLOSE @ 83276.40 (prem 768.11)  net Rs -4,810.78
@@ -272,6 +161,117 @@ PAPER 2026-12-17  indices NIFTY, SENSEX  watchlist ABB, ZYDUSLIFE, SIEMENS, SUNP
   EMA9_21:SENSEX: done for the day: 2 losing trades
   SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
 --- tick 2026-12-17 15:16 IST
+PAPER 2026-12-17  indices NIFTY, SENSEX  watchlist ABB, ZYDUSLIFE, SIEMENS, SUNPHARMA, APOLLOHOSP
+  ABB          OR 7509.00-7595.00
+  ZYDUSLIFE    OR 1242.80-1263.70
+  SIEMENS      OR 3814.40-3922.80
+  SUNPHARMA    OR 2071.10-2091.70
+  APOLLOHOSP   OR 9535.00-9595.50
+  CLOSED ABB          BUY 15 @ 7623.85 (09:30)  stop 7552.00  target 7731.65  -> TARGET 7731.65 (09:40)  net Rs 1,528.76
+  CLOSED SIEMENS      BUY 30 @ 3942.10 (09:30)  stop 3868.60  target 4052.35  -> TARGET 4052.35 (10:00)  net Rs 3,217.39
+  CLOSED ZYDUSLIFE    BUY 95 @ 1271.75 (10:15)  stop 1253.25  target 1299.50  -> TARGET 1299.50 (11:45)  net Rs 2,545.43
+  index today: SENSEX
+  NIFTY        first 1-min candle 25513.75-25596.20
+  SENSEX       first 1-min candle 83031.27-83407.57
+  EMA9_21  #1 BUY 100 SENSEX 83400 CE @ prem 764.49 (index 83351.33, SL 83321.33, 11:00)  100 STOP @ 83321.33 (prem 744.33)  net Rs -2,240.58
+  EMA9_21  #2 BUY 140 SENSEX 83300 CE @ prem 800.30 (index 83330.24, SL 83255.67, 11:20)  140 EMA9_CLOSE @ 83276.40 (prem 768.11)  net Rs -4,810.78
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Thu) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Thu) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: done for the day: 2 losing trades
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+history NIFTY 5m: +1 bars
+history SENSEX 5m: +2 bars
+history INDIAVIX 5m: +1 bars
+history NIFTY 1m: +5 bars
+history SENSEX 1m: +6 bars
+history INDIAVIX 1m: +5 bars
+--- tick 2026-12-17 15:17 IST
+PAPER 2026-12-17  indices NIFTY, SENSEX  watchlist ABB, ZYDUSLIFE, SIEMENS, SUNPHARMA, APOLLOHOSP
+  ABB          OR 7509.00-7595.00
+  ZYDUSLIFE    OR 1242.80-1263.70
+  SIEMENS      OR 3814.40-3922.80
+  SUNPHARMA    OR 2071.10-2091.70
+  APOLLOHOSP   OR 9535.00-9595.50
+  CLOSED ABB          BUY 15 @ 7623.85 (09:30)  stop 7552.00  target 7731.65  -> TARGET 7731.65 (09:40)  net Rs 1,528.76
+  CLOSED SIEMENS      BUY 30 @ 3942.10 (09:30)  stop 3868.60  target 4052.35  -> TARGET 4052.35 (10:00)  net Rs 3,217.39
+  CLOSED ZYDUSLIFE    BUY 95 @ 1271.75 (10:15)  stop 1253.25  target 1299.50  -> TARGET 1299.50 (11:45)  net Rs 2,545.43
+  index today: SENSEX
+  NIFTY        first 1-min candle 25513.75-25596.20
+  SENSEX       first 1-min candle 83031.27-83407.57
+  EMA9_21  #1 BUY 100 SENSEX 83400 CE @ prem 764.49 (index 83351.33, SL 83321.33, 11:00)  100 STOP @ 83321.33 (prem 744.33)  net Rs -2,240.58
+  EMA9_21  #2 BUY 140 SENSEX 83300 CE @ prem 800.30 (index 83330.24, SL 83255.67, 11:20)  140 EMA9_CLOSE @ 83276.40 (prem 768.11)  net Rs -4,810.78
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Thu) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Thu) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: done for the day: 2 losing trades
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-17 15:18 IST
+PAPER 2026-12-17  indices NIFTY, SENSEX  watchlist ABB, ZYDUSLIFE, SIEMENS, SUNPHARMA, APOLLOHOSP
+  ABB          OR 7509.00-7595.00
+  ZYDUSLIFE    OR 1242.80-1263.70
+  SIEMENS      OR 3814.40-3922.80
+  SUNPHARMA    OR 2071.10-2091.70
+  APOLLOHOSP   OR 9535.00-9595.50
+  CLOSED ABB          BUY 15 @ 7623.85 (09:30)  stop 7552.00  target 7731.65  -> TARGET 7731.65 (09:40)  net Rs 1,528.76
+  CLOSED SIEMENS      BUY 30 @ 3942.10 (09:30)  stop 3868.60  target 4052.35  -> TARGET 4052.35 (10:00)  net Rs 3,217.39
+  CLOSED ZYDUSLIFE    BUY 95 @ 1271.75 (10:15)  stop 1253.25  target 1299.50  -> TARGET 1299.50 (11:45)  net Rs 2,545.43
+  index today: SENSEX
+  NIFTY        first 1-min candle 25513.75-25596.20
+  SENSEX       first 1-min candle 83031.27-83407.57
+  EMA9_21  #1 BUY 100 SENSEX 83400 CE @ prem 764.49 (index 83351.33, SL 83321.33, 11:00)  100 STOP @ 83321.33 (prem 744.33)  net Rs -2,240.58
+  EMA9_21  #2 BUY 140 SENSEX 83300 CE @ prem 800.30 (index 83330.24, SL 83255.67, 11:20)  140 EMA9_CLOSE @ 83276.40 (prem 768.11)  net Rs -4,810.78
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Thu) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Thu) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: done for the day: 2 losing trades
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-17 15:19 IST
+PAPER 2026-12-17  indices NIFTY, SENSEX  watchlist ABB, ZYDUSLIFE, SIEMENS, SUNPHARMA, APOLLOHOSP
+  ABB          OR 7509.00-7595.00
+  ZYDUSLIFE    OR 1242.80-1263.70
+  SIEMENS      OR 3814.40-3922.80
+  SUNPHARMA    OR 2071.10-2091.70
+  APOLLOHOSP   OR 9535.00-9595.50
+  CLOSED ABB          BUY 15 @ 7623.85 (09:30)  stop 7552.00  target 7731.65  -> TARGET 7731.65 (09:40)  net Rs 1,528.76
+  CLOSED SIEMENS      BUY 30 @ 3942.10 (09:30)  stop 3868.60  target 4052.35  -> TARGET 4052.35 (10:00)  net Rs 3,217.39
+  CLOSED ZYDUSLIFE    BUY 95 @ 1271.75 (10:15)  stop 1253.25  target 1299.50  -> TARGET 1299.50 (11:45)  net Rs 2,545.43
+  index today: SENSEX
+  NIFTY        first 1-min candle 25513.75-25596.20
+  SENSEX       first 1-min candle 83031.27-83407.57
+  EMA9_21  #1 BUY 100 SENSEX 83400 CE @ prem 764.49 (index 83351.33, SL 83321.33, 11:00)  100 STOP @ 83321.33 (prem 744.33)  net Rs -2,240.58
+  EMA9_21  #2 BUY 140 SENSEX 83300 CE @ prem 800.30 (index 83330.24, SL 83255.67, 11:20)  140 EMA9_CLOSE @ 83276.40 (prem 768.11)  net Rs -4,810.78
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Thu) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Thu) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: done for the day: 2 losing trades
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-17 15:20 IST
+PAPER 2026-12-17  indices NIFTY, SENSEX  watchlist ABB, ZYDUSLIFE, SIEMENS, SUNPHARMA, APOLLOHOSP
+  ABB          OR 7509.00-7595.00
+  ZYDUSLIFE    OR 1242.80-1263.70
+  SIEMENS      OR 3814.40-3922.80
+  SUNPHARMA    OR 2071.10-2091.70
+  APOLLOHOSP   OR 9535.00-9595.50
+  CLOSED ABB          BUY 15 @ 7623.85 (09:30)  stop 7552.00  target 7731.65  -> TARGET 7731.65 (09:40)  net Rs 1,528.76
+  CLOSED SIEMENS      BUY 30 @ 3942.10 (09:30)  stop 3868.60  target 4052.35  -> TARGET 4052.35 (10:00)  net Rs 3,217.39
+  CLOSED ZYDUSLIFE    BUY 95 @ 1271.75 (10:15)  stop 1253.25  target 1299.50  -> TARGET 1299.50 (11:45)  net Rs 2,545.43
+  index today: SENSEX
+  NIFTY        first 1-min candle 25513.75-25596.20
+  SENSEX       first 1-min candle 83031.27-83407.57
+  EMA9_21  #1 BUY 100 SENSEX 83400 CE @ prem 764.49 (index 83351.33, SL 83321.33, 11:00)  100 STOP @ 83321.33 (prem 744.33)  net Rs -2,240.58
+  EMA9_21  #2 BUY 140 SENSEX 83300 CE @ prem 800.30 (index 83330.24, SL 83255.67, 11:20)  140 EMA9_CLOSE @ 83276.40 (prem 768.11)  net Rs -4,810.78
+  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Thu) is SENSEX EMA9_21
+  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
+  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Thu) is SENSEX EMA9_21
+  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
+  EMA9_21:SENSEX: done for the day: 2 losing trades
+  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
+--- tick 2026-12-17 15:21 IST
 PAPER 2026-12-17  indices NIFTY, SENSEX  watchlist ABB, ZYDUSLIFE, SIEMENS, SUNPHARMA, APOLLOHOSP
   ABB          OR 7509.00-7595.00
   ZYDUSLIFE    OR 1242.80-1263.70
