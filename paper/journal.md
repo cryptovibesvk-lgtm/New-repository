@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 487,282.82** (-2.54%), 56 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 497,581.37** (-0.48%), 41 trades  
-All closed trades: 97  |  wins 33 (34%)  |  avg R -0.07  |  charges Rs 11,012.96  
-Exits: target 15, stop 35, 15:15 square-off 15
+Stocks book: Rs 500,000 -> **Rs 494,574.40** (-1.09%), 59 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 490,530.01** (-1.89%), 43 trades  
+All closed trades: 102  |  wins 36 (35%)  |  avg R -0.04  |  charges Rs 11,810.89  
+Exits: target 18, stop 36, 15:15 square-off 15
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -104,5 +104,10 @@ Exits: target 15, stop 35, 15:15 square-off 15
 | 2026-12-16 | LT | 28 | 4355.70 @ 11:25 | 4305.20 @ 13:30 | STOP | -1,504.07 | -1.04 |
 | 2026-12-16 | EMA9_21 SENSEX 83700 CE | 100 | 390.36 @ 13:20 | 100 EMA9_CLOSE 385.35 | EMA9_CLOSE | -639.78 | -0.38 |
 | 2026-12-16 | EMA9_21 SENSEX 83700 CE | 140 | 391.55 @ 13:24 | 140 EMA9_CLOSE 385.89 | EMA9_CLOSE | -968.04 | -0.41 |
+| 2026-12-17 | ABB | 15 | 7623.85 @ 09:30 | 7731.65 @ 09:40 | TARGET | 1,528.76 | +1.31 |
+| 2026-12-17 | SIEMENS | 30 | 3942.10 @ 09:30 | 4052.35 @ 10:00 | TARGET | 3,217.39 | +1.40 |
+| 2026-12-17 | ZYDUSLIFE | 95 | 1271.75 @ 10:15 | 1299.50 @ 11:45 | TARGET | 2,545.43 | +1.38 |
+| 2026-12-17 | EMA9_21 SENSEX 83400 CE | 100 | 764.49 @ 11:00 | 100 STOP 744.33 | STOP | -2,240.58 | -1.29 |
+| 2026-12-17 | EMA9_21 SENSEX 83300 CE | 140 | 800.30 @ 11:20 | 140 EMA9_CLOSE 768.11 | EMA9_CLOSE | -4,810.78 | -0.83 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
