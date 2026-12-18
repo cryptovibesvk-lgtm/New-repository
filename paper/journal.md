@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 494,574.40** (-1.09%), 59 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 490,530.01** (-1.89%), 43 trades  
-All closed trades: 102  |  wins 36 (35%)  |  avg R -0.04  |  charges Rs 11,810.89  
-Exits: target 18, stop 36, 15:15 square-off 15
+Stocks book: Rs 500,000 -> **Rs 498,658.79** (-0.27%), 62 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 487,908.26** (-2.42%), 45 trades  
+All closed trades: 107  |  wins 39 (36%)  |  avg R -0.02  |  charges Rs 12,345.55  
+Exits: target 21, stop 37, 15:15 square-off 15
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -109,5 +109,10 @@ Exits: target 18, stop 36, 15:15 square-off 15
 | 2026-12-17 | ZYDUSLIFE | 95 | 1271.75 @ 10:15 | 1299.50 @ 11:45 | TARGET | 2,545.43 | +1.38 |
 | 2026-12-17 | EMA9_21 SENSEX 83400 CE | 100 | 764.49 @ 11:00 | 100 STOP 744.33 | STOP | -2,240.58 | -1.29 |
 | 2026-12-17 | EMA9_21 SENSEX 83300 CE | 140 | 800.30 @ 11:20 | 140 EMA9_CLOSE 768.11 | EMA9_CLOSE | -4,810.78 | -0.83 |
+| 2026-12-18 | CIPLA | 80 | 1527.40 @ 09:30 | 1538.05 @ 10:55 | TARGET | 761.20 | +1.16 |
+| 2026-12-18 | SUNPHARMA | 59 | 2089.35 @ 09:35 | 2106.10 @ 09:45 | TARGET | 897.03 | +1.20 |
+| 2026-12-18 | BSE | 29 | 4190.20 @ 10:10 | 4277.00 @ 13:15 | TARGET | 2,426.16 | +1.37 |
+| 2026-12-18 | ORB1 NIFTY 25550 PE | 195 | 142.18 @ 09:18 | 195 STOP 132.36 | STOP | -2,024.16 | -1.11 |
+| 2026-12-18 | ORB1 NIFTY 25550 PE | 325 | 137.56 @ 09:31 | 325 BREAKEVEN_STOP 136.19 | BREAKEVEN_STOP | -597.59 | -0.20 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
