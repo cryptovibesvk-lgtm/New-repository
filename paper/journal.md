@@ -1,8 +1,8 @@
 # Paper trading journal (virtual money)
 
 Stocks book: Rs 500,000 -> **Rs 498,658.79** (-0.27%), 62 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 487,844.04** (-2.43%), 45 trades  
-All closed trades: 107  |  wins 39 (36%)  |  avg R -0.02  |  charges Rs 12,345.42  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 487,908.26** (-2.42%), 45 trades  
+All closed trades: 107  |  wins 39 (36%)  |  avg R -0.02  |  charges Rs 12,345.55  
 Exits: target 21, stop 37, 15:15 square-off 15
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
@@ -112,7 +112,7 @@ Exits: target 21, stop 37, 15:15 square-off 15
 | 2026-12-18 | CIPLA | 80 | 1527.40 @ 09:30 | 1538.05 @ 10:55 | TARGET | 761.20 | +1.16 |
 | 2026-12-18 | SUNPHARMA | 59 | 2089.35 @ 09:35 | 2106.10 @ 09:45 | TARGET | 897.03 | +1.20 |
 | 2026-12-18 | BSE | 29 | 4190.20 @ 10:10 | 4277.00 @ 13:15 | TARGET | 2,426.16 | +1.37 |
-| 2026-12-18 | ORB1 NIFTY 25550 PE | 195 | 142.18 @ 09:18 | 195 STOP 132.03 | STOP | -2,088.38 | -1.14 |
+| 2026-12-18 | ORB1 NIFTY 25550 PE | 195 | 142.18 @ 09:18 | 195 STOP 132.36 | STOP | -2,024.16 | -1.11 |
 | 2026-12-18 | ORB1 NIFTY 25550 PE | 325 | 137.56 @ 09:31 | 325 BREAKEVEN_STOP 136.19 | BREAKEVEN_STOP | -597.59 | -0.20 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
