@@ -1,9 +1,3 @@
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
---- tick 2026-12-18 15:35 IST
-PAPER 2026-12-18  indices NIFTY, SENSEX  watchlist BSE, SUNPHARMA, ETERNAL, BOSCHLTD, CIPLA
-  BSE          OR 4079.80-4184.90
-  SUNPHARMA    OR 2070.20-2086.20
-  ETERNAL      OR 407.90-412.60
   BOSCHLTD     OR 57350.00-57950.00
   CIPLA        OR 1517.40-1523.20
   CLOSED CIPLA        BUY 80 @ 1527.40 (09:30)  stop 1520.30  target 1538.05  -> TARGET 1538.05 (10:55)  net Rs 761.20
@@ -292,6 +286,12 @@ history NIFTY 1m: +0 bars
 history SENSEX 1m: +0 bars
 history INDIAVIX 1m: +0 bars
 --- tick 2026-12-22 01:17 IST
+history NIFTY 5m: +0 bars
+history SENSEX 5m: +0 bars
+history INDIAVIX 5m: +0 bars
+history NIFTY 1m: +0 bars
+history SENSEX 1m: +0 bars
+history INDIAVIX 1m: +0 bars
 history NIFTY 5m: +0 bars
 history SENSEX 5m: +0 bars
 history INDIAVIX 5m: +0 bars
