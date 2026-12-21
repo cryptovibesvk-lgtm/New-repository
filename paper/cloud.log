@@ -1,10 +1,3 @@
-  ORB1     #1 BUY 195 NIFTY 25550 PE @ prem 142.18 (index 25566.75, SL 25586.75, 09:18)  195 STOP @ 25586.75 (prem 132.36)  net Rs -2,024.16
-  ORB1     #2 BUY 325 NIFTY 25550 PE @ prem 137.56 (index 25574.40, SL 25594.40, 09:31)  325 BREAKEVEN_STOP @ 25574.40 (prem 136.19)  net Rs -597.59
-  ORB1:NIFTY: done for the day: 2 losing trades
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Fri) is NIFTY ORB1
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: SENSEX EMA9_21 runs on Wed/Thu only - today (Fri) is NIFTY ORB1
   SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
 --- tick 2026-12-18 15:35 IST
 PAPER 2026-12-18  indices NIFTY, SENSEX  watchlist BSE, SUNPHARMA, ETERNAL, BOSCHLTD, CIPLA
@@ -292,6 +285,13 @@ history INDIAVIX 5m: +75 bars
 history NIFTY 1m: +375 bars
 history SENSEX 1m: +375 bars
 history INDIAVIX 1m: +375 bars
+history NIFTY 5m: +0 bars
+history SENSEX 5m: +0 bars
+history INDIAVIX 5m: +0 bars
+history NIFTY 1m: +0 bars
+history SENSEX 1m: +0 bars
+history INDIAVIX 1m: +0 bars
+--- tick 2026-12-22 01:17 IST
 history NIFTY 5m: +0 bars
 history SENSEX 5m: +0 bars
 history INDIAVIX 5m: +0 bars
