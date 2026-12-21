@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 498,658.79** (-0.27%), 62 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 487,908.26** (-2.42%), 45 trades  
-All closed trades: 107  |  wins 39 (36%)  |  avg R -0.02  |  charges Rs 12,345.55  
-Exits: target 21, stop 37, 15:15 square-off 15
+Stocks book: Rs 500,000 -> **Rs 502,555.35** (+0.51%), 65 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 482,712.25** (-3.46%), 47 trades  
+All closed trades: 112  |  wins 42 (38%)  |  avg R -0.00  |  charges Rs 12,844.45  
+Exits: target 24, stop 39, 15:15 square-off 15
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -114,5 +114,10 @@ Exits: target 21, stop 37, 15:15 square-off 15
 | 2026-12-18 | BSE | 29 | 4190.20 @ 10:10 | 4277.00 @ 13:15 | TARGET | 2,426.16 | +1.37 |
 | 2026-12-18 | ORB1 NIFTY 25550 PE | 195 | 142.18 @ 09:18 | 195 STOP 132.36 | STOP | -2,024.16 | -1.11 |
 | 2026-12-18 | ORB1 NIFTY 25550 PE | 325 | 137.56 @ 09:31 | 325 BREAKEVEN_STOP 136.19 | BREAKEVEN_STOP | -597.59 | -0.20 |
+| 2026-12-21 | HDFCAMC | 46 | 2707.10 @ 09:30 | 2729.70 @ 09:50 | TARGET | 947.92 | +1.21 |
+| 2026-12-21 | MAZDOCK | 65 | 1906.00 @ 09:40 | 1936.85 @ 10:45 | TARGET | 1,913.52 | +1.34 |
+| 2026-12-21 | TITAN | 26 | 4678.25 @ 09:40 | 4721.55 @ 14:15 | TARGET | 1,035.12 | +1.23 |
+| 2026-12-21 | ORB1 NIFTY 25600 PE | 195 | 117.65 @ 09:17 | 195 STOP 107.79 | STOP | -2,020.60 | -1.09 |
+| 2026-12-21 | ORB1 NIFTY 25600 PE | 325 | 111.04 @ 09:19 | 325 STOP 101.66 | STOP | -3,175.41 | -1.07 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
