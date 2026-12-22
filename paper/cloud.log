@@ -20,38 +20,6 @@ Traceback (most recent call last):
     f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
                                         ^^^^^^^^^^^^^^^^^^^^^^^
 TypeError: unsupported format string passed to NoneType.__format__
-history NIFTY 5m: +75 bars
-history SENSEX 5m: +72 bars
-history INDIAVIX 5m: +75 bars
-history NIFTY 1m: +375 bars
-history SENSEX 1m: +360 bars
-history INDIAVIX 1m: +375 bars
---- tick 2026-12-22 15:31 IST
-PAPER 2026-12-22  indices NIFTY, SENSEX  watchlist DIVISLAB, ZYDUSLIFE, BANKBARODA, IOC, JIOFIN
-  DIVISLAB     OR 12612.00-12808.00
-  ZYDUSLIFE    OR 1319.20-1329.20
-  BANKBARODA   OR 286.75-289.20
-  IOC          OR 142.81-143.80
-  JIOFIN       OR 203.50-205.26
-  CLOSED IOC          BUY 872 @ 143.95 (09:30)  stop 143.30  target 144.95  -> SQUARE_OFF_15:15 144.75 (15:15)  net Rs 605.66
-  CLOSED DIVISLAB     BUY 9 @ 12825.45 (13:00)  stop 12710.00  target 12998.65  -> SQUARE_OFF_15:15 12878.55 (15:15)  net Rs 389.61
-  CLOSED ZYDUSLIFE    BUY 94 @ 1332.90 (14:10)  stop 1324.20  target 1345.95  -> SQUARE_OFF_15:15 1332.40 (15:15)  net Rs -138.65
-  index today: NIFTY
-  NIFTY        first 1-min candle 25536.80-25609.05
-  SENSEX       first 1-min candle 83131.71-83366.96
-Traceback (most recent call last):
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
-    main()
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
-    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
-    cmd_update(args)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
-    print_day(day.isoformat(), rec)
-  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
-    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
-                                        ^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: unsupported format string passed to NoneType.__format__
 --- tick 2026-12-22 15:32 IST
 PAPER 2026-12-22  indices NIFTY, SENSEX  watchlist DIVISLAB, ZYDUSLIFE, BANKBARODA, IOC, JIOFIN
   DIVISLAB     OR 12612.00-12808.00
@@ -297,4 +265,36 @@ history SENSEX 5m: +0 bars
 history INDIAVIX 5m: +0 bars
 history NIFTY 1m: +0 bars
 history SENSEX 1m: +4 bars
+history INDIAVIX 1m: +0 bars
+--- tick 2026-12-22 23:01 IST
+PAPER 2026-12-22  indices NIFTY, SENSEX  watchlist DIVISLAB, ZYDUSLIFE, BANKBARODA, IOC, JIOFIN
+  DIVISLAB     OR 12612.00-12808.00
+  ZYDUSLIFE    OR 1319.20-1329.20
+  BANKBARODA   OR 286.75-289.20
+  IOC          OR 142.81-143.80
+  JIOFIN       OR 203.50-205.26
+  CLOSED IOC          BUY 872 @ 143.95 (09:30)  stop 143.30  target 144.95  -> SQUARE_OFF_15:15 144.75 (15:15)  net Rs 605.66
+  CLOSED DIVISLAB     BUY 9 @ 12825.45 (13:00)  stop 12710.00  target 12998.65  -> SQUARE_OFF_15:15 12878.55 (15:15)  net Rs 389.61
+  CLOSED ZYDUSLIFE    BUY 94 @ 1332.90 (14:10)  stop 1324.20  target 1345.95  -> SQUARE_OFF_15:15 1332.40 (15:15)  net Rs -138.65
+  index today: NIFTY
+  NIFTY        first 1-min candle 25536.80-25609.05
+  SENSEX       first 1-min candle 83131.71-83366.96
+Traceback (most recent call last):
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 564, in <module>
+    main()
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 559, in main
+    {"premarket": cmd_premarket, "update": cmd_update, "run": cmd_run, "report": cmd_report,
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 508, in cmd_tick
+    cmd_update(args)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 338, in cmd_update
+    print_day(day.isoformat(), rec)
+  File "/home/runner/work/New-repository/New-repository/paper.py", line 367, in print_day
+    f"(index {t['entry_index']:.2f}, SL {t['initial_stop']:.2f}, {t['entry_time'][11:16]})  {legs}  {tail}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+history NIFTY 5m: +0 bars
+history SENSEX 5m: +1 bars
+history INDIAVIX 5m: +0 bars
+history NIFTY 1m: +0 bars
+history SENSEX 1m: +5 bars
 history INDIAVIX 1m: +0 bars
