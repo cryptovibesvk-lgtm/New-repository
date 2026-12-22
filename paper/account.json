@@ -6966,6 +6966,393 @@
       },
       "updated_at": "2026-12-21T15:53:00+05:30",
       "final": true
+    },
+    "2026-12-22": {
+      "watchlist": [
+        "DIVISLAB",
+        "ZYDUSLIFE",
+        "BANKBARODA",
+        "IOC",
+        "JIOFIN"
+      ],
+      "scanned_at": "2026-12-22T15:30:10+05:30",
+      "ranges": {
+        "DIVISLAB": {
+          "or_high": 12808.0,
+          "or_low": 12612.0,
+          "or_mid": 12710.0
+        },
+        "ZYDUSLIFE": {
+          "or_high": 1329.2,
+          "or_low": 1319.2,
+          "or_mid": 1324.2
+        },
+        "BANKBARODA": {
+          "or_high": 289.2,
+          "or_low": 286.75,
+          "or_mid": 287.98
+        },
+        "IOC": {
+          "or_high": 143.8,
+          "or_low": 142.81,
+          "or_mid": 143.31
+        },
+        "JIOFIN": {
+          "or_high": 205.26,
+          "or_low": 203.5,
+          "or_mid": 204.38
+        }
+      },
+      "trades": [
+        {
+          "symbol": "IOC",
+          "status": "CLOSED",
+          "entry_time": "2026-12-22T09:30:00+05:30",
+          "entry": 143.95,
+          "stop": 143.3,
+          "target": 144.95,
+          "qty": 872,
+          "segment": "CASH",
+          "margin": 125524.4,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 658.37,
+          "or_high": 143.8,
+          "or_low": 142.81,
+          "or_mid": 143.31,
+          "gross_pnl": 697.6,
+          "charges": 91.94,
+          "net_pnl": 605.66,
+          "exit": 144.75,
+          "exit_time": "2026-12-22T15:15:00+05:30",
+          "exit_reason": "SQUARE_OFF_15:15",
+          "r_multiple": 0.92
+        },
+        {
+          "symbol": "DIVISLAB",
+          "status": "CLOSED",
+          "entry_time": "2026-12-22T13:00:00+05:30",
+          "entry": 12825.45,
+          "stop": 12710.0,
+          "target": 12998.65,
+          "qty": 9,
+          "segment": "CASH",
+          "margin": 115429.05,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 1126.91,
+          "or_high": 12808.0,
+          "or_low": 12612.0,
+          "or_mid": 12710.0,
+          "gross_pnl": 477.9,
+          "charges": 88.29,
+          "net_pnl": 389.61,
+          "exit": 12878.55,
+          "exit_time": "2026-12-22T15:15:00+05:30",
+          "exit_reason": "SQUARE_OFF_15:15",
+          "r_multiple": 0.35
+        },
+        {
+          "symbol": "ZYDUSLIFE",
+          "status": "CLOSED",
+          "entry_time": "2026-12-22T14:10:00+05:30",
+          "entry": 1332.9,
+          "stop": 1324.2,
+          "target": 1345.95,
+          "qty": 94,
+          "segment": "CASH",
+          "margin": 125292.6,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 909.22,
+          "or_high": 1329.2,
+          "or_low": 1319.2,
+          "or_mid": 1324.2,
+          "gross_pnl": -47.0,
+          "charges": 91.65,
+          "net_pnl": -138.65,
+          "exit": 1332.4,
+          "exit_time": "2026-12-22T15:15:00+05:30",
+          "exit_reason": "SQUARE_OFF_15:15",
+          "r_multiple": -0.15
+        }
+      ],
+      "notes": {},
+      "options": {
+        "levels": {
+          "NIFTY": {
+            "high": 25609.05,
+            "low": 25536.8
+          },
+          "SENSEX": {
+            "high": 83366.96,
+            "low": 83131.71
+          }
+        },
+        "trades": [
+          {
+            "strategy": "SELL_TIME",
+            "underlying": "NIFTY",
+            "side": "CE",
+            "action": "SELL",
+            "strike": 25650,
+            "expiry": "2026-12-22",
+            "symbol": "NIFTY 25650 CE",
+            "trade_no": 1,
+            "window": "OTM1 09:16-14:25",
+            "status": "CLOSED",
+            "why": "OTM1 09:16-14:25: sell OTM1 CE at 09:16, index 25606.10",
+            "entry_time": "2026-12-22T09:16:00+05:30",
+            "entry_index": 25606.1,
+            "entry_premium": 70.12,
+            "vix": 13.64,
+            "lot": 65,
+            "lots": 2,
+            "qty": 130,
+            "qty_open": 0,
+            "book_qty": 0,
+            "stop_index": null,
+            "initial_stop": null,
+            "sl_premium": 105.18,
+            "partial_done": false,
+            "protected": false,
+            "best_points": 0.0,
+            "stop_moves": [],
+            "risk_at_stop": 4557.88,
+            "legs": [
+              {
+                "time": "2026-12-22T11:49:00+05:30",
+                "qty": 130,
+                "lots": 2,
+                "index": 25366.0,
+                "premium": 3.13,
+                "reason": "PAIR_STOP_+50%"
+              }
+            ],
+            "gross_pnl": 8708.7,
+            "charges": 64.89,
+            "net_pnl": 8643.81,
+            "exit_time": "2026-12-22T11:49:00+05:30",
+            "exit_reason": "PAIR_STOP_+50%",
+            "exit_index": 25366.0,
+            "exit": 3.13,
+            "r_multiple": 1.9,
+            "entry": 70.12
+          },
+          {
+            "strategy": "SELL_TIME",
+            "underlying": "NIFTY",
+            "side": "PE",
+            "action": "SELL",
+            "strike": 25550,
+            "expiry": "2026-12-22",
+            "symbol": "NIFTY 25550 PE",
+            "trade_no": 1,
+            "window": "OTM1 09:16-14:25",
+            "status": "CLOSED",
+            "why": "OTM1 09:16-14:25: sell OTM1 PE at 09:16, index 25606.10",
+            "entry_time": "2026-12-22T09:16:00+05:30",
+            "entry_index": 25606.1,
+            "entry_premium": 59.58,
+            "vix": 13.64,
+            "lot": 65,
+            "lots": 2,
+            "qty": 130,
+            "qty_open": 0,
+            "book_qty": 0,
+            "stop_index": null,
+            "initial_stop": null,
+            "sl_premium": 89.37,
+            "partial_done": false,
+            "protected": false,
+            "best_points": 0.0,
+            "stop_moves": [],
+            "risk_at_stop": 3872.69,
+            "legs": [
+              {
+                "time": "2026-12-22T11:49:00+05:30",
+                "qty": 130,
+                "lots": 2,
+                "index": 25366.0,
+                "premium": 192.24,
+                "reason": "PAIR_STOP_+50%"
+              }
+            ],
+            "gross_pnl": -17245.8,
+            "charges": 73.33,
+            "net_pnl": -17319.13,
+            "exit_time": "2026-12-22T11:49:00+05:30",
+            "exit_reason": "PAIR_STOP_+50%",
+            "exit_index": 25366.0,
+            "exit": 192.24,
+            "r_multiple": -4.47,
+            "entry": 59.58
+          },
+          {
+            "strategy": "SELL_TIME",
+            "underlying": "NIFTY",
+            "side": "CE",
+            "action": "SELL",
+            "strike": 25400,
+            "expiry": "2026-12-22",
+            "symbol": "NIFTY 25400 CE",
+            "trade_no": 2,
+            "window": "ATM 14:30-15:15",
+            "status": "CLOSED",
+            "why": "ATM 14:30-15:15: sell ATM CE at 14:30, index 25381.60",
+            "entry_time": "2026-12-22T14:30:00+05:30",
+            "entry_index": 25381.6,
+            "entry_premium": 26.2,
+            "vix": 13.42,
+            "lot": 65,
+            "lots": 2,
+            "qty": 130,
+            "qty_open": 0,
+            "book_qty": 0,
+            "stop_index": null,
+            "initial_stop": null,
+            "sl_premium": 39.3,
+            "partial_done": false,
+            "protected": false,
+            "best_points": 0.0,
+            "stop_moves": [],
+            "risk_at_stop": 1703.09,
+            "legs": [
+              {
+                "time": "2026-12-22T15:15:00+05:30",
+                "qty": 130,
+                "lots": 2,
+                "index": 25433.2,
+                "premium": 38.92,
+                "reason": "TIME_EXIT_15:15"
+              }
+            ],
+            "gross_pnl": -1653.6,
+            "charges": 56.02,
+            "net_pnl": -1709.62,
+            "exit_time": "2026-12-22T15:15:00+05:30",
+            "exit_reason": "TIME_EXIT_15:15",
+            "exit_index": 25433.2,
+            "exit": 38.92,
+            "r_multiple": -1.0,
+            "entry": 26.2
+          },
+          {
+            "strategy": "SELL_TIME",
+            "underlying": "NIFTY",
+            "side": "PE",
+            "action": "SELL",
+            "strike": 25400,
+            "expiry": "2026-12-22",
+            "symbol": "NIFTY 25400 PE",
+            "trade_no": 2,
+            "window": "ATM 14:30-15:15",
+            "status": "CLOSED",
+            "why": "ATM 14:30-15:15: sell ATM PE at 14:30, index 25381.60",
+            "entry_time": "2026-12-22T14:30:00+05:30",
+            "entry_index": 25381.6,
+            "entry_premium": 43.51,
+            "vix": 13.42,
+            "lot": 65,
+            "lots": 2,
+            "qty": 130,
+            "qty_open": 0,
+            "book_qty": 0,
+            "stop_index": null,
+            "initial_stop": null,
+            "sl_premium": 65.27,
+            "partial_done": false,
+            "protected": false,
+            "best_points": 0.0,
+            "stop_moves": [],
+            "risk_at_stop": 2828.16,
+            "legs": [
+              {
+                "time": "2026-12-22T15:15:00+05:30",
+                "qty": 130,
+                "lots": 2,
+                "index": 25433.2,
+                "premium": 5.37,
+                "reason": "TIME_EXIT_15:15"
+              }
+            ],
+            "gross_pnl": 4958.2,
+            "charges": 58.37,
+            "net_pnl": 4899.83,
+            "exit_time": "2026-12-22T15:15:00+05:30",
+            "exit_reason": "TIME_EXIT_15:15",
+            "exit_index": 25433.2,
+            "exit": 5.37,
+            "r_multiple": 1.73,
+            "entry": 43.51
+          }
+        ],
+        "notes": {},
+        "status": {
+          "ORB1:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "NIFTY ORB1 runs on Mon/Fri only - today (Tue) is NIFTY SELL_TIME",
+            "active": true,
+            "net": 0
+          },
+          "EMA9_21:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "NIFTY EMA9_21 is not in the schedule",
+            "active": true,
+            "net": 0
+          },
+          "SELL_TIME:NIFTY": {
+            "trades": 4,
+            "done": true,
+            "note": "",
+            "active": true,
+            "net": -5485.11
+          },
+          "ORB1:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "SENSEX ORB1 is not in the schedule",
+            "active": false,
+            "net": 0
+          },
+          "EMA9_21:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "SENSEX EMA9_21 runs on Wed/Thu only - today (Tue) is NIFTY SELL_TIME",
+            "active": false,
+            "net": 0
+          },
+          "SELL_TIME:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "SENSEX SELL_TIME is not in the schedule",
+            "active": false,
+            "net": 0
+          }
+        },
+        "ema": {
+          "NIFTY": {
+            "ema9": 25424.02,
+            "ema21": 25400.39,
+            "setup": null
+          },
+          "SENSEX": {
+            "ema9": 82709.59,
+            "ema21": 82626.65,
+            "setup": null
+          }
+        },
+        "index_today": "NIFTY",
+        "strategy_today": "SELL_TIME",
+        "schedule": {
+          "Mon": "NIFTY ORB1",
+          "Tue": "NIFTY SELL_TIME",
+          "Wed": "SENSEX EMA9_21",
+          "Thu": "SENSEX EMA9_21",
+          "Fri": "NIFTY ORB1"
+        }
+      },
+      "updated_at": "2026-12-22T15:30:10+05:30",
+      "final": false
     }
   }
 }
