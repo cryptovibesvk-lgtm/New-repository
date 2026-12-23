@@ -7353,6 +7353,295 @@
       },
       "updated_at": "2026-12-22T23:01:07+05:30",
       "final": true
+    },
+    "2026-12-23": {
+      "watchlist": [
+        "BOSCHLTD",
+        "ETERNAL",
+        "SUNPHARMA",
+        "CIPLA",
+        "AMBUJACEM"
+      ],
+      "scanned_at": "2026-12-23T15:17:54+05:30",
+      "ranges": {
+        "BOSCHLTD": {
+          "or_high": 2900.0,
+          "or_low": 2770.0,
+          "or_mid": 2835.0
+        },
+        "ETERNAL": {
+          "or_high": 398.9,
+          "or_low": 396.0,
+          "or_mid": 397.45
+        },
+        "SUNPHARMA": {
+          "or_high": 2160.4,
+          "or_low": 2148.4,
+          "or_mid": 2154.4
+        },
+        "CIPLA": {
+          "or_high": 1532.4,
+          "or_low": 1513.0,
+          "or_mid": 1522.7
+        },
+        "AMBUJACEM": {
+          "or_high": 327.2,
+          "or_low": 322.1,
+          "or_mid": 324.65
+        }
+      },
+      "trades": [
+        {
+          "symbol": "AMBUJACEM",
+          "status": "CLOSED",
+          "entry_time": "2026-12-23T09:30:00+05:30",
+          "entry": 327.5,
+          "stop": 324.65,
+          "target": 331.8,
+          "qty": 384,
+          "segment": "CASH",
+          "margin": 125760.0,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 1185.91,
+          "or_high": 327.2,
+          "or_low": 322.1,
+          "or_mid": 324.65,
+          "gross_pnl": -1171.2,
+          "charges": 91.49,
+          "net_pnl": -1262.69,
+          "exit": 324.45,
+          "exit_time": "2026-12-23T10:25:00+05:30",
+          "exit_reason": "STOP",
+          "r_multiple": -1.06
+        },
+        {
+          "symbol": "CIPLA",
+          "status": "CLOSED",
+          "entry_time": "2026-12-23T09:35:00+05:30",
+          "entry": 1536.8,
+          "stop": 1522.7,
+          "target": 1557.95,
+          "qty": 81,
+          "segment": "CASH",
+          "margin": 124480.8,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 1233.14,
+          "or_high": 1532.4,
+          "or_low": 1513.0,
+          "or_mid": 1522.7,
+          "gross_pnl": 1713.15,
+          "charges": 91.86,
+          "net_pnl": 1621.29,
+          "exit": 1557.95,
+          "exit_time": "2026-12-23T14:40:00+05:30",
+          "exit_reason": "TARGET",
+          "r_multiple": 1.31
+        },
+        {
+          "symbol": "ETERNAL",
+          "status": "CLOSED",
+          "entry_time": "2026-12-23T09:45:00+05:30",
+          "entry": 399.85,
+          "stop": 397.45,
+          "target": 403.45,
+          "qty": 314,
+          "segment": "CASH",
+          "margin": 125552.9,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 845.13,
+          "or_high": 398.9,
+          "or_low": 396.0,
+          "or_mid": 397.45,
+          "gross_pnl": 1130.4,
+          "charges": 92.07,
+          "net_pnl": 1038.33,
+          "exit": 403.45,
+          "exit_time": "2026-12-23T10:35:00+05:30",
+          "exit_reason": "TARGET",
+          "r_multiple": 1.23
+        }
+      ],
+      "notes": {},
+      "options": {
+        "levels": {
+          "NIFTY": {
+            "high": 25415.5,
+            "low": 25354.9
+          },
+          "SENSEX": {
+            "high": 82779.0,
+            "low": 82504.36
+          }
+        },
+        "trades": [
+          {
+            "strategy": "EMA9_21",
+            "underlying": "SENSEX",
+            "side": "PE",
+            "strike": 82500,
+            "action": "BUY",
+            "expiry": "2026-12-24",
+            "symbol": "SENSEX 82500 PE",
+            "trade_no": 1,
+            "status": "CLOSED",
+            "why": "retest of 9 EMA 82511.9 after bearish cross, closed below",
+            "entry_time": "2026-12-23T11:05:00+05:30",
+            "entry_index": 82475.47,
+            "entry_premium": 356.01,
+            "vix": 13.33,
+            "lot": 20,
+            "lots": 5.0,
+            "qty": 100,
+            "qty_open": 0,
+            "book_qty": 60,
+            "stop_index": 82581.37,
+            "initial_stop": 82581.37,
+            "sl_premium": 305.42,
+            "partial_index": 82375.47,
+            "partial_done": false,
+            "protected": false,
+            "best_points": 2.09,
+            "stop_moves": [],
+            "risk_at_stop": 5058.95,
+            "legs": [
+              {
+                "time": "2026-12-23T11:20:00+05:30",
+                "qty": 100,
+                "lots": 5.0,
+                "index": 82532.08,
+                "premium": 322.69,
+                "reason": "EMA9_CLOSE"
+              }
+            ],
+            "gross_pnl": -3332.0,
+            "charges": 125.21,
+            "net_pnl": -3457.21,
+            "exit_time": "2026-12-23T11:20:00+05:30",
+            "exit_reason": "EMA9_CLOSE",
+            "exit_index": 82532.08,
+            "exit": 322.69,
+            "r_multiple": -0.68,
+            "entry": 356.01
+          },
+          {
+            "strategy": "EMA9_21",
+            "underlying": "SENSEX",
+            "side": "PE",
+            "strike": 82500,
+            "action": "BUY",
+            "expiry": "2026-12-24",
+            "symbol": "SENSEX 82500 PE",
+            "trade_no": 2,
+            "status": "CLOSED",
+            "why": "retest of 9 EMA 82505.0 after bearish cross, closed below",
+            "entry_time": "2026-12-23T11:30:00+05:30",
+            "entry_index": 82466.07,
+            "entry_premium": 353.58,
+            "vix": 13.31,
+            "lot": 20,
+            "lots": 7.0,
+            "qty": 140,
+            "qty_open": 0,
+            "book_qty": 100,
+            "stop_index": 82546.91,
+            "initial_stop": 82546.91,
+            "sl_premium": 313.96,
+            "partial_index": 82366.07,
+            "partial_done": false,
+            "protected": false,
+            "best_points": 0.0,
+            "stop_moves": [],
+            "risk_at_stop": 5546.96,
+            "legs": [
+              {
+                "time": "2026-12-23T11:35:00+05:30",
+                "qty": 140,
+                "lots": 7.0,
+                "index": 82546.91,
+                "premium": 311.55,
+                "reason": "STOP"
+              }
+            ],
+            "gross_pnl": -5884.2,
+            "charges": 153.26,
+            "net_pnl": -6037.46,
+            "exit_time": "2026-12-23T11:35:00+05:30",
+            "exit_reason": "STOP",
+            "exit_index": 82546.91,
+            "exit": 311.55,
+            "r_multiple": -1.09,
+            "entry": 353.58
+          }
+        ],
+        "notes": {},
+        "status": {
+          "ORB1:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21",
+            "active": false,
+            "net": 0
+          },
+          "EMA9_21:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "NIFTY EMA9_21 is not in the schedule",
+            "active": false,
+            "net": 0
+          },
+          "SELL_TIME:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21",
+            "active": false,
+            "net": 0
+          },
+          "ORB1:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "SENSEX ORB1 is not in the schedule",
+            "active": true,
+            "net": 0
+          },
+          "EMA9_21:SENSEX": {
+            "trades": 2,
+            "done": true,
+            "note": "done for the day: 2 losing trades",
+            "active": true,
+            "net": -9494.67
+          },
+          "SELL_TIME:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "SENSEX SELL_TIME is not in the schedule",
+            "active": true,
+            "net": 0
+          }
+        },
+        "ema": {
+          "NIFTY": {
+            "ema9": 25447.14,
+            "ema21": 25447.63,
+            "setup": null
+          },
+          "SENSEX": {
+            "ema9": 82862.91,
+            "ema21": 82851.79,
+            "setup": "CE"
+          }
+        },
+        "index_today": "SENSEX",
+        "strategy_today": "EMA9_21",
+        "schedule": {
+          "Mon": "NIFTY ORB1",
+          "Tue": "NIFTY SELL_TIME",
+          "Wed": "SENSEX EMA9_21",
+          "Thu": "SENSEX EMA9_21",
+          "Fri": "NIFTY ORB1"
+        }
+      },
+      "updated_at": "2026-12-23T15:17:54+05:30",
+      "final": false
     }
   }
 }
