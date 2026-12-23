@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 502,555.35** (+0.51%), 65 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 482,712.25** (-3.46%), 47 trades  
-All closed trades: 112  |  wins 42 (38%)  |  avg R -0.00  |  charges Rs 12,844.45  
-Exits: target 24, stop 39, 15:15 square-off 15
+Stocks book: Rs 500,000 -> **Rs 504,808.90** (+0.96%), 71 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 467,732.47** (-6.45%), 53 trades  
+All closed trades: 124  |  wins 48 (39%)  |  avg R -0.01  |  charges Rs 13,922.83  
+Exits: target 26, stop 41, 15:15 square-off 18
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -119,5 +119,17 @@ Exits: target 24, stop 39, 15:15 square-off 15
 | 2026-12-21 | TITAN | 26 | 4678.25 @ 09:40 | 4721.55 @ 14:15 | TARGET | 1,035.12 | +1.23 |
 | 2026-12-21 | ORB1 NIFTY 25600 PE | 195 | 117.65 @ 09:17 | 195 STOP 107.79 | STOP | -2,020.60 | -1.09 |
 | 2026-12-21 | ORB1 NIFTY 25600 PE | 325 | 111.04 @ 09:19 | 325 STOP 101.66 | STOP | -3,175.41 | -1.07 |
+| 2026-12-22 | IOC | 872 | 143.95 @ 09:30 | 144.75 @ 15:15 | SQUARE_OFF_15:15 | 605.66 | +0.92 |
+| 2026-12-22 | DIVISLAB | 9 | 12825.45 @ 13:00 | 12878.55 @ 15:15 | SQUARE_OFF_15:15 | 389.61 | +0.35 |
+| 2026-12-22 | ZYDUSLIFE | 94 | 1332.90 @ 14:10 | 1332.40 @ 15:15 | SQUARE_OFF_15:15 | -138.65 | -0.15 |
+| 2026-12-22 | SELL_TIME NIFTY 25650 CE | 130 | 70.12 @ 09:16 | 130 PAIR_STOP_+50% 3.13 | PAIR_STOP_+50% | 8,643.81 | +1.90 |
+| 2026-12-22 | SELL_TIME NIFTY 25550 PE | 130 | 59.58 @ 09:16 | 130 PAIR_STOP_+50% 192.24 | PAIR_STOP_+50% | -17,319.13 | -4.47 |
+| 2026-12-22 | SELL_TIME NIFTY 25400 CE | 130 | 26.20 @ 14:30 | 130 TIME_EXIT_15:15 38.92 | TIME_EXIT_15:15 | -1,709.62 | -1.00 |
+| 2026-12-22 | SELL_TIME NIFTY 25400 PE | 130 | 43.51 @ 14:30 | 130 TIME_EXIT_15:15 5.37 | TIME_EXIT_15:15 | 4,899.83 | +1.73 |
+| 2026-12-23 | AMBUJACEM | 384 | 327.50 @ 09:30 | 324.45 @ 10:25 | STOP | -1,262.69 | -1.06 |
+| 2026-12-23 | CIPLA | 81 | 1536.80 @ 09:35 | 1557.95 @ 14:40 | TARGET | 1,621.29 | +1.31 |
+| 2026-12-23 | ETERNAL | 314 | 399.85 @ 09:45 | 403.45 @ 10:35 | TARGET | 1,038.33 | +1.23 |
+| 2026-12-23 | EMA9_21 SENSEX 82500 PE | 100 | 356.01 @ 11:05 | 100 EMA9_CLOSE 322.69 | EMA9_CLOSE | -3,457.21 | -0.68 |
+| 2026-12-23 | EMA9_21 SENSEX 82500 PE | 140 | 353.58 @ 11:30 | 140 STOP 311.55 | STOP | -6,037.46 | -1.09 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
