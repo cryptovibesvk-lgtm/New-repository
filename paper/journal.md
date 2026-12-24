@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 504,808.90** (+0.96%), 71 trades  
+Stocks book: Rs 500,000 -> **Rs 501,307.21** (+0.26%), 74 trades  
 NIFTY + SENSEX options book: Rs 500,000 -> **Rs 467,732.47** (-6.45%), 53 trades  
-All closed trades: 124  |  wins 48 (39%)  |  avg R -0.01  |  charges Rs 13,922.83  
-Exits: target 26, stop 41, 15:15 square-off 18
+All closed trades: 127  |  wins 48 (38%)  |  avg R -0.03  |  charges Rs 14,197.02  
+Exits: target 26, stop 43, 15:15 square-off 19
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -131,5 +131,8 @@ Exits: target 26, stop 41, 15:15 square-off 18
 | 2026-12-23 | ETERNAL | 314 | 399.85 @ 09:45 | 403.45 @ 10:35 | TARGET | 1,038.33 | +1.23 |
 | 2026-12-23 | EMA9_21 SENSEX 82500 PE | 100 | 356.01 @ 11:05 | 100 EMA9_CLOSE 322.69 | EMA9_CLOSE | -3,457.21 | -0.68 |
 | 2026-12-23 | EMA9_21 SENSEX 82500 PE | 140 | 353.58 @ 11:30 | 140 STOP 311.55 | STOP | -6,037.46 | -1.09 |
+| 2026-12-24 | ADANIENT | 54 | 2321.00 @ 09:30 | 2274.20 @ 10:30 | STOP | -2,618.15 | -1.02 |
+| 2026-12-24 | HINDALCO | 137 | 920.55 @ 09:30 | 917.05 @ 10:00 | STOP | -571.31 | -1.14 |
+| 2026-12-24 | BAJAJ-AUTO | 12 | 10403.20 @ 11:50 | 10384.80 @ 15:15 | SQUARE_OFF_15:15 | -312.23 | -0.33 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
