@@ -7642,6 +7642,174 @@
       },
       "updated_at": "2026-12-23T22:43:09+05:30",
       "final": true
+    },
+    "2026-12-24": {
+      "watchlist": [
+        "BAJAJ-AUTO",
+        "ADANIENT",
+        "ADANIGREEN",
+        "ADANIENSOL",
+        "HINDALCO"
+      ],
+      "scanned_at": "2026-12-24T15:35:00+05:30",
+      "ranges": {
+        "BAJAJ-AUTO": {
+          "or_high": 10370.0,
+          "or_low": 10292.0,
+          "or_mid": 10331.0
+        },
+        "ADANIENT": {
+          "or_high": 2295.7,
+          "or_low": 2255.0,
+          "or_mid": 2275.35
+        },
+        "ADANIGREEN": {
+          "or_high": 1082.7,
+          "or_low": 1041.7,
+          "or_mid": 1062.2
+        },
+        "ADANIENSOL": {
+          "or_high": 1276.9,
+          "or_low": 1220.7,
+          "or_mid": 1248.8
+        },
+        "HINDALCO": {
+          "or_high": 920.0,
+          "or_low": 915.1,
+          "or_mid": 917.55
+        }
+      },
+      "trades": [
+        {
+          "symbol": "ADANIENT",
+          "status": "CLOSED",
+          "entry_time": "2026-12-24T09:30:00+05:30",
+          "entry": 2321.0,
+          "stop": 2275.35,
+          "target": 2389.5,
+          "qty": 54,
+          "segment": "CASH",
+          "margin": 125334.0,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 2556.06,
+          "or_high": 2295.7,
+          "or_low": 2255.0,
+          "or_mid": 2275.35,
+          "gross_pnl": -2527.2,
+          "charges": 90.95,
+          "net_pnl": -2618.15,
+          "exit": 2274.2,
+          "exit_time": "2026-12-24T10:30:00+05:30",
+          "exit_reason": "STOP",
+          "r_multiple": -1.02
+        },
+        {
+          "symbol": "HINDALCO",
+          "status": "CLOSED",
+          "entry_time": "2026-12-24T09:30:00+05:30",
+          "entry": 920.55,
+          "stop": 917.55,
+          "target": 925.05,
+          "qty": 137,
+          "segment": "CASH",
+          "margin": 126115.35,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 502.83,
+          "or_high": 920.0,
+          "or_low": 915.1,
+          "or_mid": 917.55,
+          "gross_pnl": -479.5,
+          "charges": 91.81,
+          "net_pnl": -571.31,
+          "exit": 917.05,
+          "exit_time": "2026-12-24T10:00:00+05:30",
+          "exit_reason": "STOP",
+          "r_multiple": -1.14
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "status": "CLOSED",
+          "entry_time": "2026-12-24T11:50:00+05:30",
+          "entry": 10403.2,
+          "stop": 10331.0,
+          "target": 10511.5,
+          "qty": 12,
+          "segment": "CASH",
+          "margin": 124838.4,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 957.64,
+          "or_high": 10370.0,
+          "or_low": 10292.0,
+          "or_mid": 10331.0,
+          "gross_pnl": -220.8,
+          "charges": 91.43,
+          "net_pnl": -312.23,
+          "exit": 10384.8,
+          "exit_time": "2026-12-24T15:15:00+05:30",
+          "exit_reason": "SQUARE_OFF_15:15",
+          "r_multiple": -0.33
+        }
+      ],
+      "notes": {
+        "ADANIENSOL": "09:30 skipped: opening range too wide (3.2%)",
+        "ADANIGREEN": "09:30 skipped: opening range too wide (3.0%)"
+      },
+      "options": {
+        "levels": {},
+        "trades": [],
+        "notes": {},
+        "status": {
+          "ORB1:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)",
+            "net": 0.0
+          },
+          "ORB1:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)",
+            "net": 0.0
+          },
+          "EMA9_21:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)",
+            "net": 0.0
+          },
+          "EMA9_21:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)",
+            "net": 0.0
+          },
+          "SELL_TIME:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)",
+            "net": 0.0
+          },
+          "SELL_TIME:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)",
+            "net": 0.0
+          }
+        },
+        "ema": {},
+        "paused": "paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)",
+        "index_today": "SENSEX",
+        "strategy_today": "EMA9_21",
+        "schedule": {
+          "Mon": "NIFTY ORB1",
+          "Tue": "NIFTY SELL_TIME",
+          "Wed": "SENSEX EMA9_21",
+          "Thu": "SENSEX EMA9_21",
+          "Fri": "NIFTY ORB1"
+        }
+      },
+      "updated_at": "2026-12-24T15:35:00+05:30",
+      "final": true
     }
   }
 }
