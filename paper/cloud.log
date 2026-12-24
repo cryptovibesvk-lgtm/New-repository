@@ -1,33 +1,3 @@
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +1 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +5 bars
-history INDIAVIX 1m: +0 bars
---- tick 2026-12-23 15:39 IST
-PAPER 2026-12-23  indices NIFTY, SENSEX  watchlist BOSCHLTD, ETERNAL, SUNPHARMA, CIPLA, AMBUJACEM
-  BOSCHLTD     OR 2770.00-2900.00
-  ETERNAL      OR 396.00-398.90
-  SUNPHARMA    OR 2148.40-2160.40
-  CIPLA        OR 1513.00-1532.40
-  AMBUJACEM    OR 322.10-327.20
-  CLOSED AMBUJACEM    BUY 384 @ 327.50 (09:30)  stop 324.65  target 331.80  -> STOP 324.45 (10:25)  net Rs -1,262.69
-  CLOSED CIPLA        BUY 81 @ 1536.80 (09:35)  stop 1522.70  target 1557.95  -> TARGET 1557.95 (14:40)  net Rs 1,621.29
-  CLOSED ETERNAL      BUY 314 @ 399.85 (09:45)  stop 397.45  target 403.45  -> TARGET 403.45 (10:35)  net Rs 1,038.33
-  index today: SENSEX
-  NIFTY        first 1-min candle 25354.90-25415.50
-  SENSEX       first 1-min candle 82504.36-82779.00
-  EMA9_21  #1 BUY 100 SENSEX 82500 PE @ prem 356.01 (index 82475.47, SL 82581.37, 11:05)  100 EMA9_CLOSE @ 82532.08 (prem 322.69)  net Rs -3,457.21
-  EMA9_21  #2 BUY 140 SENSEX 82500 PE @ prem 353.58 (index 82466.07, SL 82546.91, 11:30)  140 STOP @ 82546.91 (prem 311.55)  net Rs -6,037.46
-  ORB1:NIFTY: NIFTY ORB1 runs on Mon/Fri only - today (Wed) is SENSEX EMA9_21
-  EMA9_21:NIFTY: NIFTY EMA9_21 is not in the schedule
-  SELL_TIME:NIFTY: NIFTY SELL_TIME runs on Tue only - today (Wed) is SENSEX EMA9_21
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: done for the day: 2 losing trades
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-Stocks book: Rs 500,000 -> **Rs 504,808.90** (+0.96%), 71 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 467,732.47** (-6.45%), 53 trades  
-All closed trades: 124  |  wins 48 (39%)  |  avg R -0.01  |  charges Rs 13,922.83  
 Exits: target 26, stop 41, 15:15 square-off 18
 journal: /home/runner/work/New-repository/New-repository/paper/journal.md
 --- tick 2026-12-23 15:40 IST
@@ -297,4 +267,34 @@ history SENSEX 5m: +1 bars
 history INDIAVIX 5m: +0 bars
 history NIFTY 1m: +0 bars
 history SENSEX 1m: +6 bars
+history INDIAVIX 1m: +0 bars
+--- tick 2026-12-24 22:44 IST
+PAPER 2026-12-24  indices NIFTY, SENSEX  watchlist BAJAJ-AUTO, ADANIENT, ADANIGREEN, ADANIENSOL, HINDALCO
+  BAJAJ-AUTO   OR 10292.00-10370.00
+  ADANIENT     OR 2255.00-2295.70
+  ADANIGREEN   OR 1041.70-1082.70
+  ADANIENSOL   OR 1220.70-1276.90
+  HINDALCO     OR 915.10-920.00
+  CLOSED ADANIENT     BUY 54 @ 2321.00 (09:30)  stop 2275.35  target 2389.50  -> STOP 2274.20 (10:30)  net Rs -2,618.15
+  CLOSED HINDALCO     BUY 137 @ 920.55 (09:30)  stop 917.55  target 925.05  -> STOP 917.05 (10:00)  net Rs -571.31
+  CLOSED BAJAJ-AUTO   BUY 12 @ 10403.20 (11:50)  stop 10331.00  target 10511.50  -> SQUARE_OFF_15:15 10384.80 (15:15)  net Rs -312.23
+  note ADANIENSOL: 09:30 skipped: opening range too wide (3.2%)
+  note ADANIGREEN: 09:30 skipped: opening range too wide (3.0%)
+  index today: SENSEX
+  ORB1:NIFTY: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
+  ORB1:SENSEX: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
+  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
+  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
+  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
+  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
+Stocks book: Rs 500,000 -> **Rs 501,307.21** (+0.26%), 74 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 467,732.47** (-6.45%), 53 trades  
+All closed trades: 127  |  wins 48 (38%)  |  avg R -0.03  |  charges Rs 14,197.02  
+Exits: target 26, stop 43, 15:15 square-off 19
+journal: /home/runner/work/New-repository/New-repository/paper/journal.md
+history NIFTY 5m: +0 bars
+history SENSEX 5m: +1 bars
+history INDIAVIX 5m: +0 bars
+history NIFTY 1m: +0 bars
+history SENSEX 1m: +5 bars
 history INDIAVIX 1m: +0 bars
