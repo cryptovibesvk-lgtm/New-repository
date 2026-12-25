@@ -1,9 +1,3 @@
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +0 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +2 bars
-history INDIAVIX 1m: +0 bars
 --- tick 2026-12-23 22:24 IST
 PAPER 2026-12-23  indices NIFTY, SENSEX  watchlist BOSCHLTD, ETERNAL, SUNPHARMA, CIPLA, AMBUJACEM
   BOSCHLTD     OR 2770.00-2900.00
@@ -292,6 +286,12 @@ history SENSEX 1m: +0 bars
 history INDIAVIX 1m: +0 bars
 --- tick 2026-12-25 22:42 IST
 not a trading day
+history NIFTY 5m: +0 bars
+history SENSEX 5m: +0 bars
+history INDIAVIX 5m: +0 bars
+history NIFTY 1m: +0 bars
+history SENSEX 1m: +0 bars
+history INDIAVIX 1m: +0 bars
 history NIFTY 5m: +0 bars
 history SENSEX 5m: +0 bars
 history INDIAVIX 5m: +0 bars
