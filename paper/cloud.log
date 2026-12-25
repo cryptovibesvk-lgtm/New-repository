@@ -1,11 +1,3 @@
-  ORB1:SENSEX: SENSEX ORB1 is not in the schedule
-  EMA9_21:SENSEX: done for the day: 2 losing trades
-  SELL_TIME:SENSEX: SENSEX SELL_TIME is not in the schedule
-Stocks book: Rs 500,000 -> **Rs 504,808.90** (+0.96%), 71 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 467,732.47** (-6.45%), 53 trades  
-All closed trades: 124  |  wins 48 (39%)  |  avg R -0.01  |  charges Rs 13,922.83  
-Exits: target 26, stop 41, 15:15 square-off 18
-journal: /home/runner/work/New-repository/New-repository/paper/journal.md
 history NIFTY 5m: +0 bars
 history SENSEX 5m: +0 bars
 history INDIAVIX 5m: +0 bars
@@ -292,6 +284,14 @@ history INDIAVIX 5m: +0 bars
 history NIFTY 1m: +0 bars
 history SENSEX 1m: +0 bars
 history INDIAVIX 1m: +0 bars
+history NIFTY 5m: +0 bars
+history SENSEX 5m: +0 bars
+history INDIAVIX 5m: +0 bars
+history NIFTY 1m: +0 bars
+history SENSEX 1m: +0 bars
+history INDIAVIX 1m: +0 bars
+--- tick 2026-12-25 22:42 IST
+not a trading day
 history NIFTY 5m: +0 bars
 history SENSEX 5m: +0 bars
 history INDIAVIX 5m: +0 bars
