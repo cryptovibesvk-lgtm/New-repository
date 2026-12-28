@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 501,307.21** (+0.26%), 74 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 467,732.47** (-6.45%), 53 trades  
-All closed trades: 127  |  wins 48 (38%)  |  avg R -0.03  |  charges Rs 14,197.02  
-Exits: target 26, stop 43, 15:15 square-off 19
+Stocks book: Rs 500,000 -> **Rs 499,485.30** (-0.10%), 77 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 462,409.73** (-7.52%), 55 trades  
+All closed trades: 132  |  wins 49 (37%)  |  avg R -0.06  |  charges Rs 14,693.42  
+Exits: target 26, stop 47, 15:15 square-off 20
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -134,5 +134,10 @@ Exits: target 26, stop 43, 15:15 square-off 19
 | 2026-12-24 | ADANIENT | 54 | 2321.00 @ 09:30 | 2274.20 @ 10:30 | STOP | -2,618.15 | -1.02 |
 | 2026-12-24 | HINDALCO | 137 | 920.55 @ 09:30 | 917.05 @ 10:00 | STOP | -571.31 | -1.14 |
 | 2026-12-24 | BAJAJ-AUTO | 12 | 10403.20 @ 11:50 | 10384.80 @ 15:15 | SQUARE_OFF_15:15 | -312.23 | -0.33 |
+| 2026-12-28 | SUNPHARMA | 58 | 2144.80 @ 09:30 | 2134.95 @ 10:00 | STOP | -662.48 | -1.11 |
+| 2026-12-28 | BAJFINANCE | 116 | 1080.05 @ 10:15 | 1083.95 @ 15:15 | SQUARE_OFF_15:15 | 360.61 | +0.31 |
+| 2026-12-28 | ETERNAL | 304 | 412.10 @ 10:30 | 407.40 @ 13:30 | STOP | -1,520.04 | -1.05 |
+| 2026-12-28 | ORB1 NIFTY 25200 PE | 195 | 113.53 @ 09:18 | 195 STOP 103.69 | STOP | -2,014.80 | -1.09 |
+| 2026-12-28 | ORB1 NIFTY 25200 PE | 325 | 110.44 @ 09:37 | 325 STOP 100.65 | STOP | -3,307.94 | -1.07 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.
