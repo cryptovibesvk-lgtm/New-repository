@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 499,485.30** (-0.10%), 77 trades  
+Stocks book: Rs 500,000 -> **Rs 498,715.36** (-0.26%), 79 trades  
 NIFTY + SENSEX options book: Rs 500,000 -> **Rs 462,409.73** (-7.52%), 55 trades  
-All closed trades: 132  |  wins 49 (37%)  |  avg R -0.06  |  charges Rs 14,693.42  
-Exits: target 26, stop 47, 15:15 square-off 20
+All closed trades: 134  |  wins 49 (37%)  |  avg R -0.07  |  charges Rs 14,873.56  
+Exits: target 26, stop 48, 15:15 square-off 21
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -139,5 +139,7 @@ Exits: target 26, stop 47, 15:15 square-off 20
 | 2026-12-28 | ETERNAL | 304 | 412.10 @ 10:30 | 407.40 @ 13:30 | STOP | -1,520.04 | -1.05 |
 | 2026-12-28 | ORB1 NIFTY 25200 PE | 195 | 113.53 @ 09:18 | 195 STOP 103.69 | STOP | -2,014.80 | -1.09 |
 | 2026-12-28 | ORB1 NIFTY 25200 PE | 325 | 110.44 @ 09:37 | 325 STOP 100.65 | STOP | -3,307.94 | -1.07 |
+| 2026-12-29 | SUNPHARMA | 57 | 2167.90 @ 10:15 | 2157.90 @ 10:30 | STOP | -660.88 | -1.10 |
+| 2026-12-29 | DIVISLAB | 9 | 13174.60 @ 10:45 | 13172.40 @ 15:15 | SQUARE_OFF_15:15 | -109.06 | -0.10 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.

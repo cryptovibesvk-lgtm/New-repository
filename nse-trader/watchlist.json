@@ -1,93 +1,93 @@
 {
-  "generated_ist": "2026-12-28T16:39:42+05:30",
+  "generated_ist": "2026-12-29T16:13:58+05:30",
   "mode": "daily",
   "universe": "nifty100",
   "scanned": 100,
   "matched": 5,
   "items": [
     {
+      "symbol": "DIVISLAB",
+      "ltp": 13253.0,
+      "chg_pct": 2.31,
+      "setup": "20D_BREAKOUT,52W_HIGH_PROX",
+      "score": 77,
+      "note": "close above prior 20-day pivot 13040.00; 0.2% below 52-week high",
+      "turnover_cr": 708.71,
+      "rsi14": 73.6,
+      "volume_ratio": 1.52,
+      "levels": {
+        "or_high": null,
+        "or_low": null,
+        "pivot": 13040.0,
+        "stop_hint": 12956.8
+      }
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "ltp": 10437.0,
+      "chg_pct": 0.94,
+      "setup": "BULL_FLAG,RECLAIM_20MA",
+      "score": 61,
+      "note": "7.5% impulse, 5.2% pullback; reclaimed 20DMA 10344.60",
+      "turnover_cr": 396.32,
+      "rsi14": 50.0,
+      "volume_ratio": 0.84,
+      "levels": {
+        "or_high": null,
+        "or_low": null,
+        "pivot": 10911.0,
+        "stop_hint": 10213.45
+      }
+    },
+    {
       "symbol": "ETERNAL",
-      "ltp": 412.15,
-      "chg_pct": 1.23,
+      "ltp": 412.35,
+      "chg_pct": 0.05,
       "setup": "BULL_FLAG,52W_HIGH_PROX",
       "score": 58,
-      "note": "11.5% impulse, 1.7% pullback; 0.4% below 52-week high",
-      "turnover_cr": 945.26,
-      "rsi14": 65.4,
-      "volume_ratio": 0.77,
+      "note": "9.2% impulse, 0.4% pullback; 0.4% below 52-week high",
+      "turnover_cr": 942.62,
+      "rsi14": 65.5,
+      "volume_ratio": 0.8,
       "levels": {
         "or_high": null,
         "or_low": null,
         "pivot": 414.0,
-        "stop_hint": 402.5
+        "stop_hint": 402.9
       }
     },
     {
       "symbol": "SUNPHARMA",
-      "ltp": 2149.0,
-      "chg_pct": 0.87,
+      "ltp": 2167.5,
+      "chg_pct": 0.86,
       "setup": "BULL_FLAG,52W_HIGH_PROX",
       "score": 58,
-      "note": "16.5% impulse, 2.4% pullback; 1.5% below 52-week high",
-      "turnover_cr": 601.89,
-      "rsi14": 71.2,
-      "volume_ratio": 0.57,
+      "note": "14.0% impulse, 1.5% pullback; 0.7% below 52-week high",
+      "turnover_cr": 606.51,
+      "rsi14": 72.8,
+      "volume_ratio": 1.02,
       "levels": {
         "or_high": null,
         "or_low": null,
         "pivot": 2182.2,
-        "stop_hint": 2105.7
+        "stop_hint": 2125.3
       }
     },
     {
-      "symbol": "AMBUJACEM",
-      "ltp": 331.7,
-      "chg_pct": 1.16,
-      "setup": "OVERSOLD,OVERSOLD_BOUNCE",
-      "score": 58,
-      "note": "RSI14 32.0; RSI turned up 28.2->32.0",
-      "turnover_cr": 90.05,
-      "rsi14": 32.0,
-      "volume_ratio": 2.79,
-      "levels": {
-        "or_high": null,
-        "or_low": null,
-        "pivot": 395.35,
-        "stop_hint": 321.05
-      }
-    },
-    {
-      "symbol": "CIPLA",
-      "ltp": 1538.9,
-      "chg_pct": 0.15,
+      "symbol": "BSE",
+      "ltp": 4232.7,
+      "chg_pct": 0.24,
       "setup": "BULL_FLAG",
       "score": 42,
-      "note": "8.5% impulse, 3.7% pullback",
-      "turnover_cr": 311.68,
-      "rsi14": 59.2,
-      "volume_ratio": 0.47,
+      "note": "7.6% impulse, 3.7% pullback",
+      "turnover_cr": 1493.82,
+      "rsi14": 60.4,
+      "volume_ratio": 0.56,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 1594.9,
-        "stop_hint": 1503.55
-      }
-    },
-    {
-      "symbol": "BAJFINANCE",
-      "ltp": 1089.7,
-      "chg_pct": 1.37,
-      "setup": "RECLAIM_20MA",
-      "score": 38,
-      "note": "reclaimed 20DMA 1084.55",
-      "turnover_cr": 688.04,
-      "rsi14": 53.1,
-      "volume_ratio": 0.39,
-      "levels": {
-        "or_high": null,
-        "or_low": null,
-        "pivot": 1112.9,
-        "stop_hint": 1061.75
+        "pivot": 4386.9,
+        "stop_hint": 4111.25
       }
     }
   ],
