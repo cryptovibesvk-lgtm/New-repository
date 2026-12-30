@@ -1,9 +1,3 @@
---- tick 2026-12-24 15:40 IST
-PAPER 2026-12-24  indices NIFTY, SENSEX  watchlist BAJAJ-AUTO, ADANIENT, ADANIGREEN, ADANIENSOL, HINDALCO
-  BAJAJ-AUTO   OR 10292.00-10370.00
-  ADANIENT     OR 2255.00-2295.70
-  ADANIGREEN   OR 1041.70-1082.70
-  ADANIENSOL   OR 1220.70-1276.90
   HINDALCO     OR 915.10-920.00
   CLOSED ADANIENT     BUY 54 @ 2321.00 (09:30)  stop 2275.35  target 2389.50  -> STOP 2274.20 (10:30)  net Rs -2,618.15
   CLOSED HINDALCO     BUY 137 @ 920.55 (09:30)  stop 917.55  target 925.05  -> STOP 917.05 (10:00)  net Rs -571.31
@@ -292,6 +286,12 @@ NIFTY + SENSEX options book: Rs 500,000 -> **Rs 462,409.73** (-7.52%), 55 trades
 All closed trades: 137  |  wins 49 (36%)  |  avg R -0.08  |  charges Rs 15,146.06  
 Exits: target 26, stop 49, 15:15 square-off 23
 journal: /home/runner/work/New-repository/New-repository/paper/journal.md
+history NIFTY 5m: +0 bars
+history SENSEX 5m: +0 bars
+history INDIAVIX 5m: +0 bars
+history NIFTY 1m: +0 bars
+history SENSEX 1m: +0 bars
+history INDIAVIX 1m: +0 bars
 history NIFTY 5m: +0 bars
 history SENSEX 5m: +0 bars
 history INDIAVIX 5m: +0 bars
