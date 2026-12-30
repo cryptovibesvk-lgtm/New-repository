@@ -1,40 +1,3 @@
-PAPER 2026-12-24  indices NIFTY, SENSEX  watchlist BAJAJ-AUTO, ADANIENT, ADANIGREEN, ADANIENSOL, HINDALCO
-  BAJAJ-AUTO   OR 10292.00-10370.00
-  ADANIENT     OR 2255.00-2295.70
-  ADANIGREEN   OR 1041.70-1082.70
-  ADANIENSOL   OR 1220.70-1276.90
-  HINDALCO     OR 915.10-920.00
-  CLOSED ADANIENT     BUY 54 @ 2321.00 (09:30)  stop 2275.35  target 2389.50  -> STOP 2274.20 (10:30)  net Rs -2,618.15
-  CLOSED HINDALCO     BUY 137 @ 920.55 (09:30)  stop 917.55  target 925.05  -> STOP 917.05 (10:00)  net Rs -571.31
-  CLOSED BAJAJ-AUTO   BUY 12 @ 10403.20 (11:50)  stop 10331.00  target 10511.50  -> SQUARE_OFF_15:15 10384.80 (15:15)  net Rs -312.23
-  note ADANIENSOL: 09:30 skipped: opening range too wide (3.2%)
-  note ADANIGREEN: 09:30 skipped: opening range too wide (3.0%)
-  index today: SENSEX
-  ORB1:NIFTY: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
-  ORB1:SENSEX: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
-  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
-  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
-  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
-  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
-Stocks book: Rs 500,000 -> **Rs 501,307.21** (+0.26%), 74 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 467,732.47** (-6.45%), 53 trades  
-All closed trades: 127  |  wins 48 (38%)  |  avg R -0.03  |  charges Rs 14,197.02  
-Exits: target 26, stop 43, 15:15 square-off 19
-journal: /home/runner/work/New-repository/New-repository/paper/journal.md
---- tick 2026-12-24 15:38 IST
-PAPER 2026-12-24  indices NIFTY, SENSEX  watchlist BAJAJ-AUTO, ADANIENT, ADANIGREEN, ADANIENSOL, HINDALCO
-  BAJAJ-AUTO   OR 10292.00-10370.00
-  ADANIENT     OR 2255.00-2295.70
-  ADANIGREEN   OR 1041.70-1082.70
-  ADANIENSOL   OR 1220.70-1276.90
-  HINDALCO     OR 915.10-920.00
-  CLOSED ADANIENT     BUY 54 @ 2321.00 (09:30)  stop 2275.35  target 2389.50  -> STOP 2274.20 (10:30)  net Rs -2,618.15
-  CLOSED HINDALCO     BUY 137 @ 920.55 (09:30)  stop 917.55  target 925.05  -> STOP 917.05 (10:00)  net Rs -571.31
-  CLOSED BAJAJ-AUTO   BUY 12 @ 10403.20 (11:50)  stop 10331.00  target 10511.50  -> SQUARE_OFF_15:15 10384.80 (15:15)  net Rs -312.23
-  note ADANIENSOL: 09:30 skipped: opening range too wide (3.2%)
-  note ADANIGREEN: 09:30 skipped: opening range too wide (3.0%)
-  index today: SENSEX
-  ORB1:NIFTY: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
   ORB1:SENSEX: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
   EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
   EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
@@ -298,3 +261,40 @@ history INDIAVIX 5m: +0 bars
 history NIFTY 1m: +0 bars
 history SENSEX 1m: +0 bars
 history INDIAVIX 1m: +0 bars
+--- tick 2026-12-30 16:00 IST
+Scanning 100 NSE symbols (daily) ...
+MATCHES 5 (showing top 5)
+  SUNPHARMA         2206.20   +1.79%  score 100  20D_BREAKOUT,BULL_FLAG,52W_HIGH_PROX
+  ETERNAL            413.50   +0.28%  score  95  20D_BREAKOUT,BULL_FLAG,52W_HIGH_PROX
+  DIVISLAB         13290.00   +0.28%  score  82  20D_BREAKOUT,52W_HIGH_PROX
+  BAJFINANCE        1115.40   +2.30%  score  66  20D_BREAKOUT
+  TORNTPHARM        5187.50   +0.73%  score  63  BULL_FLAG,52W_HIGH_PROX
+saved: nse-trader/watchlist.json
+watchlist 2026-12-30: SUNPHARMA, ETERNAL, DIVISLAB, BAJFINANCE, TORNTPHARM
+PAPER 2026-12-30  indices NIFTY, SENSEX  watchlist SUNPHARMA, ETERNAL, DIVISLAB, BAJFINANCE, TORNTPHARM
+  SUNPHARMA    OR 2144.90-2165.00
+  ETERNAL      OR 411.75-415.45
+  DIVISLAB     OR 13162.00-13296.00
+  BAJFINANCE   OR 1083.00-1104.50
+  TORNTPHARM   OR 5070.00-5120.50
+  CLOSED BAJFINANCE   BUY 112 @ 1107.20 (09:30)  stop 1093.75  target 1127.40  -> STOP 1093.20 (11:15)  net Rs -1,658.75
+  CLOSED TORNTPHARM   BUY 24 @ 5128.10 (14:30)  stop 5095.25  target 5177.40  -> SQUARE_OFF_15:15 5113.90 (15:15)  net Rs -431.57
+  CLOSED SUNPHARMA    BUY 57 @ 2166.50 (14:40)  stop 2154.95  target 2183.85  -> SQUARE_OFF_15:15 2164.60 (15:15)  net Rs -199.28
+  index today: SENSEX
+  ORB1:NIFTY: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+  ORB1:SENSEX: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+  EMA9_21:NIFTY: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+  EMA9_21:SENSEX: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+  SELL_TIME:NIFTY: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+  SELL_TIME:SENSEX: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+Stocks book: Rs 500,000 -> **Rs 496,425.76** (-0.71%), 82 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 462,409.73** (-7.52%), 55 trades  
+All closed trades: 137  |  wins 49 (36%)  |  avg R -0.08  |  charges Rs 15,146.06  
+Exits: target 26, stop 49, 15:15 square-off 23
+journal: /home/runner/work/New-repository/New-repository/paper/journal.md
+history NIFTY 5m: +75 bars
+history SENSEX 5m: +75 bars
+history INDIAVIX 5m: +75 bars
+history NIFTY 1m: +375 bars
+history SENSEX 1m: +375 bars
+history INDIAVIX 1m: +375 bars
