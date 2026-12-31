@@ -1,31 +1,3 @@
-Stocks book: Rs 500,000 -> **Rs 501,307.21** (+0.26%), 74 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 467,732.47** (-6.45%), 53 trades  
-All closed trades: 127  |  wins 48 (38%)  |  avg R -0.03  |  charges Rs 14,197.02  
-Exits: target 26, stop 43, 15:15 square-off 19
-journal: /home/runner/work/New-repository/New-repository/paper/journal.md
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +1 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +5 bars
-history INDIAVIX 1m: +0 bars
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +0 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +0 bars
-history INDIAVIX 1m: +0 bars
---- tick 2026-12-25 15:41 IST
-not a trading day
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +0 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +0 bars
-history INDIAVIX 1m: +0 bars
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +0 bars
-history INDIAVIX 5m: +0 bars
 history NIFTY 1m: +0 bars
 history SENSEX 1m: +0 bars
 history INDIAVIX 1m: +0 bars
@@ -292,6 +264,34 @@ history INDIAVIX 5m: +75 bars
 history NIFTY 1m: +375 bars
 history SENSEX 1m: +375 bars
 history INDIAVIX 1m: +375 bars
+history NIFTY 5m: +0 bars
+history SENSEX 5m: +0 bars
+history INDIAVIX 5m: +0 bars
+history NIFTY 1m: +0 bars
+history SENSEX 1m: +0 bars
+history INDIAVIX 1m: +0 bars
+--- tick 2026-12-31 23:21 IST
+PAPER 2026-12-31  indices NIFTY, SENSEX  watchlist ABB, ETERNAL, KOTAKBANK, APOLLOHOSP, RELIANCE
+  ABB          OR 7420.50-7550.00
+  ETERNAL      OR 407.40-412.00
+  KOTAKBANK    OR 508.05-515.65
+  APOLLOHOSP   OR 9453.00-9568.50
+  RELIANCE     OR 1215.70-1223.00
+  CLOSED KOTAKBANK    BUY 240 @ 516.00 (09:30)  stop 511.85  target 522.25  -> STOP 511.55 (09:55)  net Rs -1,158.84
+  CLOSED RELIANCE     BUY 101 @ 1224.15 (09:40)  stop 1219.35  target 1231.35  -> STOP 1218.70 (11:35)  net Rs -641.36
+  CLOSED ETERNAL      BUY 300 @ 412.45 (12:55)  stop 409.70  target 416.60  -> SQUARE_OFF_15:15 414.40 (15:15)  net Rs 493.73
+  index today: SENSEX
+  ORB1:NIFTY: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+  ORB1:SENSEX: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+  EMA9_21:NIFTY: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+  EMA9_21:SENSEX: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+  SELL_TIME:NIFTY: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+  SELL_TIME:SENSEX: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+Stocks book: Rs 500,000 -> **Rs 495,119.29** (-0.98%), 85 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 462,409.73** (-7.52%), 55 trades  
+All closed trades: 140  |  wins 50 (36%)  |  avg R -0.09  |  charges Rs 15,419.08  
+Exits: target 26, stop 51, 15:15 square-off 24
+journal: /home/runner/work/New-repository/New-repository/paper/journal.md
 history NIFTY 5m: +0 bars
 history SENSEX 5m: +0 bars
 history INDIAVIX 5m: +0 bars
