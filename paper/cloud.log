@@ -1,40 +1,3 @@
-  HINDALCO     OR 915.10-920.00
-  CLOSED ADANIENT     BUY 54 @ 2321.00 (09:30)  stop 2275.35  target 2389.50  -> STOP 2274.20 (10:30)  net Rs -2,618.15
-  CLOSED HINDALCO     BUY 137 @ 920.55 (09:30)  stop 917.55  target 925.05  -> STOP 917.05 (10:00)  net Rs -571.31
-  CLOSED BAJAJ-AUTO   BUY 12 @ 10403.20 (11:50)  stop 10331.00  target 10511.50  -> SQUARE_OFF_15:15 10384.80 (15:15)  net Rs -312.23
-  note ADANIENSOL: 09:30 skipped: opening range too wide (3.2%)
-  note ADANIGREEN: 09:30 skipped: opening range too wide (3.0%)
-  index today: SENSEX
-  ORB1:NIFTY: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
-  ORB1:SENSEX: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
-  EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
-  EMA9_21:SENSEX: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
-  SELL_TIME:NIFTY: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
-  SELL_TIME:SENSEX: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
-Stocks book: Rs 500,000 -> **Rs 501,307.21** (+0.26%), 74 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 467,732.47** (-6.45%), 53 trades  
-All closed trades: 127  |  wins 48 (38%)  |  avg R -0.03  |  charges Rs 14,197.02  
-Exits: target 26, stop 43, 15:15 square-off 19
-journal: /home/runner/work/New-repository/New-repository/paper/journal.md
-history NIFTY 5m: +0 bars
-history SENSEX 5m: +1 bars
-history INDIAVIX 5m: +0 bars
-history NIFTY 1m: +0 bars
-history SENSEX 1m: +6 bars
-history INDIAVIX 1m: +0 bars
---- tick 2026-12-24 22:44 IST
-PAPER 2026-12-24  indices NIFTY, SENSEX  watchlist BAJAJ-AUTO, ADANIENT, ADANIGREEN, ADANIENSOL, HINDALCO
-  BAJAJ-AUTO   OR 10292.00-10370.00
-  ADANIENT     OR 2255.00-2295.70
-  ADANIGREEN   OR 1041.70-1082.70
-  ADANIENSOL   OR 1220.70-1276.90
-  HINDALCO     OR 915.10-920.00
-  CLOSED ADANIENT     BUY 54 @ 2321.00 (09:30)  stop 2275.35  target 2389.50  -> STOP 2274.20 (10:30)  net Rs -2,618.15
-  CLOSED HINDALCO     BUY 137 @ 920.55 (09:30)  stop 917.55  target 925.05  -> STOP 917.05 (10:00)  net Rs -571.31
-  CLOSED BAJAJ-AUTO   BUY 12 @ 10403.20 (11:50)  stop 10331.00  target 10511.50  -> SQUARE_OFF_15:15 10384.80 (15:15)  net Rs -312.23
-  note ADANIENSOL: 09:30 skipped: opening range too wide (3.2%)
-  note ADANIGREEN: 09:30 skipped: opening range too wide (3.0%)
-  index today: SENSEX
   ORB1:NIFTY: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
   ORB1:SENSEX: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
   EMA9_21:NIFTY: paused for the rest of the week: week loss Rs -20,176 (limit Rs 15,000)
@@ -298,3 +261,40 @@ history INDIAVIX 5m: +0 bars
 history NIFTY 1m: +0 bars
 history SENSEX 1m: +0 bars
 history INDIAVIX 1m: +0 bars
+--- tick 2026-12-31 16:01 IST
+Scanning 100 NSE symbols (daily) ...
+MATCHES 5 (showing top 5)
+  ABB               7599.00   +2.40%  score  66  BULL_FLAG,RECLAIM_20MA
+  ETERNAL            417.00   +0.85%  score  64  20D_BREAKOUT,52W_HIGH_PROX
+  KOTAKBANK          521.70   +3.04%  score  56  RECLAIM_20MA,52W_HIGH_PROX
+  APOLLOHOSP        9618.00   +2.61%  score  54  RECLAIM_20MA,52W_HIGH_PROX
+  RELIANCE          1231.00   +0.84%  score  48  OVERSOLD,OVERSOLD_BOUNCE
+saved: nse-trader/watchlist.json
+watchlist 2026-12-31: ABB, ETERNAL, KOTAKBANK, APOLLOHOSP, RELIANCE
+PAPER 2026-12-31  indices NIFTY, SENSEX  watchlist ABB, ETERNAL, KOTAKBANK, APOLLOHOSP, RELIANCE
+  ABB          OR 7420.50-7550.00
+  ETERNAL      OR 407.40-412.00
+  KOTAKBANK    OR 508.05-515.65
+  APOLLOHOSP   OR 9453.00-9568.50
+  RELIANCE     OR 1215.70-1223.00
+  CLOSED KOTAKBANK    BUY 240 @ 516.00 (09:30)  stop 511.85  target 522.25  -> STOP 511.55 (09:55)  net Rs -1,158.84
+  CLOSED RELIANCE     BUY 101 @ 1224.15 (09:40)  stop 1219.35  target 1231.35  -> STOP 1218.70 (11:35)  net Rs -641.36
+  CLOSED ETERNAL      BUY 300 @ 412.45 (12:55)  stop 409.70  target 416.60  -> SQUARE_OFF_15:15 414.40 (15:15)  net Rs 493.73
+  index today: SENSEX
+  ORB1:NIFTY: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+  ORB1:SENSEX: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+  EMA9_21:NIFTY: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+  EMA9_21:SENSEX: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+  SELL_TIME:NIFTY: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+  SELL_TIME:SENSEX: paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)
+Stocks book: Rs 500,000 -> **Rs 495,119.29** (-0.98%), 85 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 462,409.73** (-7.52%), 55 trades  
+All closed trades: 140  |  wins 50 (36%)  |  avg R -0.09  |  charges Rs 15,419.08  
+Exits: target 26, stop 51, 15:15 square-off 24
+journal: /home/runner/work/New-repository/New-repository/paper/journal.md
+history NIFTY 5m: +75 bars
+history SENSEX 5m: +75 bars
+history INDIAVIX 5m: +75 bars
+history NIFTY 1m: +375 bars
+history SENSEX 1m: +375 bars
+history INDIAVIX 1m: +375 bars

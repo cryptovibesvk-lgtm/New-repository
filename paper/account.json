@@ -8406,6 +8406,171 @@
       },
       "updated_at": "2026-12-30T23:09:08+05:30",
       "final": true
+    },
+    "2026-12-31": {
+      "watchlist": [
+        "ABB",
+        "ETERNAL",
+        "KOTAKBANK",
+        "APOLLOHOSP",
+        "RELIANCE"
+      ],
+      "scanned_at": "2026-12-31T16:02:13+05:30",
+      "ranges": {
+        "ABB": {
+          "or_high": 7550.0,
+          "or_low": 7420.5,
+          "or_mid": 7485.25
+        },
+        "ETERNAL": {
+          "or_high": 412.0,
+          "or_low": 407.4,
+          "or_mid": 409.7
+        },
+        "KOTAKBANK": {
+          "or_high": 515.65,
+          "or_low": 508.05,
+          "or_mid": 511.85
+        },
+        "APOLLOHOSP": {
+          "or_high": 9568.5,
+          "or_low": 9453.0,
+          "or_mid": 9510.75
+        },
+        "RELIANCE": {
+          "or_high": 1223.0,
+          "or_low": 1215.7,
+          "or_mid": 1219.35
+        }
+      },
+      "trades": [
+        {
+          "symbol": "KOTAKBANK",
+          "status": "CLOSED",
+          "entry_time": "2026-12-31T09:30:00+05:30",
+          "entry": 516.0,
+          "stop": 511.85,
+          "target": 522.25,
+          "qty": 240,
+          "segment": "CASH",
+          "margin": 123840.0,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 1086.86,
+          "or_high": 515.65,
+          "or_low": 508.05,
+          "or_mid": 511.85,
+          "gross_pnl": -1068.0,
+          "charges": 90.84,
+          "net_pnl": -1158.84,
+          "exit": 511.55,
+          "exit_time": "2026-12-31T09:55:00+05:30",
+          "exit_reason": "STOP",
+          "r_multiple": -1.07
+        },
+        {
+          "symbol": "RELIANCE",
+          "status": "CLOSED",
+          "entry_time": "2026-12-31T09:40:00+05:30",
+          "entry": 1224.15,
+          "stop": 1219.35,
+          "target": 1231.35,
+          "qty": 101,
+          "segment": "CASH",
+          "margin": 123639.15,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 575.73,
+          "or_high": 1223.0,
+          "or_low": 1215.7,
+          "or_mid": 1219.35,
+          "gross_pnl": -550.45,
+          "charges": 90.91,
+          "net_pnl": -641.36,
+          "exit": 1218.7,
+          "exit_time": "2026-12-31T11:35:00+05:30",
+          "exit_reason": "STOP",
+          "r_multiple": -1.11
+        },
+        {
+          "symbol": "ETERNAL",
+          "status": "CLOSED",
+          "entry_time": "2026-12-31T12:55:00+05:30",
+          "entry": 412.45,
+          "stop": 409.7,
+          "target": 416.6,
+          "qty": 300,
+          "segment": "CASH",
+          "margin": 123735.0,
+          "slippage_pct": 0.0005,
+          "risk_at_stop": 915.87,
+          "or_high": 412.0,
+          "or_low": 407.4,
+          "or_mid": 409.7,
+          "gross_pnl": 585.0,
+          "charges": 91.27,
+          "net_pnl": 493.73,
+          "exit": 414.4,
+          "exit_time": "2026-12-31T15:15:00+05:30",
+          "exit_reason": "SQUARE_OFF_15:15",
+          "r_multiple": 0.54
+        }
+      ],
+      "notes": {},
+      "options": {
+        "levels": {},
+        "trades": [],
+        "notes": {},
+        "status": {
+          "ORB1:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)",
+            "net": 0.0
+          },
+          "ORB1:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)",
+            "net": 0.0
+          },
+          "EMA9_21:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)",
+            "net": 0.0
+          },
+          "EMA9_21:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)",
+            "net": 0.0
+          },
+          "SELL_TIME:NIFTY": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)",
+            "net": 0.0
+          },
+          "SELL_TIME:SENSEX": {
+            "trades": 0,
+            "done": true,
+            "note": "paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)",
+            "net": 0.0
+          }
+        },
+        "ema": {},
+        "paused": "paused for the rest of the month: month loss Rs -31,950 (limit Rs 30,000)",
+        "index_today": "SENSEX",
+        "strategy_today": "EMA9_21",
+        "schedule": {
+          "Mon": "NIFTY ORB1",
+          "Tue": "NIFTY SELL_TIME",
+          "Wed": "SENSEX EMA9_21",
+          "Thu": "SENSEX EMA9_21",
+          "Fri": "NIFTY ORB1"
+        }
+      },
+      "updated_at": "2026-12-31T16:02:13+05:30",
+      "final": true
     }
   }
 }
