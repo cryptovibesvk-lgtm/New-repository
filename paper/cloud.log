@@ -1,9 +1,3 @@
-saved: nse-trader/watchlist.json
-watchlist 2026-12-29: DIVISLAB, BAJAJ-AUTO, ETERNAL, SUNPHARMA, BSE
-PAPER 2026-12-29  indices NIFTY, SENSEX  watchlist DIVISLAB, BAJAJ-AUTO, ETERNAL, SUNPHARMA, BSE
-  DIVISLAB     OR 12974.00-13149.00
-  BAJAJ-AUTO   OR 10401.00-10510.00
-  ETERNAL      OR 409.85-412.90
   SUNPHARMA    OR 2152.00-2166.00
   BSE          OR 4172.10-4262.70
   CLOSED SUNPHARMA    BUY 57 @ 2167.90 (10:15)  stop 2159.00  target 2181.25  -> STOP 2157.90 (10:30)  net Rs -660.88
@@ -292,6 +286,12 @@ NIFTY + SENSEX options book: Rs 500,000 -> **Rs 461,234.97** (-7.75%), 57 trades
 All closed trades: 145  |  wins 53 (37%)  |  avg R -0.08  |  charges Rs 15,989.05  
 Exits: target 28, stop 52, 15:15 square-off 25
 journal: /home/runner/work/New-repository/New-repository/paper/journal.md
+history NIFTY 5m: +0 bars
+history SENSEX 5m: +0 bars
+history INDIAVIX 5m: +0 bars
+history NIFTY 1m: +0 bars
+history SENSEX 1m: +0 bars
+history INDIAVIX 1m: +0 bars
 history NIFTY 5m: +0 bars
 history SENSEX 5m: +0 bars
 history INDIAVIX 5m: +0 bars
