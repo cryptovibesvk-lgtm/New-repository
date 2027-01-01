@@ -1,9 +1,9 @@
 # Paper trading journal (virtual money)
 
-Stocks book: Rs 500,000 -> **Rs 495,119.29** (-0.98%), 85 trades  
-NIFTY + SENSEX options book: Rs 500,000 -> **Rs 462,409.73** (-7.52%), 55 trades  
-All closed trades: 140  |  wins 50 (36%)  |  avg R -0.09  |  charges Rs 15,419.08  
-Exits: target 26, stop 51, 15:15 square-off 24
+Stocks book: Rs 500,000 -> **Rs 496,133.63** (-0.77%), 88 trades  
+NIFTY + SENSEX options book: Rs 500,000 -> **Rs 461,234.97** (-7.75%), 57 trades  
+All closed trades: 145  |  wins 53 (37%)  |  avg R -0.08  |  charges Rs 15,989.05  
+Exits: target 28, stop 52, 15:15 square-off 25
 
 | Date | Stock | Qty | Entry | Exit | Reason | Net P&L | R |
 |---|---|---|---|---|---|---|---|
@@ -147,5 +147,10 @@ Exits: target 26, stop 51, 15:15 square-off 24
 | 2026-12-31 | KOTAKBANK | 240 | 516.00 @ 09:30 | 511.55 @ 09:55 | STOP | -1,158.84 | -1.07 |
 | 2026-12-31 | RELIANCE | 101 | 1224.15 @ 09:40 | 1218.70 @ 11:35 | STOP | -641.36 | -1.11 |
 | 2026-12-31 | ETERNAL | 300 | 412.45 @ 12:55 | 414.40 @ 15:15 | SQUARE_OFF_15:15 | 493.73 | +0.54 |
+| 2027-01-01 | BSE | 29 | 4189.00 @ 09:30 | 4175.90 @ 15:15 | SQUARE_OFF_15:15 | -470.10 | -0.32 |
+| 2027-01-01 | ETERNAL | 297 | 415.55 @ 09:35 | 417.30 @ 11:55 | TARGET | 428.61 | +0.99 |
+| 2027-01-01 | EICHERMOT | 14 | 8564.30 @ 10:05 | 8646.15 @ 11:30 | TARGET | 1,055.83 | +1.24 |
+| 2027-01-01 | ORB1 NIFTY 25200 CE | 195 | 168.67 @ 09:17 | 195 STOP 157.16 | STOP | -2,365.32 | -1.10 |
+| 2027-01-01 | ORB1 NIFTY 25200 CE | 325 | 165.95 @ 09:48 | 325 TRAIL_STOP 170.16 | TRAIL_STOP | 1,190.56 | +0.33 |
 
 Virtual fills on delayed Yahoo 5-minute bars with 0.05% slippage per side. Not financial advice.

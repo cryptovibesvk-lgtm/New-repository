@@ -1,93 +1,93 @@
 {
-  "generated_ist": "2026-12-31T16:02:13+05:30",
+  "generated_ist": "2027-01-01T16:23:53+05:30",
   "mode": "daily",
   "universe": "nifty100",
   "scanned": 100,
   "matched": 5,
   "items": [
     {
-      "symbol": "ABB",
-      "ltp": 7599.0,
-      "chg_pct": 2.4,
-      "setup": "BULL_FLAG,RECLAIM_20MA",
-      "score": 66,
-      "note": "7.1% impulse, 5.0% pullback; reclaimed 20DMA 7481.00",
-      "turnover_cr": 178.27,
-      "rsi14": 60.0,
-      "volume_ratio": 0.49,
+      "symbol": "EICHERMOT",
+      "ltp": 8846.0,
+      "chg_pct": 4.25,
+      "setup": "20D_BREAKOUT,52W_HIGH_PROX",
+      "score": 82,
+      "note": "close above prior 20-day pivot 8530.00; 0.8% below 52-week high",
+      "turnover_cr": 291.57,
+      "rsi14": 74.5,
+      "volume_ratio": 3.64,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 7808.0,
-        "stop_hint": 7421.05
+        "pivot": 8530.0,
+        "stop_hint": 8656.1
       }
     },
     {
       "symbol": "ETERNAL",
-      "ltp": 417.0,
-      "chg_pct": 0.85,
+      "ltp": 417.95,
+      "chg_pct": 0.23,
       "setup": "20D_BREAKOUT,52W_HIGH_PROX",
       "score": 64,
-      "note": "close above prior 20-day pivot 415.50; 0.0% below 52-week high",
-      "turnover_cr": 941.83,
-      "rsi14": 67.9,
-      "volume_ratio": 0.6,
+      "note": "close above prior 20-day pivot 417.00; 0.4% below 52-week high",
+      "turnover_cr": 940.83,
+      "rsi14": 68.4,
+      "volume_ratio": 0.61,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 415.5,
-        "stop_hint": 407.7
+        "pivot": 417.0,
+        "stop_hint": 408.9
       }
     },
     {
-      "symbol": "KOTAKBANK",
-      "ltp": 521.7,
-      "chg_pct": 3.04,
-      "setup": "RECLAIM_20MA,52W_HIGH_PROX",
-      "score": 56,
-      "note": "reclaimed 20DMA 517.53; 2.9% below 52-week high",
-      "turnover_cr": 706.91,
-      "rsi14": 58.2,
-      "volume_ratio": 1.21,
+      "symbol": "BAJAJ-AUTO",
+      "ltp": 10845.0,
+      "chg_pct": 0.05,
+      "setup": "20D_BREAKOUT",
+      "score": 43,
+      "note": "close above prior 20-day pivot 10911.00",
+      "turnover_cr": 392.72,
+      "rsi14": 61.7,
+      "volume_ratio": 0.78,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 537.05,
-        "stop_hint": 510.25
+        "pivot": 10911.0,
+        "stop_hint": 10594.5
       }
     },
     {
-      "symbol": "APOLLOHOSP",
-      "ltp": 9618.0,
-      "chg_pct": 2.61,
-      "setup": "RECLAIM_20MA,52W_HIGH_PROX",
-      "score": 54,
-      "note": "reclaimed 20DMA 9461.42; 1.0% below 52-week high",
-      "turnover_cr": 290.0,
-      "rsi14": 64.3,
-      "volume_ratio": 0.66,
+      "symbol": "BSE",
+      "ltp": 4170.0,
+      "chg_pct": 0.48,
+      "setup": "BULL_FLAG",
+      "score": 42,
+      "note": "8.6% impulse, 5.4% pullback",
+      "turnover_cr": 1483.24,
+      "rsi14": 54.7,
+      "volume_ratio": 0.64,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 9720.0,
-        "stop_hint": 9435.95
+        "pivot": 4386.9,
+        "stop_hint": 4036.65
       }
     },
     {
-      "symbol": "RELIANCE",
-      "ltp": 1231.0,
-      "chg_pct": 0.84,
-      "setup": "OVERSOLD,OVERSOLD_BOUNCE",
-      "score": 48,
-      "note": "RSI14 34.3; RSI turned up 28.6->34.3",
-      "turnover_cr": 1832.47,
-      "rsi14": 34.3,
-      "volume_ratio": 0.55,
+      "symbol": "SUNPHARMA",
+      "ltp": 2139.0,
+      "chg_pct": 0.14,
+      "setup": "BULL_FLAG",
+      "score": 42,
+      "note": "15.0% impulse, 3.2% pullback",
+      "turnover_cr": 603.68,
+      "rsi14": 62.9,
+      "volume_ratio": 0.49,
       "levels": {
         "or_high": null,
         "or_low": null,
-        "pivot": 1368.0,
-        "stop_hint": 1207.5
+        "pivot": 2206.2,
+        "stop_hint": 2091.9
       }
     }
   ],
